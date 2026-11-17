@@ -60,20 +60,37 @@ API to `/api` are found too.
     first on screen. The choice is kept.
   - **Scroll up and down** (touch Kindles, compact notes; off until you
     turn it on): the Notes tab becomes one long page. A swipe or a drag up
-    or down moves the notes exactly as far as your finger went; notes cut
+    or down moves the notes exactly as far as your finger went, and a drag
+    moves them while your finger is still down (in steps, about five a
+    second: e-ink can't follow every movement; an opened note that's longer
+    than the screen follows your finger the same way); notes cut
     off at the top and bottom show there's more (a part of the next row
     always shows). There's no page number or arrows under the notes. A swipe
-    sideways moves most of a screenful. Full notes keep their pages.
+    sideways moves most of a screenful. Full notes keep their pages. A swipe
+    down that starts at the top of the screen still opens the quick panel.
+    The tab bar and the buttons above the notes take taps as usual (before
+    1.32, a note cut off at the bottom took the tab bar's taps).
   - **Full screen: no tab bar** (also the full-screen icon on a touch Kindle,
     and Menu on a Kindle 4) hides the tab bar at the bottom of the Notes tab, for more
     notes on a page. The X where the icon was (or Layout) brings
     it back; Back or the quick panel's Home leave the tab.
-- **A note:** the text in Patrick Hand, checklist items with letter keys
+- **A note:** the text in the note editor's font (the sticky notes on the
+  Notes tab stay handwritten, in Patrick Hand), checklist items with letter keys
   (press one to tick or untick it; the change goes to Memos), pictures from
   the note shown inline, its tags and place, and its attachments (PDFs and
   other documents open in the reader, pictures in the image viewer; each is
   downloaded once into `cache/gzreader-notes`). **Alt+E** edits, **Alt+P**
   pins, page keys scroll a long note.
+- **Mark up a PDF** (touch Kindles, Memos over Wi‑Fi): tap a PDF attached
+  to a note and choose **Mark up pages** (**Open** reads it as before). Type
+  the pages (`2`, `1-3, 7`; at most 10 at a time; a PDF of one page skips
+  this). They open in the drawing screen after the note's own drawings, each
+  PDF page under your ink like a notepaper; draw, rub out and turn pages as
+  usual. **Done** goes back to the note and **Save** adds the pages you drew
+  on to it as drawings, which Memos shows and opens in its drawing editor with
+  the PDF's page underneath. Pages left blank aren't kept, and the PDF itself
+  isn't changed. Each page is a picture of at most 1440 pixels on its longer
+  side (smaller for a busy scan), so very small print is best zoomed in Memos.
 - **Notes from Memos' rich editor** (Memos 26.11 and newer): its empty
   paragraphs (`&nbsp;`), characters written as codes (`&amp;`, `&#124;`) and
   backslash escapes (`\*`, `\#`) show as Memos shows them: blank lines and
@@ -104,7 +121,10 @@ API to `/api` are found too.
     under it on the first line, where it covers the next line until it goes.)
   - The row under the title shows the note's **sheets** (its drawings) as
     small pictures: tap one to draw on it; **✎ Draw** adds the first.
-    **Save** is at its right.
+  - **Save** is at the top right, beside the space (▾) and Private (▾),
+    where the drawing screen's **Done** is. For a moment after **Done**, a
+    tap on that row is ignored, so a second tap on a slow Done doesn't open
+    Private or save the note before you meant to.
   - Code, quotes, tables and pictures show as their Markdown in grey and edit
     as text.
   - Save writes the note the way Memos' rich editor writes it. Lines you
@@ -145,18 +165,55 @@ API to `/api` are found too.
 - **Drawings** (touch Kindles, Memos over Wi‑Fi): tap **Draw** on the Notes
   tab, or **✎ Draw** in a note's editor, for a page to draw on. A note can
   be just drawings.
-  - **At the top:** **✕** (leave without keeping what you drew), the note's
-    name and the page's paper, and **Done** (keeps the drawings with the
-    note; **Save** in the editor sends them).
-  - **The toolbar at the side:** the **pen** (tap it again for five
-    thicknesses; the one you choose is kept; on a Kindle with a colour
-    screen also eight **colours**, the ink and the seven of Memos' drawing
-    editor, shown on the pen's button and kept too), the **eraser** (rubs out whole
-    strokes, as in Memos; tap it again for **Clear page**), **Undo** and
-    **Redo**, **Paper**, **All pages**, a button that puts the toolbar on the
-    **other side** (for the other hand; kept), and one that **hides** it (a
-    small button brings it back). Nothing is drawn under the toolbar: start
-    a stroke beside it.
+  - **The drawing screen is laid out as the Kindle Scribe's notebook.** The
+    page is the whole screen; the bar at the top and the tools at the side
+    lie over it and fold away.
+  - **At the top:** **←** (leave; asks first when you drew something), the
+    drawing's name, then **All pages**, **Paper**, **Tags** (a new drawing),
+    **⋮ Options** (**New page**, **Erase page**, **Close without saving**)
+    and **Done** (keeps the drawings with the note). The small tab under the
+    bar **folds the bar away** so you can draw on the top of the page; the
+    tab stays at the top edge to bring it back.
+  - **A new drawing** (**Draw** on the Notes tab) is named and tagged from
+    the top bar: tap its name (**Untitled drawing** ✎) to type a title,
+    which becomes the note's heading; tap **Tags** for your most used tags
+    (tap one to add it, again to take it off) or **+ New tag**. The tags
+    show under the name. **Done** saves the note at once with that title
+    and those tags; no window comes after.
+  - **The tools at the side** (tap one to take it in hand, tap it again for
+    its choices, a list as on the Scribe):
+    - **Pen:** **Pen**, **Fountain pen** (pressure matters much more: light
+      is very thin, pressing swells the line to almost three times),
+      **Marker** (black, broad, the same width however you press) and
+      **Pencil** (a thinner grey line); then five thicknesses, **Fine** to
+      **Heavy**; on a colour screen eight **colours**; on a Kindle with a
+      pen, **Pressure and tilt** on or off.
+    - **Highlighter:** a broad light grey band that stays under your
+      writing, in five widths of its own.
+    - **Shapes:** **Square**, **Circle**, **Triangle**, **Line** and
+      **Arrow**. Put the pen down at one corner and lift it at the other;
+      the shape appears when you lift. It's drawn in the pen's thickness
+      and colour, and is undone and rubbed out like a stroke (Memos gets
+      it as a stroke along the outline).
+    - **Eraser:** rubs out whole strokes, as in Memos; five sizes (how near
+      a stroke it has to pass) and **Erase page**.
+    - **Undo**, **Redo**, and **⋮**: **Move to right side** (for the other
+      hand; kept) and, with a pen, **Stylus shortcut** (what the pen's side
+      button does; each tap takes the next tool).
+    - The **round button** above the tools folds them into one dark button
+      showing the tool in hand; tap it to bring them back.
+    The pencil and the highlighter show as black points while you draw (so
+    they keep up with the pen) and turn grey when you lift.
+    **Zoom:** pinch to zoom in (up to 4×) and the page follows your fingers;
+    two fingers move a zoomed page, and on a Kindle with a pen one finger
+    does too. Pinch in for the whole page.
+    **A note that's only a drawing** (a title and tags, no other words)
+    opens on its drawing when you tap it; **Done** saves and goes back to
+    the Notes tab.
+    The tools, widths and shape are kept for next time. In Memos the pencil
+    and the highlighter are see-through strokes, and each stroke opens again
+    with its tool. Nothing is drawn under the tools: start a stroke beside
+    them.
   - **The bar at the bottom:** ◀, the page (**2 / 3**), ▶ and **+** for a new
     page after this one.
   - **All pages:** every page as a small picture, three across. Tap one to
@@ -167,15 +224,24 @@ API to `/api` are found too.
     in the order of the pages (Memos v0.31 and newer: GZreader sets the
     order after sending, since Memos lists a note's newest attachment first). A page rubbed out to nothing is left out (or
     taken off the note, when it's already in Memos).
-  - **Paper:** shows each paper as a picture: **Blank**, **College ruled**,
-    **Wide ruled**, **Gregg ruled**, **Dot grid**, **Graph**, **Checklist**
-    and **Cornell notes**. Tap one to put the page on it. New pages start on
+  - **Paper:** shows the papers as a grid of small square tiles, six to a row
+    (four on a narrow screen), as the Kindle Scribe's notebook templates:
+    **Blank**, **Medium ruled**, **Wide ruled** and **Narrow ruled** (each
+    also **with margin**), **Vertical ruled** (and **with margin**),
+    **Graph**, **Dotted**, **Checklist**, **Daily planner**, **Weekly
+    planner**, **Monthly planner**, **Habit tracker**, **Storyboard** and
+    **Music**, then your own. The page's paper has a thick border. Tap one
+    to put the page on it; where there are more rows than fit, scroll with a
+    finger. **A new drawing asks which paper first:** tap one, then
+    **Create** (**Cancel** goes back to the note). New pages start on
     the paper you chose last. The paper goes to Memos with the drawing as its
     background, as Memos' own drawing editor keeps one (a locked picture
     under everything), so Memos shows and keeps it; on the Kindle it's grey.
     **Your own paper:** put a PNG file in `koreader/settings/gzreader-notepaper`
     on the Kindle (at most 1440 pixels on its longer side and 600 KB); it's
     offered after the others, named after the file.
+    On a paper the ink goes on the screen a little more slowly than on a
+    blank page, so it stays solid where it crosses the paper's lines.
     On paper you draw only on the paper: a stroke stops at its edge and goes
     on where it comes back onto it. In Memos it's an attachment named
   `drawing-<date>-<time>.canvas.png`: Memos with drawings (its version after
@@ -205,13 +271,38 @@ API to `/api` are found too.
   - **Colours:** Memos gets each stroke in its colour. A stroke coloured
     in Memos keeps its colour when the drawing is saved from any Kindle; a
     black-and-white screen shows it in black.
+  - **Pressure and tilt** (a Kindle with a pen): the line is as wide as
+    the pen is pressed. Half pressure draws the thickness you chose, a
+    light touch down to 0.4 of it, full pressure up to 1.6 of it; laying the
+    pen over makes it heavier too, as shading with the side of a pencil.
+    Memos gets each point's pressure and draws the stroke by it. The pen's
+    choices (tap the pen again) have **Pressure and tilt: on / off** for an
+    even line. Pens report different numbers, so the range is learned as
+    you draw: the very first strokes can look lighter or heavier than later
+    ones.
+  - **Pinch to zoom:** two fingers apart make the page bigger (up to 4×),
+    together make it smaller again, down to the whole page; moving two
+    fingers moves a zoomed page. The line under *Drawing* says how far it's
+    zoomed. Draw and rub out as usual while zoomed: the pen's width is the
+    page's, so lines come out the same size. **Done** (or another page)
+    saves the whole page, zoomed or not. On a finger Kindle the second
+    finger has to land within a third of a second of the first (later, it's
+    ignored as before); on the Scribe, two fingers zoom when the pen is
+    away, and a whole hand, or any touch while the pen is near, doesn't.
   - **With a pen** (Kindle Scribe): only the pen draws. Fingers on the page
     draw nothing, and while the pen is near the screen, and for a moment
     after it leaves, your hand can rest anywhere on it: it's ignored (palm
-    rejection). The pen's other end rubs out. With the pen away, a finger
-    can tap the buttons.
+    rejection), even a whole hand while you write (before 1.32, a hand's
+    touches could get mixed into the pen's line). The pen's other end rubs
+    out. With the pen away, a finger can tap the buttons.
   - **With a finger** (every other touch Kindle): one finger draws; a second
     finger at the same time is ignored.
+  - **The pen's side button** (Kindle Scribe, Premium Pen): hold it and the
+    tip rubs out, like the pen's other end; let go and it draws again, with
+    the Pen tool still chosen. **Settings → Notes → Pen's shortcut button**
+    chooses what holding it does: **Eraser** (the default), or a writing
+    tool: **Pen**, **Pencil**, **Fountain pen** or **Highlighter** (draw
+    with it while the button is held, then you're back to the tool in hand).
   - Not on Kindles syncing through a computer (the sync page doesn't send
     drawings).
 
@@ -243,6 +334,11 @@ API to `/api` are found too.
     keyboard Kindle: **Alt+Q … U** (1–7) the step, **T** today / right now,
     **F** feelings, **I** what's behind it, **A** what you did, **G** goals,
     **P** another prompt, **W** write, **S** save. Back asks whether to save.
+- **A filter shows its notes at once**, from the notes kept on the Kindle,
+  then asks Memos (it may have older ones than the Kindle keeps), turning
+  Wi‑Fi on for that when it's only on when needed. Without a connection the
+  kept notes stay. Your **tags list** is kept from the last sync, so the tag
+  chips and Filter → Tag work without a connection too.
 - **Filters:** **Drawings** (the notes with a drawing), tag, date (today, 7 days, 30 days, a year), pinned and search
   are Memos filters; place and "with attachments" are picked out on the
   Kindle (Memos v0.31 can't filter by them).
