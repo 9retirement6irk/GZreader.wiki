@@ -171,11 +171,16 @@ API to `/api` are found too.
     its photos as small pictures: tap a sheet to draw on it. **✎** in the top
     bar draws (a new note's first sheet), and the picture beside it adds
     photos, as on the drawing screen and an opened note.
-  - **The top bar is the drawing screen's:** **←** (leave; asks whether to
-    save when something changed), the note's name (its first line; under it
-    who can see it, its space and its tags), then **✎** (draw: its sheets),
-    a picture (**Photos** from Immich, when it's connected), **#** (add a tag), **⋮** (**Who can see it**, a tap for the next choice;
-    **Space**; **Draw**; **Close**) and **Done**, which saves. For a moment
+  - **The top bar is the drawing screen's:** **✕** (close; when something
+    changed it asks **Save**, **Discard** or **Keep writing**), the note's
+    name (its first line; under it who can see it, its space and its tags),
+    then **✎** (draw: its sheets) and the note's own icons, the same on the
+    drawing screen: a picture (**Photos** from Immich, when it's connected),
+    a tag (add one), a folder (**its space**, when you have spaces) and who
+    can see it (a lock: Private; a person: signed-in users; a globe: Public;
+    people: space members; tap to choose), then **⋮** (who can see it, space,
+    **Draw**, **Close**) and **Done**, which saves. On a narrow screen what
+    doesn't fit is in ⋮. For a moment
     after the drawing screen's **Done**, a tap on this bar is ignored, so a
     second tap on a slow Done doesn't save the note before you meant to.
   - Code, quotes, tables and pictures show as their Markdown in grey and edit
@@ -292,15 +297,25 @@ API to `/api` are found too.
   note is sent: the board's list isn't fetched while you read, so the Notes
   tab syncs the next time you open it. On a Kindle syncing through a
   computer it goes with the next sync. Hide the tile in **Settings → Home and tabs → Quick panel**.
+  The window looks like one of the Notes tab's sticky notes: pale paper, a
+  strip of tape at the top, **Quick note** in handwriting. On touch Kindles
+  its **pencil** opens a sticky note of its own to draw or write on with the
+  pen, also in a window (square, in the middle of the screen, on blank
+  paper), not the whole screen. **Done** puts the drawing with the note (a
+  black dot on the pencil says it has one); **←** or a tap outside the
+  drawing asks first if you drew something. Nothing you tap there reaches
+  the book underneath.
 - **Drawings** (touch Kindles, Memos over Wi‑Fi): tap **Draw** on the Notes
   tab, or **✎** in a note's editor (its top bar), for a page to draw on. A note can
   be just drawings.
   - **The drawing screen is laid out as the Kindle Scribe's notebook.** The
     page is the whole screen; the bar at the top and the tools at the side
     lie over it and fold away.
-  - **At the top:** **←** (leave; asks first when you drew something), the
-    drawing's name, then **All pages**, **Paper**, **Tags** (a new drawing),
-    **⋮ Options** (**New page**, **Picture from Immich…** when Immich is
+  - **At the top:** **✕** (close; when you drew something it asks **Save**,
+    **Discard changes** or **Keep drawing**), the drawing's name, then
+    (left to right) **All pages**, **Paper**, and the note's icons, as in the
+    note editor: a picture from Immich (put on the page), a tag, its space
+    and who can see it; then **⋮ Options** (**New page**, **Picture from Immich…** when Immich is
     connected, **Erase page**, **Close without saving**)
     and **Done** (keeps the drawings with the note). The small tab under the
     bar **folds the bar away** so you can draw on the top of the page; the
@@ -345,11 +360,22 @@ API to `/api` are found too.
       take back moves, sizes and words; **Erase page** takes the boxes too.
       Memos gets them as its own text boxes, so they can be edited there,
       and text boxes made in Memos can be moved and retyped here.
+      **Write by hand** (tap **Text** again for its panel): write with the
+      pen (or a finger on a Kindle without one) and, a moment after you
+      lift it, what you wrote turns into typed text where you wrote it, as
+      on the Apple Newton. Go on writing after it, on its line or the next,
+      and the words go into the same box. **Undo** brings the writing back
+      as ink. How it's read is in the panel (**Read: …**) and in
+      [Settings → Notes → Handwriting to text](#handwriting-to-text).
     - **Eraser:** rubs out whole strokes, as in Memos; five sizes (how near
-      a stroke it has to pass) and **Erase page**.
+      a stroke it has to pass) and **Erase page**. It keeps up with the pen
+      on a full page too.
     - **Lasso:** draw a loop around some strokes to choose them. A dashed
-      frame goes around them, with **Copy**, **Cut** and **Delete** beside
-      it. Drag from inside the frame to move them; drag a corner to make
+      frame goes around them, with **Copy**, **Cut**, **Delete** and **To
+      text** beside it. **To text** reads the chosen writing and shows the
+      words to check and change: **Convert** puts them in a text box where
+      the writing was (one Undo brings the writing back), **Cancel** leaves
+      it as it is. Drag from inside the frame to move them; drag a corner to make
       them bigger or smaller. After **Copy**, tap an empty place and
       **Paste** appears there (the copy is kept for other drawings too,
       until the Kindle restarts). A tap outside the frame, or another tool,
@@ -421,12 +447,13 @@ API to `/api` are found too.
     planner**, **Monthly planner**, **Habit tracker**, **Storyboard** and
     **Music**, then your own. The page's paper has a thick border. Tap one
     to put the page on it; where there are more rows than fit, scroll with a
-    finger. **A new drawing asks which paper first:** tap one, then
-    **Create** (**Cancel** goes back to the note). New pages start on
+    finger. **A new drawing asks which paper first,** in a window over the
+    Notes tab: tap one, then **Create** (**Cancel**, or a tap outside the
+    window, goes back). New pages start on
     the paper you chose last. The paper goes to Memos with the drawing as its
     background, as Memos' own drawing editor keeps one (a locked picture
     under everything), so Memos shows and keeps it; on the Kindle it's grey.
-    **Your own paper:** put a PNG file in `koreader/settings/gzreader-notepaper`
+    **Your own paper:** put a PNG file in `GZreader/app/settings/gzreader-notepaper`
     on the Kindle (at most 1440 pixels on its longer side and 600 KB); it's
     offered after the others, named after the file.
     On a paper the ink goes on the screen a little more slowly than on a
@@ -518,7 +545,8 @@ API to `/api` are found too.
   - **On touch Kindles it looks as the fork's web journal does:** the
     question with small **Overall today / Right now** toggles beside it; a
     big **face** beside a **slider** of the seven steps (tap a place on it or
-    drag along it; the face shows the step, faded until one is chosen;
+    drag along it: the dot follows your finger from step to step; the face
+    shows the step, faded until one is chosen;
     **Clear** takes it back); feelings and causes as chips that **fill black
     when chosen** (light grey otherwise); activities as chips with **their
     icons** (the ones set in Memos: briefcase, dumbbell, people, book, music,
@@ -542,18 +570,39 @@ API to `/api` are found too.
     Scribe once zoomed in, or the hand), paper and pages. Only its top bar
     differs: **←** goes back to the whole entry (the drawing kept), **Aa**
     back to typing, and **Save** saves the journal entry, words and drawing
-    together. ✎ shows how many sheets go with the entry.
+    together. ✎ shows how many sheets go with the entry, and after **←**
+    the drawing shows as a **picture under the tags**, above the prompt,
+    before the entry is saved (as your words do); a tap on it opens it
+    again to go on drawing.
     (Kindles with keys: **W** writes in a box of its own, as before.)
-  - **Save** makes a private note: the prompt as a quote and your words, the
-    goals as a checklist, any drawings as the note's drawings, then the tags, like
+  - **Where and the weather** (above the prompt, as the web journal's
+    line): the entry's **location**, and the **weather** there at the
+    entry's hour, like *56°F, clear*. When the journal settings add a
+    location and your Memos has **Dawarich** connected (the fork's
+    Settings), it starts where Dawarich had you; tap the location for
+    **Where Dawarich had you**, **Search for a place…** (a place, address or
+    city, from OpenStreetMap) or **No location**. A Kindle has no GPS, so
+    there's no "current location". The weather is for the location, or for
+    the journal settings' **default city** when there's none, from
+    Open-Meteo (only the point and the day are sent, never your name or
+    notes). Both need Wi-Fi when the entry opens; without it the entry
+    simply has neither. The location is saved as the **note's own
+    location** in Memos (where Memos and the fork's map show it), the
+    weather as a line in the entry. Places are never written to the log.
+  - **Save** makes a private note: the prompt as a quote and your words (or
+    your drawing: an entry answered with only a drawing keeps its prompt
+    too), the goals as a checklist, the weather line, any drawings as the
+    note's drawings, then the tags, like
     `#mood/pleasant #mood/today #felt/grateful #impact/work #did/reading`.
     It's written exactly as the fork's web editor writes an entry, so its
     Insights count entries from the Kindle; any Memos shows it as a note.
   - With that fork, your **activities, goals, tag prefixes, hidden causes,
-    whether a prompt and a date heading are used, and your journal space**
-    come from Memos at each sync (Settings → Journal in its web app), and
-    entries go to the journal space. With stock Memos the fork's defaults
-    are used. Place and weather aren't added on the Kindle.
+    whether a prompt and a date heading are used, whether a location and the
+    weather are added, the default city and °F or °C, and your journal
+    space** come from Memos at each sync (Settings → Journal in its web
+    app), and entries go to the journal space. With stock Memos the fork's
+    defaults are used (no Dawarich: the weather only with a place you
+    search for).
   - Every button works with a tap, or with the 5-way and Press. On a
     keyboard Kindle: **Alt+Q … U** (1–7) the step, **T** today / right now,
     **F** feelings, **I** what's behind it, **A** what you did, **G** goals,
@@ -590,13 +639,54 @@ API to `/api` are found too.
 
 - **Saving…** shows in the middle of the screen while a note or a drawing
   is saved, so the Kindle never looks stuck.
-- **Back saves.** Leaving the note editor (Back, ←) or the drawing screen
-  (←) with changes saves them. To leave without saving: the editor's
-  **⋮ → Discard changes** (Alt+M on a keyboard Kindle), or the drawing
-  screen's **⋮ → Close without saving**. The quick note's window still asks
-  (a tap outside it is often by chance).
+- **✕ asks, Back saves.** **✕** at the top left of the note editor and the
+  drawing screen asks what to do with changes: **Save**, **Discard** or keep
+  going. The Kindle's **Back** key (keyboard Kindles) saves them as you
+  leave; to leave without saving there: **Alt+M → Discard changes**. The
+  quick note's window asks too.
 - **Drafts.** While you write, the note is kept on the Kindle every few
   seconds. If the Kindle restarts, crashes or runs flat before you save,
   opening that note again (or a new note, for a new one) offers **Put them
   back**. Drafts never leave the Kindle, and go once the note is saved,
   when you choose **Start from the saved note**, or after two weeks.
+- **Drawings are kept as you draw**, a few seconds after each pause (at
+  most every 30 seconds, at least every minute and a half however long you
+  write, between strokes) and right before the Kindle goes to sleep, in
+  `koreader/settings/gzreader-drawings/unsaved-….json`. Never while the pen
+  is on the page or has just moved, and by a background process, so
+  writing isn't held up. If GZreader stops
+  before you save (it hung, crashed or the battery ran out), the next time
+  it starts it asks about each one: **Open it** (a journal entry comes back
+  with its mood, tags, words and drawing, the drawing on the screen; a
+  note's drawing opens as a new drawing note), **Later** (asked again at
+  the next start) or **Delete it**. The copy goes once the drawing (or the
+  journal entry) is saved or discarded. It never leaves the Kindle.
+- **Drawing keeps the Kindle awake.** Drawing counts as using the Kindle,
+  as any tap does, so it doesn't go to sleep while you draw. Put down, it
+  sleeps after the time set in its sleep setting.
+
+## Handwriting to text
+
+Settings → Notes → **Handwriting to text** says how your writing is read,
+for the text tool's **Write by hand** and the lasso's **To text**:
+
+- **On the Kindle** (the default): nothing leaves the Kindle and no Wi‑Fi is
+  needed. It reads printed writing best: letters apart, English words and
+  digits; joined-up writing much less well. The reader, its small model and
+  its word list are [Ink Away](https://github.com/EmirErtorer/ink-away.koplugin)'s
+  (MIT License; its notices are in the plugin's `data/handwriting/NOTICE.md`).
+- **Claude**: Anthropic's Claude reads it, joined-up writing too. Give it an
+  API key from console.anthropic.com (**Claude key**; paid by use, a few
+  words cost a tiny fraction of a cent). **Claude model** is
+  `claude-haiku-5-5` unless you change it.
+- **Online service (OpenAI-style)**: any service that reads pictures
+  through OpenAI's Chat Completions API: OpenAI, or a model you run
+  yourself. Give its **address** (`https://…/v1`; plain `http://` only to a
+  computer on your network), a **key** and a **model** that reads pictures.
+
+Online, only the writing being read is sent, as a black-and-white picture:
+never the page, its pictures or your other notes. Wi‑Fi turns on for it. The
+keys are kept with GZreader's other sign-ins, off the Kindle's USB drive,
+and never written to the log. If a reading fails, the writing stays as you
+wrote it and a message says why.
+
