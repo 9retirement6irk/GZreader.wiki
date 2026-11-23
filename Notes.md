@@ -138,6 +138,10 @@ API to `/api` are found too.
   activity tags (`#mood/…`, `#felt/…`, `#impact/…`, `#did/…`, or the
   prefixes set in Memos' journal settings) are always at the top, under the
   entry's heading. There's no list of every tag at the bottom any more.
+- **Tag colours** (Colorsoft, Scribe Colorsoft): a tag you gave a colour in
+  Memos (Settings → Tags, a name or a pattern such as `project/.*`) shows in
+  it, in a note and on the tag chips at the top of the Notes tab, as on the
+  web. Other Kindles keep them grey.
 - **Editing on a touch Kindle** works like Memos' web editor. The note shows
   formatted on one page (headings big, lists with • and numbers, checklists
   with ☐ ☑, **bold** and *italic*), with no Markdown and no `&nbsp;` to see,
@@ -164,6 +168,11 @@ API to `/api` are found too.
     - **•**, **☐** and **1.** make the lines a list, a checklist or a numbered
       list; tap the same one again to make them text.
     - **#** adds a tag at the cursor.
+    - **A** (a colour Kindle: Colorsoft, Scribe Colorsoft) colours the
+      selection, or the word at the cursor: a **text colour** (grey, red,
+      orange, yellow, green, aqua, blue, purple, pink, or black again) or a
+      **highlight** (yellow, green, blue, pink, orange, or none). The bar
+      under the A is the words' colour.
     The button in use is black. The bar stays for another button; a tap on
     the text, or typing, puts it away. (It sits above the selection, or
     under it on the first line, where it covers the next line until it goes.)
@@ -183,8 +192,17 @@ API to `/api` are found too.
     doesn't fit is in ⋮. For a moment
     after the drawing screen's **Done**, a tap on this bar is ignored, so a
     second tap on a slow Done doesn't save the note before you meant to.
-  - Code, quotes, tables and pictures show as their Markdown in grey and edit
-    as text.
+  - **Adding a block, as Memos' "/" menu:** type **/** on an empty line (or
+    tap **+** on the formatting bar, or **⋮ → Add a block**) for **Heading 1**
+    to **Heading 4**, **Bullet list**, **Numbered list**, **To-do list**,
+    **Quote**, **Callout** (then its kind: Note, Tip, Important, Warning or
+    Caution), **Collapsible section**, **Code block**, **Table** and
+    **Divider**. A heading or a list turns the line into it; the others take
+    an empty line's place, or go on a new line after it. The **/** goes away
+    when you choose; close the menu and it stays, as in Memos.
+  - Code, quotes, callouts, tables and pictures show as their Markdown in grey
+    and edit as text. An opened note shows a callout with its kind in bold
+    over it (the bar in the kind's colour on a colour Kindle).
   - Save writes the note the way Memos' rich editor writes it. Lines you
     didn't change are kept exactly as they were.
 - **The on-screen keyboard** keeps **⮠ Enter** and **← →** on its letters page
@@ -200,18 +218,19 @@ API to `/api` are found too.
   list items with their bullets and numbers, checklist items with their
   boxes, pictures shown, a folded section as one row. You type with the
   Kindle's keys. A toolbar at the bottom has List, Check, Num, Head, *I*,
-  **B**, # Tag and Save; a tool acts on the line or the word the cursor is
+  **B**, # Tag, **+ Block** (the block menu above; also **/** on an empty
+  line, and **Alt+F**) and Save; a tool acts on the line or the word the cursor is
   on (or what's selected). **Menu** jumps to the toolbar from
   anywhere in the text (on the tool used last) and the cursor stays where it
   is; Menu again (or ▲) goes back to the text. ▼
   from the last line also reaches the toolbar; ◀ ▶ choose, Press applies. Shortcuts:
   Alt+L list, Alt+C checklist, Alt+N numbered, Alt+H heading, Alt+K italic,
-  Alt+B bold, Alt+G tag, Alt+S save, Alt+V who can see it, Alt+A its space,
+  Alt+B bold, Alt+G tag, Alt+F a block, Alt+S save, Alt+V who can see it, Alt+A its space,
   **Alt+X** ticks or unticks the checklist item the cursor is on.
   **Shift + the 5-way** selects (for bold or italic over several words).
   **Press** is a new line; on a folded section's row it opens the section
   (and folds it again).
-  **Alt+M** opens a menu with who can see it, its space, **Archive note**,
+  **Alt+M** opens a menu with **Add a block**, who can see it, its space, **Archive note**,
   **Delete note…** and Close. The top of the screen has the note's name, and
   under it who can see it, its space and its tags.
   Tables, code and quotes are shown in grey as they're written, and saved
@@ -240,7 +259,10 @@ API to `/api` are found too.
 - **Spaces** (Memos v0.31 and newer): beside who can see the note, the editor
   shows its **space** (tap it, Alt+A, or on a Kindle 4 Menu → ◀ ▶ to it).
   Choose **No space** or one of the spaces you're a member of. A new note
-  starts in the space the board is showing (Filter → Space…). In a space,
+  starts in the space the board is showing (Filter → Space…), otherwise in
+  your **default space** (Settings → Accounts and services → Notes →
+  **Default space**; none at first). Journal entries keep going to the journal
+  space set in Memos' journal settings. In a space,
   who can see it also offers **Space members** (only that space's members);
   taking a note out of its space turns Space members into Private, as Memos
   does. The note's page says which space it's in. With an older Memos (no
@@ -335,11 +357,16 @@ API to `/api` are found too.
       **Marker** (black, broad, the same width however you press) and
       **Pencil** (a soft, slightly wider line with a pencil's texture: dark grey specks
       with paper between them, sparse when you press lightly and nearly
-      solid when you press hard); then five thicknesses, **Fine** to
-      **Heavy**; on a colour screen eight **colours**; on a Kindle with a
-      pen, **Pressure and tilt** on or off.
-    - **Highlighter:** a broad light grey band that stays under your
-      writing, in five widths of its own.
+      solid when you press hard) and **Shader** (a broad, soft wash for
+      shading and backgrounds; each stroke over the same place makes it a
+      shade deeper); then five thicknesses, **Fine** to **Heavy**; on a
+      colour screen ten **colours** in two rows, as on the Scribe Colorsoft
+      (black, grey, red, orange, yellow; green, aqua, blue, purple, pink),
+      which the pencil and the shader take too; on a Kindle with a pen,
+      **Pressure and tilt** on or off.
+    - **Highlighter:** a broad light band that stays under your writing,
+      in five widths of its own; on a colour screen in five colours
+      (yellow, green, blue, pink, orange; grey elsewhere).
     - **Shapes:** **Square**, **Circle**, **Triangle**, **Line** and
       **Arrow**. Put the pen down at one corner and lift it at the other;
       the shape's outline follows the pen, and it's put on the page when you lift. It's drawn in the pen's thickness
@@ -367,6 +394,18 @@ API to `/api` are found too.
       and the words go into the same box. **Undo** brings the writing back
       as ink. How it's read is in the panel (**Read: …**) and in
       [Settings → Notes → Handwriting to text](#handwriting-to-text).
+    - **Stickers:** the 935 Kid Pix stickers of the Memos fork's drawing
+      sheet (animals, food, flags, vehicles, praise…). The first tap opens
+      them: the category's name at the top lists the 42 categories, ‹ ›
+      turn the pages; tap one to take it. Then each tap on the page puts it
+      down there; tap **Stickers** again for another sticker and its size
+      (**Small** is the size Kid Pix put it down at, **Medium**, **Large**).
+      A sticker is a picture in the drawing, as in Memos' Kid Pix mode:
+      **Undo** takes it off, the **lasso** moves it and makes it bigger or
+      smaller, and Memos shows it. They come from your Memos server (the
+      fork's, with its sticker pictures): a category is fetched over Wi‑Fi
+      the first time it's opened, then kept on the Kindle. On a colour
+      Kindle (Colorsoft, Scribe Colorsoft) they're in colour.
     - **Eraser:** rubs out whole strokes, as in Memos; five sizes (how near
       a stroke it has to pass) and **Erase page**. It keeps up with the pen
       on a full page too.
@@ -397,15 +436,18 @@ API to `/api` are found too.
       **Fast ink (Kindle pen mode)**: on, the line is put on the screen
       through the display's own pen mode, as the Kindle's notebook does, so
       it keeps up with the pen. While you write nothing else on the screen
-      is touched; what a stroke leaves to do (a highlighter's grey, Undo
-      waking up) happens when you pause for half a second. Turn it off if
-      the ink ever looks wrong.
+      is touched; what a stroke leaves to do (a paper's greys, a
+      highlighter's grey, Undo waking up) happens when you pause: once you
+      lift the pen away from the screen or hold it still for a second and a
+      half (at the latest 5 seconds after your last stroke), so it never
+      holds up the first stroke of your next word. Turn it off if the ink
+      ever looks wrong.
     - The **round button** above the tools folds them into one dark button
       showing the tool in hand; tap it to bring them back.
     The pencil's specks go on as you draw and stay as they are; the
     highlighter shows as a light pattern while you draw and turns grey when
     you lift (with Fast ink: when you pause). Rubbing out a stroke, Undo
-    and Redo redraw and refresh only that stroke's part of the page. In Memos the note shows the page as the Kindle drew it, the
+    and Redo redraw and refresh only that stroke's part of the page (rubbing out with Fast ink: shown at once in pen mode, like ink, its paper's greys when you pause). In Memos the note shows the page as the Kindle drew it, the
     pencil's texture included. In Memos' own drawing editor the pencil's
     strokes are plain see-through lines you can move and erase; a drawing
     saved from there shows them that way until it's opened and saved on the
@@ -457,7 +499,9 @@ API to `/api` are found too.
     on the Kindle (at most 1440 pixels on its longer side and 600 KB); it's
     offered after the others, named after the file.
     On a paper the ink goes on the screen a little more slowly than on a
-    blank page, so it stays solid where it crosses the paper's lines.
+    blank page, so it stays solid where it crosses the paper's lines. The
+    same over a photo or a sticker, but only where the stroke crosses it:
+    elsewhere on the page the ink is as quick as on a blank page.
     On paper you draw only on the paper: a stroke stops at its edge and goes
     on where it comes back onto it. In Memos it's an attachment named
   `drawing-<date>-<time>.canvas.png`: Memos with drawings (its version after
@@ -551,7 +595,10 @@ API to `/api` are found too.
     when chosen** (light grey otherwise); activities as chips with **their
     icons** (the ones set in Memos: briefcase, dumbbell, people, book, music,
     coffee, plane, gamepad, palette, cutlery, tree, heart, star). The faces
-    are the web's, in greys of the same lightness as its colours. Keyboard
+    are the web's, in greys of the same lightness as its colours; on a colour
+    Kindle (Colorsoft, Scribe Colorsoft) in the web's own colours, from deep
+    blue for very unpleasant to orange for very pleasant, and the slider's
+    steps too. Keyboard
     Kindles and the Kindle 4 keep the rows of buttons (for the keys and the
     5-way).
   - **Saved entries** show their mood as the web does: the **face beside the
@@ -621,6 +668,9 @@ API to `/api` are found too.
   **Sync** all notes or only notes with chosen tags (Memos has no notebooks,
   so tags are the way to pick, and Filter → Space… for spaces; the list comes from Memos' tag
   counts, `users/<id>:getStats`, and the filter is `tag in [...]`);
+  **Default space** (when your Memos has spaces): where a new note starts
+  when the board shows no space (**No space** or one of yours; journal entries
+  use Memos' journal space);
   **Storage used** with *Free up space* (downloaded attachments, kept
   notes); **Notes kept on the Kindle** (50–500, fetched a page at a time);
   **Attachment storage limit** (10–100 MB or none; the attachments used

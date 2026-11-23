@@ -119,24 +119,78 @@ the book once you open one.
 
 ![Downloads as bookshelves](https://raw.githubusercontent.com/9retirement6irk/GZreader/main/docs/screenshots/downloads-shelf.png)
 
+## Recently read on every device
+
+Home's current book and its Recent strip normally show what you've read on this
+Kindle. With **Recently read on every device** turned on, they also show the
+books and audiobooks you're in the middle of on your other devices, from
+Grimmory or BookOrbit, newest first: also the ones that aren't on this Kindle.
+
+- **Turn it on:** Settings → Home and tabs → Home → Widgets → Featured book (or
+  Book strip) → *Recently read on every device*. It's one setting for both,
+  and it's off until you choose it. It's listed when that widget's content is
+  *Recently read*.
+- **A book that isn't on this Kindle** has a small arrow in the corner of its
+  cover. A tap shows its page, with *Download* and *Download & open*.
+- **Audiobooks show as cassettes**, the ones on the Kindle too. On the
+  bookshelf a cassette stands on its side among the books; picked, it turns to
+  face out, as a book shows its cover. One that isn't on the Kindle has the
+  arrow; a tap asks to download it.
+- **A book that is on this Kindle** keeps its place in the list, and moves up
+  when you read it later somewhere else.
+- **The current book** is the most recent of them all, so it can be one that
+  isn't here yet.
+- The list is what the server calls in progress: started and not finished.
+  It's fetched when Wi-Fi is already on (Wi-Fi isn't turned on for it), at most
+  every ten minutes, and kept, so Home shows the last list when you're offline.
+- **BookOrbit:** books come with the e-reader sign-in; audiobooks need the
+  [API key](BookOrbit#the-api-key-what-to-tick).
+
 ## Reading stats on Home
 
-Home shows **Grimmory reading stats** by default: three numbers on a notebook
-page, counted over every device that reads with your Grimmory account
-(GZreader on each Kindle and Grimmory's web reader send their reading
-sessions; Grimmory adds them up). Choose the three in Settings → Home and tabs → Home →
-Widgets → Grimmory reading stats → Stat slot 1–3:
+Home shows **Reading stats (every device)** by default: three numbers on a notebook
+page, counted by your book server over every device that reads with your account
+(each Kindle and the server's web reader send their reading; the server adds
+it up). The numbers come from Grimmory or from BookOrbit, whichever this Kindle
+is signed in to. Choose the three in Settings → Home and tabs → Home →
+Widgets → Reading stats (every device) → Stat slot 1–3.
+
+With Grimmory:
 
 - Read this week (time), Books this week
 - Day streak (as tally marks up to 10), Longest streak, Days read
 - Sessions this month, Finished this year
 
-They're fetched from Grimmory when Home shows them and they're over 15
+With BookOrbit:
+
+- Read today, Read this week, Read this month, Read this year (time)
+- Day streak, Longest streak, Days read this year
+- Finished this year, Reading goal (books finished of your goal), Badges (earned of all)
+- Books in the library, Reading now
+
+A slot set to a number the other server doesn't have shows Read this week
+after you switch servers.
+
+**Tap the widget** for the reading stats page (on a Kindle with keys: Catalog →
+the Grimmory or BookOrbit card → Reading stats). With BookOrbit it shows the
+last seven days as bars, the past year as a grid of days (darker for more
+reading), your reading goal and next badge as progress bars, the book you were
+reading a year ago, this year's finished books and the highlight of the day.
+With Grimmory: this week's books as bars, the month as a calendar of days read,
+and books finished by month. As much as fits the screen is shown. Tap or
+press a key to close.
+
+They're fetched from the server when Home shows them and they're over 15
 minutes old (only while Wi‑Fi is on), and again after this Kindle's reading
 sessions reach Grimmory; the last ones stay for when it's offline. Your
 Grimmory user needs permission to see statistics (Grimmory → user settings →
 permissions); without it the widget shows dashes and the diagnostic log says
 why.
+
+On a colour Kindle (Colorsoft, Scribe Colorsoft) the notebook page is an
+exercise book's: blue lines, a red margin, the numbers and tally marks in
+blue ballpoint and yellow tape at the top. The Reading goals widget's bars
+are green there (a deeper green once a goal is reached).
 
 The earlier **Local reading stats** widget (pages and time today, this
 Kindle only) is gone from Home and from Settings → Home and tabs → Home → Widgets; a Home that
@@ -174,6 +228,10 @@ cover, the sides of a wide one) are cut off. While it's on, **Stretch cover
 to fit screen** just above it, which pulls the cover out of shape instead, is
 greyed out.
 
+On a colour Kindle (Colorsoft, Scribe Colorsoft) the cover is shown in colour,
+and so are the pictures you add: the sync page and the setup page make them in
+colour for a colour Kindle (in grey for the others, which keeps them small).
+
 ### Pictures from Immich
 
 With an [Immich](https://immich.app) album you can have your own photos on
@@ -198,8 +256,9 @@ in your phone's browser; Kindles without Wi‑Fi on the
   Turning it off puts back the wallpaper you had before; choosing an image
   by hand there turns it off.
 - **Pictures kept on the Kindle**: 10, 20 or 50. They're made to fit the
-  screen, in grey, and kept on the Kindle (`koreader/gzreader-immich/`), so
-  they show without Wi‑Fi.
+  screen, in grey (in colour on a Colorsoft or Scribe Colorsoft), and kept
+  on the Kindle (`gzreader-immich/` in GZreader's app folder), so they show
+  without Wi‑Fi.
 - **Get new pictures now**. Otherwise, whenever Wi‑Fi comes on and the last
   time was over 6 hours ago, about half of them are swapped for others from
   the album (all of them when the album changed), and the wallpaper changes

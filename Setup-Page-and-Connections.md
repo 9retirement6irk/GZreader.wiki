@@ -20,7 +20,7 @@ you came from; without JavaScript they're one under the other):
 ![The setup page in a computer's browser](https://raw.githubusercontent.com/9retirement6irk/GZreader/main/docs/screenshots/browser-setup.png)
 
 
-- **Grimmory**: connect with a password or single sign-on, or disconnect.
+- **Books**: your book server. Choose Grimmory (connect with a password or single sign-on) or [BookOrbit](BookOrbit) (connect with an API key, or its KOReader sync user name and password), or disconnect.
 - **Notes (Memos)**: the Memos address and an access token, or disconnect.
 - **Calendar**: your calendars, each with *Show its events*; calendar links
   can be renamed, given a new link (Proton's links change when you reshare)
@@ -42,7 +42,8 @@ you came from; without JavaScript they're one under the other):
   space.
 - **Sleep screen**: your own pictures for the sleep screen. Pick photos in
   the browser; they're made there to fit the Kindle's screen (filling it, or
-  whole with white edges), in grey, and go into the `screensavers` folder.
+  whole with white edges), in grey (in colour on a colour Kindle), and go
+  into the `screensavers` folder.
   The pictures already there are listed (*Take off* removes one), and you
   choose which sleep screen: the book's cover while reading and a picture
   elsewhere, a picture always, or the same with Immich's pictures. An iPhone
@@ -85,6 +86,8 @@ at least `album.read`, `asset.read` and `asset.view`). What it does and its
 settings: [Home and bookshelves](Home-and-Bookshelves#pictures-from-immich).
 
 ## Connect to Grimmory
+
+*(Using BookOrbit instead of Grimmory? Choose **BookOrbit** under **Book server** in the same form: see [BookOrbit](BookOrbit).)*
 
 Open the **Catalog** tab. Grimmory's options (connection, sync, bookmarks,
 highlights, auto-download shelf) are in **Settings → Accounts and services → Books**
