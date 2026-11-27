@@ -5,9 +5,13 @@ Browsing your Grimmory library on the device, and downloading books. Keeping the
 The **Catalog** tab (called Grimmory before 1.27.x) holds what's on your
 servers, in pages:
 
-1. **Books**: your Grimmory books (below). The tab always opens here.
-2. **Audiobooks**: Grimmory's audiobooks ([Audiobooks](Audiobooks-and-Read-Aloud)).
-3. **Music**: your Plex music ([Music](Music)).
+1. **Requests**: with BookOrbit, asking for a book it doesn't have and what became of your requests ([Book requests](BookOrbit#book-requests)).
+2. **Magazines**: only when you've chosen a magazine library ([Magazines](#magazines), below).
+3. **Books**: your Grimmory books (below). **The tab always opens here**, wherever Books is in the order.
+4. **Audiobooks**: Grimmory's audiobooks ([Audiobooks](Audiobooks-and-Read-Aloud)).
+5. **Music**: your Plex music ([Music](Music)).
+
+The pages go round: past Music you come to Requests, and before Requests is Music. To put them in another order, use **Settings → Home and tabs → Catalog pages → Arrange the pages** (and **Back to the usual order** to undo it).
 
 Audiobooks and Music are only on Kindles with a speaker or headphone jack
 (Kindle 2, 3, DX, Touch) or with Bluetooth (Scribe, Paperwhite 5 and newer…); the others have the Books page alone, with no
@@ -42,12 +46,16 @@ and say **Sign in to Grimmory to browse the catalog**. Tap that line (or the
 typing, or copying from another GZreader. Once you're signed in, the page
 fills in. (A Kindle without Wi‑Fi signs in through the sync page.)
 
-**The Grimmory card** fills the bottom-right compartment of the Books
-page's bookcase (and the Audiobooks page's, for Grimmory's audiobooks). It
-shows who you're signed in as and where, like the Plex card on the Music
-page. It opens a list drawn like Settings (an icon on each row): who you're
-signed in as, Rebuild library, reconnecting, and About Grimmory. What's on
-the Kindle is in the Downloads tab.
+**Genres** fills the bottom-right compartment of the Books page's bookcase
+(and of the Audiobooks page's) once you're signed in. Its cover is the genre
+with the most books. Signed out, that compartment is the **Grimmory** card
+with the ways to sign in. Your account is in Settings → Accounts and services
+→ Books, whose first row says who you're signed in as. Tap that row for the
+account's own page (as Notes' Memos row): reconnect with a QR code, connect by
+typing (Grimmory or BookOrbit), single sign-on (Grimmory), BookOrbit's API key,
+Disconnect and About. The rest of Books is the sync switches, Magazines and
+Rebuild library. Reading stats opens from Home's widget; Request a book is on
+the Catalog's Requests page. What's on the Kindle is in the Downloads tab.
 
 **Staying signed in.** GZreader renews its sign-in now and then, and
 Grimmory hands over a new key each time and throws the old one away. It
@@ -62,11 +70,40 @@ speaker or headphone jack) opens the Catalog's Audiobooks page on its own:
 its tab is underlined, and there's no strip and nothing to swipe to. The
 Music tab (Settings → Home and tabs → Tab bar → Tabs → Music) stays as it was.
 
+## Magazines
+
+Keep your magazines in a library of their own on Grimmory (or BookOrbit), then
+choose it in **Settings → Accounts and services → Books → Magazines**. It
+lists your libraries; pick the one with your magazines, or **Off**.
+
+- The Catalog gets a **Magazines** page before Books, with only that library's
+  books. In the Bookshelf view it's a magazine stand: a striped awning with the
+  library's name, the search bar, wire racks with the covers face out, and a
+  counter below.
+  - The top rack is **Latest issues**. Each rack below is one magazine, the
+    ones with the newest issues first. A price tag at the end of a rack
+    ("+12 more") opens all of them; so does the rack's sign.
+  - An issue that's on the Kindle has an **ON KINDLE** tag.
+  - The counter's drawers: **Magazines A–Z** (each magazine with how many
+    issues, opening to its issues, newest first) and **All issues** (A–Z).
+  - **Search magazines…** searches that library only.
+- The **Books** page leaves the magazines out: All books, Recently added,
+  Continue reading, searches, Authors, Series, Genres and the counts on the
+  cards. The magazine library isn't among **Libraries** either.
+- Which magazine an issue belongs to: its series when it has one, otherwise
+  its title up to " - ", " – ", " — " or ": ". "Wired - November 2026" is Wired.
+- The racks show your newest 200 issues; Magazines A–Z is made from them too.
+  All issues and searches cover the whole library.
+- The choice is kept for the server and account you're signed in to.
+  Changing it rebuilds the library index in the background, so the Books
+  page's counts follow.
+
 ## Browsing Grimmory
 
 **Search Grimmory…** (first on the Books page), Continue reading, Recently added,
 All books (A–Z), **Libraries**, **Authors** (with search), **Series** (in
-series order, with search). Audiobooks are left out everywhere: Authors, Series and Libraries come from a local index of the
+series order, with search), **Genres** (Grimmory's categories, with how many
+books; each opens that genre's books A–Z, with search). Audiobooks are left out everywhere: Authors, Series and Libraries come from a local index of the
 readable books (built in the background, refreshed daily), so authors or
 series with only audiobooks don't appear, and the lists open instantly.
 To build it again now (books removed from Grimmory still listed, new ones
@@ -206,8 +243,25 @@ Catalog tab → Books → **Shelves** lists your shelves and smart (magic) shelv
 Settings → Accounts and services → Books → **Auto-download shelf** picks one: books on it that
 aren't on the Kindle download in the background through the download queue
 when Wi-Fi connects (at most every 30 minutes) and with "Download new books
-from the shelf now". Books taken off the shelf stay on the Kindle. (Idea from
-krisboho/connecto-library's Shelf Sync.)
+from the shelf now". Books taken off the shelf stay on the Kindle, unless
+Mirror the shelf is on. (Idea from krisboho/connecto-library's Shelf Sync;
+mirroring and keeping books up to date as in komadorirobin's Library Sync.)
+
+In the same menu, both off until you tick them:
+
+- **Mirror the shelf**: a book the shelf brought (or that was on the Kindle
+  while it was on the shelf) and that you then take off the shelf moves into
+  a **Taken off the shelf** folder in the books folder, with its reading
+  position and history; put it back on the shelf and it moves back (no
+  download). Nothing is deleted: empty that folder yourself when you like.
+  Books you downloaded yourself and never put on the shelf are never moved,
+  nor the book that's open, and nothing moves when the shelf couldn't be
+  read whole.
+- **Keep books up to date**: when a shelf book's title or authors change on
+  the server, the Kindle shows the new ones (as Book information's edit
+  would; a title you changed yourself is left alone). When its file changes
+  there (another file, or a different size: for example its metadata written
+  into it), it's downloaded again over the old one, keeping your place.
 
 ## Putting a book on a shelf
 

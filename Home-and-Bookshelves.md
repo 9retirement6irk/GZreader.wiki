@@ -129,7 +129,7 @@ Grimmory or BookOrbit, newest first: also the ones that aren't on this Kindle.
 - **Turn it on:** Settings → Home and tabs → Home → Widgets → Featured book (or
   Book strip) → *Recently read on every device*. It's one setting for both,
   and it's off until you choose it. It's listed when that widget's content is
-  *Recently read*.
+  *Recently read*. The setup guide asks too, after Library View.
 - **A book that isn't on this Kindle** has a small arrow in the corner of its
   cover. A tap shows its page, with *Download* and *Download & open*.
 - **Audiobooks show as cassettes**, the ones on the Kindle too. On the
@@ -171,8 +171,8 @@ With BookOrbit:
 A slot set to a number the other server doesn't have shows Read this week
 after you switch servers.
 
-**Tap the widget** for the reading stats page (on a Kindle with keys: Catalog →
-the Grimmory or BookOrbit card → Reading stats). With BookOrbit it shows the
+**Tap the widget** for the reading stats page (on a Kindle with keys: move to the
+widget with the 5-way and press). With BookOrbit it shows the
 last seven days as bars, the past year as a grid of days (darker for more
 reading), your reading goal and next badge as progress bars, the book you were
 reading a year ago, this year's finished books and the highlight of the day.
@@ -212,13 +212,23 @@ Daily paper**. → [Daily paper](Daily-Paper)
 While a book is open: its cover. From Home and menus: a random picture from
 the USB drive's `screensavers` folder (created by the setup guide), falling
 back to the Kindle's own sleep pictures. Chosen in the setup guide, or in
-**Settings → Sleep and wallpaper → Sleep → Wallpaper**: each sleep screen is a tile
+**Settings → Sleep and wallpaper → Wallpaper**: each sleep screen is a tile
 showing what it looks like (this one, the last book's cover, a picture from
 the screensavers folder, reading progress, book status, or the screen left
 as it is); tap one, or press its letter on a Kindle with keys. The cover's
 fill, rotation and fit, when to ignore a book's cover and the wake-up delay
 are in **Wallpaper options** next to it. (There is no custom image to
 choose, and no sleep-screen presets.)
+
+With a calendar set up (see [Calendar](Calendar)), there are two more tiles:
+**Today's calendar** (today in big with its events, then the next days that
+have events) and **This week's calendar** (the week, a day a row). See
+[Calendar → On the sleep screen](Calendar#on-the-sleep-screen).
+
+To mix them, keep any wallpaper and lay a small calendar card over it:
+**Settings → Sleep and wallpaper → Sleep → Calendar on the wallpaper**, at the
+top or at the bottom. A sleep screen message can go with it. See
+[Calendar → A calendar card over your wallpaper](Calendar#a-calendar-card-over-your-wallpaper).
 
 To have the cover fill the whole screen with no bars at the edges, tick
 **Wallpaper options → Border fill, rotation, and fit → Scale cover to fill
@@ -249,7 +259,7 @@ in your phone's browser; Kindles without Wi‑Fi on the
   you; photos only, no videos).
 - **Sleep screen**: *Book cover while reading, an Immich picture elsewhere*,
   or *An Immich picture, always*. These are also two more tiles in
-  **Settings → Sleep and wallpaper → Sleep → Wallpaper** once an album is chosen. With no
+  **Settings → Sleep and wallpaper → Wallpaper** once an album is chosen. With no
   pictures yet, the screensavers folder's show.
 - **Home wallpaper**: a picture from the album behind Home and the tabs
   (the same as **Settings → Sleep and wallpaper → Home background → Picture from Immich**).

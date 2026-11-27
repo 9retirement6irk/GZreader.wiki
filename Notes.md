@@ -15,6 +15,25 @@ API to `/api` are found too.
   the token (never your password) in GZreader's settings; it's never written
   to the log. An address without `https://` falls back to `http://` for a
   Memos on your home network.
+- **Connect with single sign-on:** if your Memos has an identity provider
+  set up (Memos → Settings → SSO), the setup page's Notes section also has
+  **Sign in with single sign-on (SSO)**: type the Memos address, press it,
+  and sign in at your identity provider. No access token to make.
+  - One-time setup, the same for every Kindle: add
+    `https://9retirement6irk.github.io/GZreader/oauth2-callback` as an extra
+    redirect URI on **Memos'** client at your identity provider, next to
+    Memos' own `…/auth/callback`. It's the same page as for Grimmory and
+    Immich ([Setup page and connections](Setup-Page-and-Connections#single-sign-on-sso--oidc));
+    the Notes section shows the address in use.
+  - After the sign-in the Kindle makes an access token of its own in Memos,
+    described "GZreader (*this Kindle*)", with no expiry, and signs the
+    sign-in's session out. Only that token is kept, so the Kindle stays
+    connected when your sign-in at the identity provider ends. To cut a
+    Kindle off, delete its token in Memos (Settings → My account → Access
+    Tokens).
+  - It needs a Memos whose API is at `/api` (Memos 26.10 or newer, or the
+    fork); with several identity providers in Memos, the first is used.
+    Kindles without Wi‑Fi (the sync page) still use an access token.
 - **Board:** the letter on a note (Q, W, E…) opens it, ◀ ▶ (or the page keys) turn pages, the 5-way
   moves around the notes.
   - **Keyboard Kindles:** **N** new note, **J** journal entry, **K** search, **G** tags,
@@ -24,8 +43,8 @@ API to `/api` are found too.
   - **Touch Kindles** have one row of buttons under the title: **Note** (a new
     note), **Draw** (a new note that opens on a page to draw on) and
     **Journal** (a journal entry), then icons for **Sort**, **Filter**,
-    **Layout**, **Search** and **Full screen** (an **X** while in full screen,
-    to leave it). Under it a row chooses what's shown: **All**, your three
+    **Layout** and **Search** (and an **X** while in full screen, to leave
+    it). Under it a row chooses what's shown: **All**, your three
     most used tags (and the tag being shown), and **Drawings** (only the
     notes with a drawing; tap it again for all). The one in use is in bold.
   - A **Kindle 4** has neither letter keys nor buttons: its **Menu** key on the board
@@ -61,10 +80,12 @@ API to `/api` are found too.
   - **Scroll up and down** (touch Kindles, compact notes; off until you
     turn it on): the Notes tab becomes one long page. A swipe or a drag up
     or down moves the notes exactly as far as your finger went, and a drag
-    moves them while your finger is still down (in steps, about five a
-    second: e-ink can't follow every movement, so the steps are shown
-    roughly; an opened note that's longer than the screen follows your
-    finger the same way). When your finger lifts, the page is shown once
+    moves them while your finger is still down. As in the Kindle's own
+    library, the notes around the screen are drawn once when the drag
+    starts, and each step only slides that picture along: about ten steps a
+    second, shown in quick black and white with pictures as dots. (An opened
+    note that's longer than the screen follows your finger too, in slower
+    steps.) When your finger lifts, the page is shown once
     more cleanly, without a flash (as a page turn is), so nothing is left
     standing twice. Only the part that moves is refreshed: the notes, not
     the buttons above them or the tab bar (in a note, not its top bar); notes cut
@@ -74,9 +95,8 @@ API to `/api` are found too.
     down that starts at the top of the screen still opens the quick panel.
     The tab bar and the buttons above the notes take taps as usual (before
     1.32, a note cut off at the bottom took the tab bar's taps).
-  - **Full screen: no tab bar** (also the full-screen icon on a touch Kindle,
-    and Menu on a Kindle 4) hides the tab bar at the bottom of the Notes tab, for more
-    notes on a page. The X where the icon was (or Layout) brings
+  - **Full screen: no tab bar** (in Layout, and Menu on a Kindle 4) hides the tab bar at the bottom of the Notes tab, for more
+    notes on a page. An X by the Search icon (or Layout) brings
     it back; Back or the quick panel's Home leave the tab.
 - **A note:** on touch Kindles, the drawing screen's top bar, as in the
   note editor: **←** (back to the board), the note's name with when it was
@@ -86,9 +106,8 @@ API to `/api` are found too.
   **⋮** and **Restore** instead. (The note editor's **⋮** and, for a note
   that's already there, the drawing screen's **⋮** have **Archive note**
   and **Delete note…** too: Archive saves what you changed first; Delete
-  asks, and drops what wasn't saved. The drawing screen also has both in
-  its top bar, beside **⋮**: a note that is only a drawing opens straight on
-  that screen.) Below it, the text
+  asks, and drops what wasn't saved. On the drawing screen they are in
+  **⋮** only.) Below it, the text
   in the note editor's font (the sticky notes on the
   Notes tab stay handwritten, in Patrick Hand) and formatted as Memos shows
   it: bold, italic, struck words, `code` and links (underlined), quotes
@@ -122,6 +141,15 @@ API to `/api` are found too.
   isn't changed. A colour PDF stays in colour: the Kindle shows it in greys
   as you draw (in colour on a colour Kindle), Memos in its colours. Each page is a picture of at most 1440 pixels on its longer
   side (smaller for a busy scan), so very small print is best zoomed in Memos.
+- **Mark up a book's page** (touch Kindles, Memos over Wi‑Fi): in a book,
+  the quick panel's **Mark up** takes the page as it is on the screen
+  (its highlights and status bars too) and opens the drawing screen on it,
+  the page under your ink like a notepaper (so there's no Paper icon). The
+  drawing is named for the book and its chapter ("Moby-Dick — Chapter 36.
+  The Quarter-Deck"; change it in the top bar if you like). Draw, write,
+  circle, pick tags with the tag icon; **Done** saves it to Memos straight
+  away, with no note text to write. The book itself isn't changed. The page is a picture of at most
+  1440 pixels on its longer side, in colour on a colour Kindle.
 - **Notes from Memos' rich editor** (Memos 26.11 and newer): its empty
   paragraphs (`&nbsp;`), characters written as codes (`&amp;`, `&#124;`) and
   backslash escapes (`\*`, `\#`) show as Memos shows them: blank lines and
@@ -205,6 +233,15 @@ API to `/api` are found too.
     over it (the bar in the kind's colour on a colour Kindle).
   - Save writes the note the way Memos' rich editor writes it. Lines you
     didn't change are kept exactly as they were.
+- **Emoji** (touch Kindles): the on-screen keyboard's **☺** key, beside
+  **⌥** (bottom left), turns the keys into emoji, the way Shift turns them to capitals.
+  Three rows of emoji, then a key for each kind (🕘 Recent, the ones you've
+  used, then Smileys, People, Animals and nature, Food, Travel and places,
+  Activities, Objects and Symbols; the one shown has a •). The bottom row has
+  **ABC** (back to the letters), **◀ ▶** (the page, on into the next kind),
+  the space bar (it shows the kind and page), **⌫** and **⮠**. A tap types an
+  emoji and the emoji stay up for more. They show in black (OpenMoji), in
+  colour on a colour Kindle.
 - **The on-screen keyboard** keeps **⮠ Enter** and **← →** on its letters page
   in boxes where you type several lines (notes, KOReader's text editor).
   One-line boxes (search, names, passwords) keep the shorter bottom row, with
@@ -335,11 +372,15 @@ API to `/api` are found too.
     lie over it and fold away.
   - **At the top:** **✕** (close; when you drew something it asks **Save**,
     **Discard changes** or **Keep drawing**), the drawing's name, then
-    (left to right) **All pages**, **Paper**, and the note's icons, as in the
-    note editor: a picture from Immich (put on the page), a tag, its space
-    and who can see it; then **⋮ Options** (**New page**, **Picture from Immich…** when Immich is
-    connected, **Erase page**, **Close without saving**)
-    and **Done** (keeps the drawings with the note). The small tab under the
+    (left to right) **All pages**, **Paper**, a picture from Immich (when
+    Immich is connected; put on the page), a tag, the note's space
+    and who can see it; then **⋮ Options** and **Done**. **⋮** holds only what
+    has no button of its own: **Close without saving**, and for a note that's
+    already there **Archive note** and **Delete note…** (a drawing not saved
+    yet has no note to archive or delete). On a narrow screen where the
+    picture icon doesn't fit the bar, **Picture from Immich…** is in ⋮. **Erase page** is the round
+    button at the bottom, left of the page buttons (Undo brings the page
+    back); a new page is the page buttons' **+**. **Done** (keeps the drawings with the note). The small tab under the
     bar **folds the bar away** so you can draw on the top of the page; the
     tab stays at the top edge to bring it back. **Pull down** from the bar
     (folded away: from the very top edge) for the [quick
@@ -393,7 +434,7 @@ API to `/api` are found too.
       on the Apple Newton. Go on writing after it, on its line or the next,
       and the words go into the same box. **Undo** brings the writing back
       as ink. How it's read is in the panel (**Read: …**) and in
-      [Settings → Notes → Handwriting to text](#handwriting-to-text).
+      [Settings → Accounts and services → Notes → Handwriting to text (on a Kindle with a pen: Settings → General → Pen)](#handwriting-to-text).
     - **Stickers:** the 935 Kid Pix stickers of the Memos fork's drawing
       sheet (animals, food, flags, vehicles, praise…). The first tap opens
       them: the category's name at the top lists the 42 categories, ‹ ›
@@ -410,8 +451,13 @@ API to `/api` are found too.
       a stroke it has to pass) and **Erase page**. It keeps up with the pen
       on a full page too.
     - **Lasso:** draw a loop around some strokes to choose them. A dashed
-      frame goes around them, with **Copy**, **Cut**, **Delete** and **To
-      text** beside it. **To text** reads the chosen writing and shows the
+      frame goes around them, with **Copy**, **Cut**, **Delete**, **To
+      text** and **Tidy** beside it. **Tidy** neatens the chosen writing
+      without reading it or changing its letters: a line that runs uphill
+      or downhill is made level, each word is set on the line, a word much
+      bigger or smaller than the rest is brought nearer their size, and the
+      gaps between words are made even. Shapes and highlighter are left as
+      they are; one Undo puts it back. **To text** reads the chosen writing and shows the
       words to check and change: **Convert** puts them in a text box where
       the writing was (one Undo brings the writing back), **Cancel** leaves
       it as it is. Drag from inside the frame to move them; drag a corner to make
@@ -481,13 +527,20 @@ API to `/api` are found too.
     order after sending, since Memos lists a note's newest attachment first). A page rubbed out to nothing is left out (or
     taken off the note, when it's already in Memos).
   - **Paper:** shows the papers as a grid of small square tiles, six to a row
-    (four on a narrow screen), as the Kindle Scribe's notebook templates:
-    **Blank**, **Medium ruled**, **Wide ruled** and **Narrow ruled** (each
-    also **with margin**: notebook paper, with a red margin line and three
-    punched holes), **Vertical ruled** (and **with margin**),
-    **Graph**, **Dotted**, **Checklist**, **Daily planner**, **Weekly
-    planner**, **Monthly planner**, **Habit tracker**, **Storyboard** and
-    **Music**, then your own. The page's paper has a thick border. Tap one
+    (four on a narrow screen): all thirty of the Kindle Scribe's notebook
+    templates, in its order. **Blank**; **Narrow**, **Medium** and **Wide
+    ruled** (each also **with margin**: notebook paper, with a red margin
+    line and three punched holes); **Legal pad** (yellow); **College rule**;
+    **Medium ruled top** and **bottom** (half the page ruled); **Vertical
+    ruled** (and **with margin**); **Graph** and **Graph large**;
+    **Dotted**, **Dotted top** and **bottom**; **Checklist small** and
+    **Checklist**; **2 Column**; **Daily planner**, **Weekly planner**,
+    **Weekly planner 2** (seven columns), **Monthly planner**; **Meeting
+    notes**; **Cornell note**; **Habit tracker**, **Storyboard** and
+    **Music**. Then your own. The papers are in colour (blue rules, red
+    margin lines, the legal pad's yellow, the planners' teal, green and
+    purple bands): a colour Kindle shows them so, in the chooser and under
+    your drawing, and so does Memos; the other Kindles show them grey. The page's paper has a thick border. Tap one
     to put the page on it; where there are more rows than fit, scroll with a
     finger. **A new drawing asks which paper first,** in a window over the
     Notes tab: tap one, then **Create** (**Cancel**, or a tap outside the
@@ -498,6 +551,10 @@ API to `/api` are found too.
     **Your own paper:** put a PNG file in `GZreader/app/settings/gzreader-notepaper`
     on the Kindle (at most 1440 pixels on its longer side and 600 KB); it's
     offered after the others, named after the file.
+    While you draw, **Paper** opens in the same window as a new drawing's,
+    over the drawing (in a journal entry's drawing too): tap a paper to
+    choose it, then **Done** to put the page on it; **Cancel**, or a tap
+    outside the window, leaves the page as it was.
     On a paper the ink goes on the screen a little more slowly than on a
     blank page, so it stays solid where it crosses the paper's lines. The
     same over a photo or a sticker, but only where the stroke crosses it:
@@ -556,6 +613,9 @@ API to `/api` are found too.
     finger has to land within a third of a second of the first (later, it's
     ignored as before); on the Scribe, two fingers zoom when the pen is
     away, and a whole hand, or any touch while the pen is near, doesn't.
+    While the fingers move, the page follows as a quick, slightly rougher
+    picture; it's drawn properly once they lift. Zoomed in, rubbing out a
+    line or Undo redraws only that place.
   - **With a pen** (Kindle Scribe): only the pen draws (unless the toolbar's
     pen / finger button is on finger). Fingers on the page
     draw nothing, and while the pen is near the screen, and for a moment
@@ -567,10 +627,16 @@ API to `/api` are found too.
     finger at the same time is ignored.
   - **The pen's side button** (Kindle Scribe, Premium Pen): hold it and the
     tip rubs out, like the pen's other end; let go and it draws again, with
-    the Pen tool still chosen. **Settings → Notes → Pen's shortcut button**
+    the Pen tool still chosen. **Settings → General → Pen → Pen's shortcut button**
     chooses what holding it does: **Eraser** (the default), or a writing
     tool: **Pen**, **Pencil**, **Fountain pen** or **Highlighter** (draw
     with it while the button is held, then you're back to the tool in hand).
+  - **The pen's eraser in a book** (a Kindle Scribe's Premium Pen, or a Kobo
+    with a pen and its eraser button): rub the eraser over a highlight and
+    it's removed, as **Delete** in its menu would (its note goes with it).
+    The tip works as before (a tap on a highlight opens its menu). Nothing
+    happens with a menu open over the book. **Settings → Notes → Pen's
+    eraser removes highlights** turns it off.
   - Not on Kindles syncing through a computer (the sync page doesn't send
     drawings).
 
@@ -683,7 +749,40 @@ API to `/api` are found too.
   (`settings/gzreader-notes.json`); new notes, edits, ticks and pins made
   without Wi‑Fi wait in a queue and are sent the next time the Notes tab can
   reach Memos ("not sent yet" on the note meanwhile). The Notes tab keeps
-  Wi‑Fi up while it's open (Wi‑Fi on Auto).
+  Wi‑Fi up while it's open (Wi‑Fi on Auto). The queue goes in order, so one
+  change that can't be sent holds the ones after it. A drawing's upload may
+  take up to five minutes on slow Wi‑Fi; if it's tried again, GZreader first
+  looks whether the note has that drawing already, so it isn't added twice.
+
+## A pen pal: the AI writes back
+
+With the [AI connection](Setup-Page-and-Connections#ai) set up, a drawing's
+top bar has **✦** (Write back). Write a question, a note or a few sums on the
+page with the pen and tap **✦**: the AI writes back under each one, in a
+handwriting font (Caveat) about the size of your writing. Your writing stays
+as you wrote it.
+
+- **Short answers**: a sentence or two (about 20 words). A longer one is cut
+  at the end of a sentence.
+- **Where it goes**: under its question when there's room; otherwise beside
+  it, or the nearest free place on the page as you see it (above, when you
+  wrote at the bottom). Never over your writing or another box, and never
+  below the bottom of the screen; when the page is full, the writing gets
+  smaller first.
+- **Several at once**: separate pieces of writing (two sums side by side, a
+  question under them) each get their own answer, under it and as wide as
+  the room beside it. The lines of one question are answered together.
+- **Follow-ups**: what was asked and answered earlier on the page goes along
+  with the next question, so "what is the square root of it?" follows on.
+- **What's asked**: only writing that hasn't been asked about yet. It's sent
+  as a black-and-white picture, its pieces boxed and numbered, never the rest
+  of the page, its pictures or your other notes. Wi‑Fi turns on for it.
+- **No Wi‑Fi, or no reply**: the box says so and waits. Tap **✦** to try
+  again, or open the page again later with Wi‑Fi on and it's asked by itself.
+- **The eraser** takes an answer off (Undo brings it back). Answers are
+  text boxes too: move one, change its words or delete it as any other.
+- Text boxes are drawn as ink on the page: the paper's lines show through
+  them. Memos shows the answers too, in a cursive font.
 
 ## Saving
 
@@ -718,25 +817,40 @@ API to `/api` are found too.
 ## Handwriting to text
 
 Settings → Notes → **Handwriting to text** says how your writing is read,
-for the text tool's **Write by hand** and the lasso's **To text**:
+for the keyboard's **✍** key, the text tool's **Write by hand** and the
+lasso's **To text**:
 
 - **On the Kindle** (the default): nothing leaves the Kindle and no Wi‑Fi is
   needed. It reads printed writing best: letters apart, English words and
   digits; joined-up writing much less well. The reader, its small model and
   its word list are [Ink Away](https://github.com/EmirErtorer/ink-away.koplugin)'s
   (MIT License; its notices are in the plugin's `data/handwriting/NOTICE.md`).
-- **Claude**: Anthropic's Claude reads it, joined-up writing too. Give it an
-  API key from console.anthropic.com (**Claude key**; paid by use, a few
-  words cost a tiny fraction of a cent). **Claude model** is
-  `claude-haiku-5-5` unless you change it.
-- **Online service (OpenAI-style)**: any service that reads pictures
-  through OpenAI's Chat Completions API: OpenAI, or a model you run
-  yourself. Give its **address** (`https://…/v1`; plain `http://` only to a
-  computer on your network), a **key** and a **model** that reads pictures.
+- **With AI**: the AI service you set up reads it, joined-up writing too.
+  It can be chosen once the [AI connection](Setup-Page-and-Connections#ai)
+  has a key. The row says which service that is (**With AI: Claude**).
 
-Online, only the writing being read is sent, as a black-and-white picture:
-never the page, its pictures or your other notes. Wi‑Fi turns on for it. The
-keys are kept with GZreader's other sign-ins, off the Kindle's USB drive,
-and never written to the log. If a reading fails, the writing stays as you
-wrote it and a message says why.
+The key isn't here any more: it is the AI connection's, under **Settings →
+Accounts and services → AI** (the row **AI key and service** in this menu
+opens the same page), and on the setup page's **AI** tab. The setup page's
+Notes tab still has **Handwriting to text**, to choose between the Kindle and
+AI. A key by itself sends nothing: your writing is read with AI only after
+you choose **With AI** here.
+
+With AI, only the writing being read is sent, as a black-and-white picture:
+never the page, its pictures or your other notes. Wi‑Fi turns on for it. If
+a reading fails, the writing stays as you wrote it and a message says why.
+
+### Writing on the keyboard
+
+On a touch Kindle, the on-screen keyboard's **🌐** key is **✍** (with more
+than one keyboard layout, hold 🌐 and pick ✍). It swaps the keys for a
+writing pad, in any text box: a search, a note, a title. Write a word or a
+few; a moment after you lift the pen it's read (the way chosen above) and
+typed into the box, with a space before it when it follows a word. The
+pad's own row has **⌨** (the keys again), **space**, **⌫** (hold it: the
+whole word) and **Enter**. On a Kindle with a pen, fingers don't write on
+the pad, so a resting hand leaves no marks; the pen's other end clears it.
+The keyboard opens on the pad next time if that's what you used last.
+**Handwriting on the keyboard (✍ key)**, the first row of Handwriting to
+text, turns the key off.
 

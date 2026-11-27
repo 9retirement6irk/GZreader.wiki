@@ -8,7 +8,7 @@ What works with BookOrbit today:
 |---|---|
 | Browse the Catalog: all books, libraries, collections (as shelves), SmartScopes (as magic shelves), authors, series, search | yes |
 | Covers | yes |
-| Download books (EPUB, PDF and the other formats the Kindle opens) | yes |
+| Download books (EPUB, PDF and the other formats the Kindle opens), with the book's size and time left once it starts (a read-aloud EPUB sent text-only shows only how much has come: BookOrbit makes that copy as it sends it) | yes |
 | Auto-download a shelf (a BookOrbit collection) | yes |
 | Reading progress, both ways (the exact page; BookOrbit converts it for its web reader) | yes |
 | Books already on the Kindle matched to BookOrbit's (by the file's fingerprint) | yes |
@@ -19,6 +19,8 @@ What works with BookOrbit today:
 | Setting a book's read status from the Kindle | not yet (BookOrbit works it out from your progress) |
 | Putting books on your collections and taking them off, from a book's menu (needs an API key, below) | yes |
 | Audiobooks: list, covers, download with resume, chapters, listening position both ways (needs an API key, below) | yes |
+| Genres on the Catalog's Books and Audiobooks pages (BookOrbit's genres; needs an API key, below: its e-reader catalog has none) | yes |
+| A magazine library: the Catalog's Magazines page, drawn as a magazine stand, and kept off the Books page ([Magazines](Grimmory-Library#magazines)) | yes |
 | Requesting a book or audiobook BookOrbit doesn't have, and seeing what became of it (needs an API key, below) | yes |
 | Home's reading stats widget and the reading stats page, from BookOrbit's numbers ([Home and bookshelves](Home-and-Bookshelves#reading-stats-on-home)) | yes |
 | Home's recently read from every device, also what isn't on this Kindle ([Home and bookshelves](Home-and-Bookshelves#recently-read-on-every-device)) | yes (audiobooks: with an API key) |
@@ -41,8 +43,8 @@ That user name and password are what GZreader asks for. Your website user name, 
 
 Any of these:
 
-- **The setup guide** (on the first start, or Settings → General → Setup Guide): answer **With BookOrbit, my book server** to *How will you use GZreader?*, then *Set up from a browser* or *Type my BookOrbit login here*.
-- **The setup page** (Settings → Accounts and services → Books → Connect from your browser, then scan the code): on its **Books** tab, under **Book server**, choose **BookOrbit** (the heading changes to BookOrbit and the form to BookOrbit's). Enter BookOrbit's address, then either paste an **API key** and press **Connect with the API key** (the easy way: see [Signing in with just an API key](#signing-in-with-just-an-api-key)), or open **Use the KOReader sync user name and password instead**. There is no single sign-on for BookOrbit: its e-reader sign-in doesn't have one.
+- **The setup guide** (on the first start, or Settings → General → Setup Guide): its first page, *Set up GZreader*, asks how: **With my phone** (set up from a browser) or **On this device** (tick **BookOrbit**, and at the guide's last page type your BookOrbit login).
+- **The setup page** (Settings → Accounts and services → Books → the first row → Connect from your browser, then scan the code): on its **Books** tab, under **Book server**, choose **BookOrbit** (the heading changes to BookOrbit and the form to BookOrbit's). Enter BookOrbit's address, then either paste an **API key** and press **Connect with the API key** (the easy way: see [Signing in with just an API key](#signing-in-with-just-an-api-key)), or open **Use the KOReader sync user name and password instead**. There is no single sign-on for BookOrbit: its e-reader sign-in doesn't have one.
 - **On the Kindle**: Settings → Accounts and services → Books → **Connect to BookOrbit by typing**.
 - **In the Catalog**, when you aren't signed in: the server tile at the bottom → **Connect to BookOrbit by typing**.
 
@@ -61,7 +63,8 @@ Signing in to BookOrbit signs this Kindle out of Grimmory (and the other way rou
 ## Reading progress
 
 - Sent while you read (every few pages), when you close the book and when the Kindle sleeps; kept and sent later if Wi-Fi is off.
-- When you open a book, GZreader looks at where BookOrbit has it. Further on: it goes there. Earlier (another device went back): it asks.
+- When you open a book, GZreader looks at where BookOrbit has it. Further on: it goes there. Earlier (another device went back): it asks. It doesn't ask while this Kindle has a newer position still waiting to be sent (BookOrbit is only behind because that hasn't reached it), nor again about a position you said **Stay here** to.
+- A position BookOrbit refuses for a reason that isn't the book (sync switched off, or a firewall in front of it) isn't thrown away: it waits on the Kindle and is sent once it gets through, and a message says why once.
 - Sync now, in the book's quick panel, does the same on request.
 - BookOrbit shows the percentage KOReader shows in its footer.
 
@@ -106,6 +109,7 @@ Which feature needs what:
 | On the Kindle | Access | Extra permission |
 |---|---|---|
 | Audiobooks: listing and downloading | Read only | none |
+| Genres | Read only | none |
 | Audiobooks: where you stopped listening | Read and write | none |
 | Adding books to collections and taking them off | Read and write | none |
 | Requesting books, My book requests | Read and write | Request books |
@@ -121,9 +125,62 @@ In BookOrbit's **Settings → Devices → KOReader**, for the sync sign-in the K
 |---|---|---|
 | **Progress sync** | **on** | off, the Kindle can't sign in at all |
 | **Hide audiobook-only books** | either | GZreader leaves audiobook-only books out of its book lists anyway and lists audiobooks through the API key. On (BookOrbit's default) makes the book lists a little quicker to fetch |
-| **Read-aloud EPUB delivery** | **Automatic** (BookOrbit's default) or **Text-only EPUB** | a Kindle can't play an EPUB's narration, and the original files with narration are much bigger. Automatic sends the text-only copy when it can and the original otherwise; Text-only refuses a book it can't make a safe copy of. With **Original EPUB with narration** every such book arrives at full size |
+| **Read-aloud EPUB delivery** | **Original EPUB with narration** on a Kindle with sound (Scribe, Paperwhite 5 and newer over Bluetooth; Kindle 2, 3, DX, Touch with a headphone socket) to hear the narration; otherwise **Automatic** (BookOrbit's default) or **Text-only EPUB** | a Kindle with sound plays a read-along book's own narration, the sentence highlighted (Quick panel → **Read aloud**, see below). Whatever is set here, downloading a read-along book asks **Narrated book** or **Book only**. The original files are much bigger. Automatic sends the text-only copy when it can and the original otherwise; Text-only refuses a book it can't make a safe copy of |
 
 When the Kindle makes the sync sign-in itself (signing in with just an API key, on an account with none), it sends only a user name and a password, so these stay on BookOrbit's defaults: Progress sync on, audiobook-only books hidden, delivery Automatic. It never changes a sign-in that exists: those settings are shared with your other e-readers. If the key can see the sign-in and delivery is set to Original, the setup page says so and where to change it.
+
+## Read-along books: the narration
+
+A narrated EPUB (BookOrbit's read-along books sent with their narration, or
+any EPUB 3 with "media overlays") plays its own narration on a Kindle with
+sound.
+
+- **Downloading one**: its page has **With narration** (with its size) and
+  **Book only** (the text and pictures: much smaller) over Download; pick
+  one, then Download. Until BookOrbit has made the book-only copy once, its
+  size is worked out from the narrated copy less its audio (shown with ≈;
+  this needs the API key).
+- **Every download has the same page**: a book from the Catalog's Books
+  page, an audiobook from its Audiobooks page, and a book or audiobook on
+  Home that isn't on the Kindle. It shows the cover, the title, the author,
+  the rating BookOrbit fetched (Goodreads first, else Hardcover and the
+  others), the genres, the pages, year and publisher, for an audiobook how
+  long it is and who reads it, and the description. Over **Download** are
+  the choices, each with its size: **Narrated book**, **Ebook only**,
+  **Audiobook only** for a book that has both (the audiobook chosen first
+  on the Audiobooks page), or **With narration** / **Book only** for a
+  narrated book alone. With the audiobook chosen the button is **Download &
+  listen**. (The rating needs the API key.)
+  Downloading from elsewhere (the Catalog's lists) asks **Narrated book** or
+  **Book only**.
+- **Already on the Kindle without its narration**: hold the book on Home or
+  in Downloads → **Download with narration**. BookOrbit's narrated copy
+  replaces the one on the Kindle, in the same place, so your page,
+  highlights and notes stay. (Close the book first.)
+- **Opening one** asks **Read**, **Read with narration** or **Listen as
+  audiobook**:
+  - *Read with narration*: the book, its narration playing from where you
+    are, the sentence being read highlighted and the pages turning with it.
+  - *Listen as audiobook*: the audiobook player, with the book's chapters,
+    the sleep timer and the cover. If BookOrbit's audiobook of the same
+    book is downloaded, that plays; otherwise the book's own narration,
+    copied out of it once (nothing to download; it then shows in
+    Downloads → Audiobooks too). It starts where the narration was; opening
+    the book after listening goes to where the audiobook was.
+- **In the book**, the quick panel's **Read aloud** plays the narration from
+  this page (tap again to stop). Books without narration are read aloud with
+  the Kindle's voice, as before; Settings → Audio → **Narrated books** can
+  read narrated books with the Kindle's voice too, and turn the question
+  off (they then open as books).
+- **On Home**, Recently read on every device shows a book and its BookOrbit
+  audiobook once; tapped, it asks Read or Listen (or, when the narrated book
+  is on the Kindle, the three choices above).
+
+The narration's audio is copied out of the book the first time it plays,
+into GZreader's cache; a book's audio not played for 60 days is removed,
+and the oldest go first when the cache is over 2 GB. MP3 narration plays;
+the audio test (Settings → Audio → Test audiobook playback) has to have
+found a player for MP3 on Kindles without Bluetooth.
 
 ## Signing in with just an API key
 
@@ -146,9 +203,11 @@ If BookOrbit says the key can't see the sync sign-in, the key was made without *
 BookOrbit keeps its audiobook routes apart from the e-reader sign-in, so audiobooks need a second credential: an **API key**.
 
 1. In BookOrbit: **Settings → You → API keys → Create API key**, filled in as in [The API key](#the-api-key-what-to-tick) below. BookOrbit shows it once (it starts with `bok_`).
-2. Give it to the Kindle, either on the setup page (under the BookOrbit connection: *API key (audiobooks, collections, book requests)*) or on the Kindle: Settings → Accounts and services → Books → **BookOrbit API key**.
+2. Give it to the Kindle, either on the setup page (under the BookOrbit connection: *API key (audiobooks, collections, book requests)*) or on the Kindle: Settings → Accounts and services → Books → **Connected to BookOrbit as …** → **BookOrbit API key**.
 
 Then the Catalog's Audiobooks page lists BookOrbit's audiobooks. Downloading, chapters and playing work as with Grimmory's; an interrupted download continues where it stopped. Where you stopped listening is sent to BookOrbit and, when you start an audiobook, taken from it if BookOrbit's place is more than a minute from the Kindle's.
+
+Which books count as audiobooks: every book with at least one audio file (M4B, MP3, M4A, FLAC, OGG or Opus), in any library the API key may see. A book with both an EPUB and audio files is on the Books pages as an ebook and on the Audiobooks page as an audiobook. A read-aloud EPUB on its own (narration inside the EPUB, no separate audio files) isn't an audiobook here: the Kindle can't play that narration, so it's a book, and BookOrbit sends it text-only unless you chose "Original EPUB with narration".
 
 The same key lets the Kindle change your **collections**: a book's menu gets *Add to shelf* and *Remove from shelf*, listing the collections that are yours (not ones shared with you). A change shows on the Kindle at once and is sent to BookOrbit when there's Wi-Fi. Without the key, collections can still be browsed and auto-downloaded; the menu says where to enter the key.
 
@@ -156,10 +215,22 @@ The same key lets the Kindle change your **collections**: a book's menu gets *Ad
 
 If your BookOrbit has requests set up, the Kindle can ask for a book it doesn't have. This uses the API key, which needs **Request books** ticked when you make it (and your account allowed to request books).
 
-1. Catalog → the **BookOrbit** card → **Request a book**.
+Signed in to BookOrbit, the Catalog has a **Requests** page, the first of its
+pages: from Books, swipe back (past Magazines if you have that page).
+
+1. Catalog → **Requests** → **Request a book…**.
 2. Type the title and, if you like, the author, then choose **Book** or **Audiobook**.
 
-**My book requests** in the same card lists what you asked for with its state (waiting for approval, approved, searching, downloading, in the library, declined…). Tap one for its details and any note from whoever decided; one that isn't finished can be cancelled there. If someone already asked for the same book, you're added to their request. When a request arrives it's in the Catalog like any other book (use **Rebuild library** if it isn't showing yet). The list is BookOrbit's each time: nothing about requests is kept on the Kindle.
+In the Bookshelf view the page is the shop's **order desk**:
+
+- **On order**: each request still on its way is an order slip clipped to a rail, with its title, author, book or audiobook, four dots for how far it is (asked, approved, being found, in the library) and its state stamped below.
+- **Arrived**: what came in stands on the shelf, a book as its cover and an audiobook as a cassette.
+- **The counter**: the order pad is **Request a book…**; the **Didn't arrive** drawer holds what was declined, cancelled or failed.
+- When there are more than fit, a **+N more** tag (or the row's sign) opens that group as a list.
+- On a colour Kindle the stamps' frames are in colour: amber waiting, blue on its way, green arrived.
+- On Kindles with keys, the 5-way moves between the slips, the shelf and the counter, and the letters open them.
+
+In the other views the page is a list of what you asked for with its state (waiting for approval, approved, searching, downloading, in the library, declined…). Either way, tap one for its details and any note from whoever decided; one that isn't finished can be cancelled there. If someone already asked for the same book, you're added to their request. When a request arrives it's in the Catalog like any other book (use **Rebuild library** if it isn't showing yet). The list is BookOrbit's each time: nothing about requests is kept on the Kindle.
 
 - When you save a key on the setup page, the page says BookOrbit accepted it and what the key can do: whether it may request books and whether it could sign in by itself. A box left unticked in BookOrbit shows there at once.
 - The key is checked when you enter it, kept on the Kindle's own disk, never shown again and never written to the log.
@@ -291,5 +362,6 @@ BookOrbit is its own project, under the GNU AGPL version 3 with additional terms
 
 - **"Wrong user name or password…"**: it wants the KOReader sync ones (above). The same message appears if the address is another server's, such as Grimmory's.
 - **"BookOrbit has sync switched off…"**: switch **Progress sync** on in BookOrbit's Settings → Devices → KOReader.
+- **"Something in front of BookOrbit refused this (HTTP 403)…"**: a firewall or proxy between the Kindle and BookOrbit blocked the request, not BookOrbit. A web application firewall with the OWASP Core Rule Set can take the place in the book that GZreader sends (`/body/DocFragment[4]/body/p[2]/text().0`) for a shell command: rules 932130 and 932235 match it. Let BookOrbit's KOReader sync addresses through: an exception for `/api/v1/koreader/` on its host, or those two rules switched off there.
 - **"That address answered, but not as BookOrbit"**: check the address; an old BookOrbit may not have the e-reader catalog.
 - Send the diagnostic log (Settings → Privacy and diagnostics) if it's something else: look for lines starting `BookOrbit`.

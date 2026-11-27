@@ -160,7 +160,7 @@ What GZreader does to be quick on the Kindle 3 and other old Kindles.
   book, 20 page turns, the quick panel and moves on Home, against
   `perf_baseline.json` (more than 50% more CPU fails the check).
 
-- Covers are pre-sized (Settings → General → Performance → Pre-size covers). ZenOS scales
+- Covers are pre-sized (Settings → Privacy and diagnostics → Advanced → Performance → Pre-size covers). ZenOS scales
   every cover to the exact size of where it's shown; on the Kindle 3 that took
   ~4 s of CPU per Home screen (the cover strip), and its memory cache starts
   empty after every restart. GZreader keeps each final-size cover as a raw
@@ -190,6 +190,11 @@ What GZreader does to be quick on the Kindle 3 and other old Kindles.
   worth of books; JSON null still decodes to nil, and lists that must stay
   lists when empty are marked with `Json.list()`. LuaJSON is used if
   rapidjson doesn't load or refuses something.
+- **Base64 through LuaSocket's C codec** (`gzreader_b64.lua`): a photo in a
+  drawing is kept as base64 text. KOReader's own decoder is written in Lua:
+  on the Scribe model a 1.9 MB photo took 3.2 s to unpack, 95% of the time
+  the page took to draw, and 0.08 s with the C one. Drawings' pictures and
+  saved files, papers and stickers use it.
 - **The library copy on Kindles without Wi‑Fi** (`gzreader_offlineapi.lua`):
   decoded (rapidjson) when the Grimmory tab or a sync needs it, let go a
   minute after its last use and when a book starts to open, instead of
@@ -231,7 +236,7 @@ What GZreader does to be quick on the Kindle 3 and other old Kindles.
   so a 2,000-book index is 40 requests: now on one connection. Off: a file
   named `gz-no-keepalive` in the `koreader` folder.
 - **Request helper (experimental, off by default)** (`gzreader_reqhelper.lua`):
-  with Settings → General → Performance → Keep connections open
+  with Settings → Privacy and diagnostics → Advanced → Performance → Keep connections open
   (experimental) ticked (or a file named `gz-request-helper` in the
   `koreader` folder; not offered on Kindles without Wi‑Fi), a small
   separate LuaJIT process runs while Wi‑Fi is on and keeps the connections

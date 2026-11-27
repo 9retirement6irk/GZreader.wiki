@@ -29,6 +29,9 @@ you came from; without JavaScript they're one under the other):
   CalDAV account.
 - **House** (Kindles with Wi‑Fi): your Home Assistant address and a
   long-lived access token, or disconnect ([House](House)).
+- **Recipes** (Kindles with Wi‑Fi): your Mealie address with an API token, or
+  *Sign in with single sign-on* for a Mealie that uses an identity provider,
+  or disconnect ([Recipes](Recipes)).
 - **Music** (Kindles with audio): *Sign in with Plex* (Plex's own sign-in
   page, which comes back to the setup page), the Plex server to use, sign out.
 - **Immich**: your Immich address and an API key, the album, whether its
@@ -85,6 +88,39 @@ You need the address and an API key (Immich → Account Settings → API Keys;
 at least `album.read`, `asset.read` and `asset.view`). What it does and its
 settings: [Home and bookshelves](Home-and-Bookshelves#pictures-from-immich).
 
+### Immich with single sign-on
+
+If your Immich has OAuth turned on (Administration → Settings →
+Authentication), you don't need to make an API key yourself: on the setup
+page's Immich tab, type the address and press **Sign in with single sign-on
+(SSO)**. You sign in at your identity provider, and the Kindle is connected.
+
+One-time setup, the same for every Kindle: add
+
+    https://9retirement6irk.github.io/GZreader/oauth2-callback
+
+as an extra redirect URI on **Immich's** client at your identity provider
+(next to Immich's own `…/auth/login`, `…/user-settings` and
+`app.immich:///oauth-callback`). It's the same page as for
+[Grimmory's single sign-on](#single-sign-on-sso--oidc), and it follows the
+same *Redirect* choice (your own copy of the page, or this Kindle's own
+address); the Immich tab shows the address in use.
+
+What the Kindle keeps: after the sign-in it makes an API key of its own in
+Immich, named "GZreader (*this Kindle*)", with `album.read`, `asset.read`,
+`asset.view` and `user.read`, and ends the sign-in's session. Only that key
+is kept (never logged), as when you paste one, so the Kindle stays connected
+when your sign-in at the identity provider ends. To cut a Kindle off, delete
+its key in Immich (Account Settings → API Keys); **Disconnect** on the
+Kindle forgets the key but leaves it listed there.
+
+- The phone has to be on the Kindle's Wi‑Fi while signing in, as for the rest
+  of the setup page.
+- Through the hand-off page, your identity provider has to offer PKCE
+  (Authentik, Pocket ID, Authelia and Keycloak do). Without it, use
+  *Redirect: this Kindle's own address*, or an API key.
+- Kindles without Wi‑Fi (the sync page) still use an API key.
+
 ## Connect to Grimmory
 
 *(Using BookOrbit instead of Grimmory? Choose **BookOrbit** under **Book server** in the same form: see [BookOrbit](BookOrbit).)*
@@ -99,9 +135,15 @@ diagnostics; updates in Settings → General → Software update.
 - **Connect with QR code**: opens the setup page (above) at its Grimmory
   section. The Kindle keeps only Grimmory's login tokens (never the
   password).
-- **Connect by typing**: the same, using the Kindle's keyboard.
+- **Connect to Grimmory by typing** / **Connect to BookOrbit by typing**: the
+  same, using the Kindle's keyboard. The server you're signed in to has its
+  row first; the other one is there to switch to it.
 
 ### Single sign-on (SSO / OIDC)
+
+(Grimmory only: signed in to BookOrbit, Settings → Accounts and services →
+Books has no single sign-on row. BookOrbit's KOReader sign-in is a user name
+and password, or the API key.)
 
 If Grimmory has SSO turned on, the setup page shows **Sign in with <provider>**.
 One-time setup, the same for every Kindle: add
@@ -112,8 +154,8 @@ as an extra redirect URI on Grimmory's client at your identity provider
 (Authentik, Pocket ID, Authelia, Keycloak…), next to Grimmory's own
 `…/oauth2-callback`. If `ALLOWED_ORIGINS` is set in Grimmory, add
 `https://9retirement6irk.github.io` there too. The address is also shown on the
-setup page and under **Settings → Accounts and services → Books → Single sign-on (SSO)
-→ How to set it up**.
+setup page and under **Settings → Accounts and services → Books → (the first row,
+Connected to Grimmory as … or Not connected) → Single sign-on (SSO) → How to set it up**.
 
 How it works: the identity provider sends the phone back to that page
 ([docs/oauth2-callback.html](https://github.com/9retirement6irk/GZreader/blob/main/docs/oauth2-callback.html), a few lines of
@@ -146,17 +188,126 @@ Under **Single sign-on (SSO)** you can also choose:
   `http://<kindle-ip>:8642` to `ALLOWED_ORIGINS` if it's set). Kindles that
   already signed in this way keep using it.
 
+## AI
+
+**Settings → Accounts and services → AI**, and the setup page's **AI** tab
+(*Set up from your browser (QR code)* at the top of that settings page opens
+it there). One key of your own for everything in GZreader that asks an AI
+service something:
+
+- [handwriting to text](Notes#handwriting-to-text) on Kindles that draw;
+- the daily paper's [AI edition](Daily-Paper#the-ai-edition): a summary of
+  each story;
+- whatever uses AI next.
+
+Two kinds of service:
+
+- **Claude** (Anthropic): an API key from console.anthropic.com → API keys
+  (**Claude key**; paid by use: reading a few handwritten words costs a
+  fraction of a cent). **Claude model** is `claude-haiku-5-5` unless you
+  change it.
+- **Online service (OpenAI-style)**: any service that speaks OpenAI's Chat
+  Completions API: OpenAI, or a model you run yourself. Give its **address**
+  (`https://…/v1`; plain `http://` only to a computer on your network), a
+  **key** and a **model**. For handwriting the model must read pictures.
+
+**Story guide** (in a book, the quick panel's tile, with a key set up; books
+that reflow, such as EPUBs): **People**, **Places** and **Terms** up to
+where you are (each with a line on who or what it is, and in how many parts
+it came up), then **So far**: what happened, or what was explained, in each
+part. It's made from the book's own text, a part (a chapter) at a time: the
+first time, it asks before sending the text you've read (it says about how
+many words); each finished part is kept with the book, so later only what
+you've read since goes. Sent: the book's title and author, and the parts'
+text (about 9,000 words of a part at most). It's told to use only that text,
+so nothing after your page is given away. An AI made it and it can be
+wrong.
+
+BookOrbit builds story guides on the server, but serves them only to its
+own iPhone app (its server asks for Apple's App Attest and refuses API
+keys), so GZreader can't show BookOrbit's: it makes its own from the book.
+
+With both set up, the one ticked is used. **Try it** asks the service for
+one word, to check the key, the model and the address. **Used for** lists
+what uses the key now. **Remove the keys** takes both off the Kindle.
+
+A key by itself sends nothing. Each use is switched on where it lives
+(handwriting: Settings → Notes → Handwriting to text → With AI; the paper:
+Daily paper → AI edition), and then only what it needs is sent: the writing
+being read, as a black-and-white picture, or a news story's headline and
+text for its summary. Wi‑Fi turns on for it.
+
+The setup page never shows a saved key back: it says the key is set, and a
+key field left empty keeps it. Keys are kept with GZreader's other sign-ins,
+off the Kindle's USB drive, and never written to the log. Kindles without
+Wi‑Fi (Kindle 2, DX) have no AI row.
+
+### Explain what you selected
+
+With an AI key set up, the menu that comes up when you select text in a book
+has a **question mark**. Tap it and the service is asked to explain the
+selected text: a word or a name as it's meant there, or what a longer
+passage is saying, in about 150 words and without giving away what happens
+later. The answer shows in a window over the page, under the text you
+selected. It also works from an existing highlight's menu.
+
+Under the answer are four buttons that carry on about the same selection:
+
+- **Ask…**: type a question of your own about it.
+- **Simpler**: the selected text said again in simpler words.
+- **Summarize**: a few sentences.
+- **Translate…**: pick a language.
+
+The window then shows the new answer first, with what you asked over it, and
+the earlier ones under **Earlier**. Each new question goes with the
+conversation so far, so "it" is understood.
+
+**Dictionary with AI.** With a key set up, the selection menu's
+**Dictionary** asks your AI service what the word or phrase means in the
+sentence it's in: how it's said, its part of speech, its meaning there, other
+common meanings, a few synonyms and where it comes from. The answer comes in
+the same window with the same buttons, and **Built-in dictionary** under them
+opens the Kindle's own dictionaries for the word. Sent: the word or phrase,
+the sentence round it (in a PDF, the word alone), and the book's title and
+author. Turn it off in **Settings → Accounts and services → AI → Dictionary
+with AI**: Dictionary is then the Kindle's own, as before. A long press on a
+single word that opens the dictionary straight away (KOReader's "Dictionary
+on single word selection") still opens the Kindle's own.
+
+**Keeping an answer.** Under those is **Save as a note on this text**: the
+text you selected becomes a highlight and the newest answer its note, signed
+as an AI's (a question you typed is kept over its answer). From an existing
+highlight's menu the button is **Add to the highlight's note**, and the
+answer goes under the note that's there. Another answer in the same window
+can be added under the first with the same button. The note is an ordinary one from then on: it
+shows in the book, and goes to BookOrbit or Grimmory with your other
+highlights and notes.
+
+**Translate with AI.** With a key set up, the selection menu's **Translate**
+opens a list of languages: GZreader's own language first (or the one you
+picked last), then fourteen others. The translation comes from your AI
+service, in the same window with the same four buttons. The list's last row,
+**Without AI (Google Translate)**, is the translator that was there
+before.
+
+Sent, only when you tap one of these: the selected text (its first
+3,000 characters or so), the book's title and author, and that window's own
+questions and answers. Nothing else of the book. Nothing asked or answered
+is kept once the window closes (unless you saved it as a note), or written to the log. An AI wrote the
+answers and they can be wrong; the window says so. Without a key there is no
+question mark, and Translate is KOReader's own.
+
 ## Copy connections from another GZreader
 
 Set one GZreader up and copy its connections to the others over the Wi‑Fi,
 instead of scanning the QR code on each:
 
 1. On the one that has them: **Send connections to another GZreader**
-   (Settings → General → Transfer → Copy to or from another GZreader, or its setup
+   (Settings → General → Transfer or reset → Copy to or from another GZreader, or its setup
    guide's first page). It shows its name ("Kindle Paperwhite 3 · 3F2A"), a
    6-digit PIN and what it has.
 2. On the new one: **Copy from another GZreader** (the setup guide's first
-   page, Settings → General → Transfer → Copy to or from another GZreader, the Notes
+   page, Settings → General → Transfer or reset → Copy to or from another GZreader, the Notes
    or Calendar tab while not connected, Settings → Accounts and services → Books). It
    lists the GZreader devices sending on the Wi‑Fi; pick it and enter the PIN.
 3. Tick what to copy (everything this one doesn't have yet; from the Notes tab

@@ -2,8 +2,10 @@ Books whose pages are pictures (scanned pages, comics as EPUB) are fitted to the
 
 ## Fit pictures and its options
 
-In a book, the quick panel's **Fit pictures** fits the book's pictures to the
-screen when they aren't. When they are, it opens its options:
+In a book, **Fit pictures** in reader controls' **Layout** (a
+swipe up from the bottom, or the quick panel's Reader tools) fits the book's
+pictures to the screen when it's on, and puts the book back when it's off.
+Hold it for its options:
 
 - **Bigger when the bars are hidden** (on unless turned off): when a tap
   hides the title bar and the status bar, the pictures grow into the room
@@ -31,7 +33,7 @@ text back on the page.
 GZreader then adds a book style tweak (`img { height: 100%; width: auto;
 max-width: 100% }`, no margins/padding), sets the book's page margins to 0
 and turns on smooth image scaling, keeping the old settings for when it's
-turned off (the quick panel → Fit pictures, in a book). Checked with the
+turned off (reader controls → Layout → Fit pictures, in a book). Checked with the
 Kindle's own crengine.
 
 `100%` is the page area between the top and bottom margins (ZenOS adds its
@@ -65,7 +67,18 @@ the pictures are fitted, its text doesn't count when the book is recognized
 width is dropped so the picture is centred and fills the screen. A book
 fitted before the fix is fitted again once when it opens, and one found not
 to be a picture book before it is checked again (unless Fit pictures was
-turned off in it). Its pictures aren't measured first: every one is a page
+turned off in it). The layer's style rules are found in the book's CSS files
+and in the pages' own `<style>` blocks (a converter that writes them into
+every page: such a book showed each page's picture, then a page of its text).
+The page's own size in the book (1700 × 2200 px on its page block, say) is
+dropped from every block around the picture, not only the body: on a screen
+wider than that the picture was held to that width, and on a narrower one
+pushed to the right and cut off. And a fixed-layout book's pages are fitted
+by the side that fills the room: a page narrower than the screen's shape is
+as tall as the room, a wider one as wide as the screen. A letter-size
+magazine page on a 3:4 screen (a Scribe) is in between: fitted by its height
+with the bars shown, by its width once a tap hides them, changing by itself.
+Its pictures aren't measured first: every one is a page
 (The BOOK's 410 pictures, 264 MB, were read for 13 minutes in the background
 on a Paperwhite 3, and the job then failed). A very big book is slow to open
 whatever GZreader does: KOReader's EPUB engine reads the whole file each time

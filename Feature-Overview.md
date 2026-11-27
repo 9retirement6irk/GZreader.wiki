@@ -3,7 +3,7 @@ What GZreader does, in short, with where to read more. It connects an e-reader t
 ## Reading and your library
 
 - **Reading** — EPUB, PDF, MOBI, AZW3, FB2, CBZ, TXT and more in KOReader's reader, with the ZenOS interface, a built-in dictionary and the quick panel for layout, fonts and light. → [Using GZreader](Using-GZreader)
-- **Catalog** — one tab, three pages you swipe between: Books, Audiobooks and Music. Search and browse your [Grimmory](https://grimmory.org) server laid out like a bookshop: Continue reading, Recently added, All books, Libraries, Shelves (and magic shelves), Authors, Series. Lists open at once from a saved copy. → [Grimmory library](Grimmory-Library)
+- **Catalog** — one tab, up to five pages you swipe between, in an order you can change: Requests, Magazines, Books (where it opens), Audiobooks and Music. Search and browse your [Grimmory](https://grimmory.org) server laid out like a bookshop: Continue reading, Recently added, All books, Libraries, Shelves (and magic shelves), Authors, Series. Lists open at once from a saved copy. → [Grimmory library](Grimmory-Library)
 - **Downloads in the background** — with a progress bar, a queue, resuming after a dropped connection or a restart, and an auto-download shelf. → [Grimmory library](Grimmory-Library#home-folder-and-downloads)
 - **Sync with Grimmory** — reading position (to the exact place, as an EPUB CFI the web reader understands), bookmarks, highlights and notes (both ways, with a three-way merge), ratings and reading sessions. → [Grimmory sync](Grimmory-Sync)
 - **Bookshelves** — books stand on shelves, spines out, the selected one turns to show its cover; audiobooks as a cassette walkman, music as a CD player. Also lists and tiles. → [Home and bookshelves](Home-and-Bookshelves)
@@ -33,6 +33,7 @@ What GZreader does, in short, with where to read more. It connects an e-reader t
 - **Read aloud** — any EPUB, MOBI, AZW3, FB2 or TXT in the Kindle's own voice, the sentence highlighted and pages turning by themselves (Kindle 2, 3, DX, Touch; on Bluetooth Kindles in Amazon's voice). → [Audiobooks and read aloud](Audiobooks-and-Read-Aloud#read-aloud-kindle-2-3-dx-text-to-speech)
 - **Bluetooth** — pair and connect headphones or a speaker from Settings on the Kindles that have Bluetooth (Scribe, Paperwhite 5 and newer…). → [Bluetooth](Bluetooth)
 - **House** — your [Home Assistant](https://www.home-assistant.io) rooms: lights, switches, thermostats, locks, garage doors and scenes to switch from the Kindle, straight over your Wi‑Fi (Kindles with Wi‑Fi). → [House](House)
+- **Recipes** — an optional tab with the recipes of your [Mealie](https://mealie.io): search, categories, and a recipe's ingredients and steps to read while you cook; opened recipes stay readable without Wi‑Fi. Sign in with an API token or Mealie's single sign-on (Kindles with Wi‑Fi). → [Recipes](Recipes)
 
 ## Using it
 

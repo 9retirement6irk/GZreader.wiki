@@ -10,9 +10,9 @@ black when it's on (Wi‑Fi, night mode, a bookmark on this page).
 Five tiles go across; on a big touch screen (the Kindle Scribe) as many as
 keep each tile under an inch wide (seven on a Scribe, eight turned sideways).
 
-- **Controls:** Wi‑Fi (a tap goes on → off → [auto](Wi-Fi), and the panel stays open; on the Kindle 2
+- **Controls:** Home, Wi‑Fi (a tap goes on → off → [auto](Wi-Fi), and the panel stays open; on the Kindle 2
   and DX: **Sync**, [with a computer](Sync-with-a-Computer)), [Bluetooth](Bluetooth) (Kindles with Bluetooth: a tap turns it
-  on or off, the panel staying open; a hold opens Bluetooth devices), Night mode, Rotate, Restart, Sleep, Home,
+  on or off, the panel staying open; a hold opens Bluetooth devices), Night mode, Rotate, Auto light, Restart, Sleep,
   Updates, Settings, Diagnostics (while diagnostic logging is on, Settings →
   Privacy and diagnostics) and Exit to Kindle (Exit to Kobo, Exit to Nook).
 - **Home:** Manage book (the highlighted book), Continue, Connect (your phone or computer: send books, set up), Search,
@@ -20,11 +20,13 @@ keep each tile under an inch wide (seven on a Scribe, eight turned sideways).
   **Music** and **Audiobook** while one plays or is
   paused (they open its player: music and audiobooks are browsed in the
   Catalog tab), and **Downloads (N)** while something downloads.
-- **This book** (while reading): Sync with Grimmory, Contents, Bookmark,
-  Bookmarks, Go to page, Search book, Font (the list of fonts), Layout (size,
-  margins, spacing: KOReader's bottom panel), Fit pictures, Read aloud,
-  **Quick note** while [Memos](Notes) is connected, and Music and Audiobook
-  while one plays or is paused.
+- **This book** (while reading): Sync with Grimmory, **Reader tools** (what a
+  swipe up from the bottom of the page opens, as set in Settings → Reader →
+  Bottom swipe gesture: font, layout, search, bookmarks, highlights),
+  Bookmark, Read aloud, the tiles made from the book (Story guide, Flashcards),
+  **Mark up** (draw on the page, kept as a note) while [Memos](Notes) is
+  connected, Music and Audiobook while one plays or is paused, and
+  **Quick note** last (while Memos is connected).
 
 On a touch Kindle with a frontlight the panel also has a light slider (the swipe that opens the panel leaves the light alone; tap or
 drag it; − and + step), and
@@ -56,6 +58,22 @@ for the book highlighted, and so on). The letters follow the tiles shown, so
 hiding one moves the letters of the tiles after it. A group with every tile
 hidden isn't shown.
 
+**Arrange tiles** puts each group's tiles in your order: pick a group and move
+its tiles in KOReader's arrange window. On Kindles with keys the letters
+follow the new order. **Back to the usual order** undoes it.
+
+**Your tiles** adds tiles of your own, shown as a third group on the panel at
+Home and in a book (up to ten):
+
+- **Add a plugin's screen**: any plugin that has a screen or menu to open.
+  This is how you open a plugin you've copied into `GZreader/app/plugins/`,
+  since the quick panel stands where KOReader's menu was.
+- **Add one of KOReader's menus**: any of KOReader's own submenus (Screen,
+  Taps and gestures, Document…). A book's menus are listed when you open
+  Settings from a book.
+- A tile only shows where it can open: a book's menu isn't on the panel at
+  Home. Tap **Take off: …** to remove one.
+
 ![The quick panel at Home](https://raw.githubusercontent.com/9retirement6irk/GZreader/main/docs/screenshots/home-menu.png)
 
 ### Turning the screen
@@ -68,8 +86,11 @@ across views**, ticked by GZreader; untick it in Settings → Privacy and diagno
 rotation again.)
 
 On a Kindle that turns the screen by itself when you turn it (Oasis,
-Scribe), Controls also has **Auto-rotate**: a tap turns that on or off (on
-by default; the tile is white on black while it's on). Notes turn with the
+Scribe), the **Rotate** tile says **Auto** or **Manual** under its name. A
+tap on it switches between the two, and the panel stays open (Auto is the
+default; the tile is white on black while it's Auto). While it's Manual,
+the tile's bottom quarter shows the rotate icon: a tap there turns the
+screen a quarter turn. Notes turn with the
 screen too: a note open from the Notes tab, the note editor (what you've
 typed, its tags, space and drawings stay), a quick note's window and a
 journal entry are laid out again for the new shape, and so is the Notes tab
@@ -81,7 +102,9 @@ you turn it on). On, the front light follows the room: dim in the dark,
 brighter in a bright room, changing gently every 15 seconds or so while the
 Kindle is awake, and at once when it wakes. Move the light's slider yourself
 while it's on and it remembers how much brighter or dimmer you like it. A
-light you've turned off stays off.
+light you've turned off stays off. Before each change it reads where the
+light really is, so a light moved some other way (the Kindle's own
+brightness) is followed from there instead of jumping back.
 
 **Settings → General → Schedules → Brightness** has Auto light too, at the
 top, with its adjustments:
@@ -112,7 +135,8 @@ The Kindle 2 and DX have a number row, so 1–9 switch the tabs there too.
 | KOReader's menus | Alt + Q, W, E, … | Switch the menu's tabs. |
 | Home / lists | Menu | The quick panel (Controls and Home tiles; see *The quick panel*). Each tile has a letter. Menu or Back closes it. |
 | Home / Downloads, book highlighted | Menu → Q | Manage book: Open, Delete from this Kindle (asks first; Grimmory keeps it), then ZenOS's book menu (without its Edit submenu: Delete is already there). |
-| Reading | Menu | The quick panel with This book: sync, contents, bookmark, bookmarks, go to page, search, font, layout, fit pictures, read aloud, music. |
+| Reading | Menu | The quick panel with This book: sync, reader controls, bookmark, search, read aloud, music. |
+| Reader controls | 1, 2, 3… · F, L, T | 1, 2, 3… the tabs along the bottom, counted from the left; F Font, L Layout, T Themes (C, P, D on a PDF: Contrast, Page, Document). The 5-way moves and changes a setting, Press chooses, Back closes. A line under the controls says so. |
 | Reading | AA | Fonts and layout. |
 | Reading | Shift + Sym | Read aloud / stop. |
 | Reading | Back | Return from a followed link or TOC jump; otherwise go to Home. |
@@ -203,9 +227,7 @@ notes: [Notes](Notes)):
 ## A secret
 
 As on an Android phone, tap GZreader's version in **Settings → About**
-seven times (from the fourth tap it counts down). A game opens: the
-**15 puzzle**. Slide the tiles back into order: tap a tile in the gap's
-row or column (it and any between slide over), or on a Kindle without a
-touch screen use the 5-way (▲ slides the tile below the gap up, and so
-on). Tiles in their right place turn grey. It counts your moves and keeps
-your best; ✕ (or Back) closes it.
+seven times (from the fourth tap it counts down). An animation plays: an
+open book whose pages turn by themselves, each turn writing the next letter
+of "GZreader". It plays three times and rests on its last page. A tap, Back
+or the 5-way's Press closes it.
