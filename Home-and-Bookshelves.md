@@ -106,6 +106,13 @@ the book once you open one.
   cassette walkman with its headphones sitting on it, and **Music** (downloaded from Plex) as a
   CD player with headphones. In lists and tiles both folders are always first,
   whatever the sort.
+- **Magazines** (the issues you download from the Catalog's Magazines page)
+  stand among the books **on their side**: a thin spine, a bit taller than
+  the books, with the magazine's name and the issue along it. Picked (a tap
+  or the 5-way), an issue turns to show its cover as a book does; another
+  tap, Press or its letter opens it. The same on Home's shelf. Which books
+  are magazines: the magazine library chosen in **Settings → Accounts and
+  services → Books → Magazines** ([Magazines](Grimmory-Library#magazines)).
 - **Inside Audiobooks and Music** each audiobook is a cassette and each album
   or playlist a CD, always facing out with its cover showing, and its name on
   a little plate on the shelf under it. A tap (or Press, or its letter) opens
@@ -180,6 +187,12 @@ With Grimmory: this week's books as bars, the month as a calendar of days read,
 and books finished by month. As much as fits the screen is shown. Tap or
 press a key to close.
 
+Signed in to BookOrbit with an API key, the page has two tabs at the top:
+**You** (the page above) and **Friends**, your friends' reading on the same
+BookOrbit ([BookOrbit → Friends' reading](BookOrbit#friends-reading)). Tap
+**Friends**, or press Right; on the Friends tab, tap **You** or press Left to
+come back.
+
 They're fetched from the server when Home shows them and they're over 15
 minutes old (only while Wi‑Fi is on), and again after this Kindle's reading
 sessions reach Grimmory; the last ones stay for when it's offline. Your
@@ -206,6 +219,14 @@ side as they are: the day's headlines from the news feeds you choose, fetched
 once a day. Picked, it shows its front page; another tap opens it, laid out
 as a newspaper. It's off until you turn it on in **Settings → Home →
 Daily paper**. → [Daily paper](Daily-Paper)
+
+## The game board on Home
+
+A **game box** can stand beside it: the paper's puzzles of the day, and a
+crossword, a word search, a word scramble and a maze on a theme from your own
+books, the season or a category, with achievements and a history. Picked, it
+shows its lid; another tap opens it. Off until you turn it on in the setup
+guide or **Settings → Home and tabs → Game board**. → [Game board](Game-Board)
 
 ## Sleep screen
 

@@ -1,4 +1,4 @@
-Listening on Kindles with a speaker or headphone jack (Kindle 2, 3, DX, Touch), or with Bluetooth (Scribe, Paperwhite 5 and newer, Colorsoft…; through Bluetooth headphones or a speaker): Grimmory audiobooks, and any book read aloud in the Kindle's own voice. Music from Plex: [Music](Music). Audiobooks can also have a tab of their own: [the Audiobooks tab](Grimmory-Library#the-catalog-tab). Not on Kobos (no speaker; their Bluetooth only works in Kobo's own software): [Kobo](Kobo).
+Listening on Kindles with a speaker or headphone jack (Kindle 2, 3, DX, Touch), or with Bluetooth (Scribe, Paperwhite 5 and newer, Colorsoft…; through Bluetooth headphones or a speaker): Grimmory or BookOrbit audiobooks, and any book read aloud in the Kindle's own voice. Music from Plex: [Music](Music). Audiobooks can also have a tab of their own: [the Audiobooks tab](Grimmory-Library#the-catalog-tab). Not on Kobos (no speaker; their Bluetooth only works in Kobo's own software): [Kobo](Kobo).
 
 ## Audiobooks (experimental)
 
@@ -6,7 +6,7 @@ Catalog tab → **Audiobooks** page (swipe left from Books, or the page-turn
 button). It's laid out like the Books page: **Search audiobooks…** at the top
 (titles, authors and series, audiobooks only), two shelves with covers face
 out, **Continue listening** (what you've listened to on this Kindle, latest
-first, then what Grimmory has in progress, with a ribbon and how far you
+first, then what your book server has in progress, with a ribbon and how far you
 are) and **Recently added**, each ending in a bundle that opens the whole
 list, then a bookcase with **All audiobooks**, **Authors**, **Shelves**,
 **Series** and **Genres** (the cards count what's known). Audiobooks on the
@@ -27,6 +27,9 @@ to sign in. Your account is in Settings → Accounts and services → Books.
   genres), with how many; each opens to that genre's audiobooks. They come
   from the same list of every audiobook as Authors and Series.
 - An author's, a series', a genre's or a shelf's list has **Search in …** at the top.
+- **Cassettes**: in the Bookshelf view, the page's two shelves hold each
+  audiobook as a cassette facing out, its cover and title on the label (as
+  in the Downloads tab's Audiobooks).
 
 Pick one to download it to `Grimmory/Audiobooks/<id>/` (single M4B file,
 converted for the Kindle, or one file per track for folder audiobooks), then the player opens:

@@ -65,6 +65,13 @@ follow the new order. **Back to the usual order** undoes it.
 **Your tiles** adds tiles of your own, shown as a third group on the panel at
 Home and in a book (up to ten):
 
+- **Add a GZreader page**: one of GZreader's own pages, straight from the
+  panel, with its tab's icon: **Catalog**, **Notes**, **Calendar**,
+  **Recipes**, **House**, **Music** and **Audiobooks** (on Kindles that play
+  sound), the **Daily paper**, **Games** (the game board) and **Reading
+  stats**. The tabs' pages open at Home; the daily paper, the game board and
+  the reading stats open in a book too. A page that's switched off (the
+  paper, the game board) says where to turn it on.
 - **Add a plugin's screen**: any plugin that has a screen or menu to open.
   This is how you open a plugin you've copied into `GZreader/app/plugins/`,
   since the quick panel stands where KOReader's menu was.
@@ -72,7 +79,8 @@ Home and in a book (up to ten):
   Taps and gestures, Document…). A book's menus are listed when you open
   Settings from a book.
 - A tile only shows where it can open: a book's menu isn't on the panel at
-  Home. Tap **Take off: …** to remove one.
+  Home, and a tab's page isn't on it in a book. Tap **Take off: …** to remove
+  one.
 
 ![The quick panel at Home](https://raw.githubusercontent.com/9retirement6irk/GZreader/main/docs/screenshots/home-menu.png)
 
@@ -182,7 +190,8 @@ notes: [Notes](Notes)):
   − and + step. The swipe that opens the panel moves neither slider.
 - **Volume:** on touch Kindles with sound, a slider under those sets the
   volume: on Kindles with Bluetooth (Scribe, Paperwhite 5 and newer…) the
-  Kindle's own Bluetooth volume, in the same 8 steps as Amazon's slider; on
+  Kindle's own Bluetooth volume, in the same 8 steps as Amazon's slider,
+  shown only while Bluetooth headphones or a speaker are connected; on
   the Kindle Touch its speaker and headphones, 0 to 15, the volume read
   aloud and audiobooks use. Its − has a quiet speaker, + a loud one. Tap −
   or +, tap the bar, or drag. (The Kindle 2,
