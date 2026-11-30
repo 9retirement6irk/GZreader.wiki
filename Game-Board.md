@@ -1,251 +1,136 @@
-The **game board** is a box of games that stands on Home's bookshelf
-beside the [daily paper](Daily-Paper): a crossword, a word search, a word
-scramble, a maze, bingo and Mosaic, with achievements and a history of what
-you've finished. The word games are played on a theme you choose each time
-you start one: today's paper, your own books, the season, a category, the
-dictionary, or a theme the AI finds in your books. Everything is made on the
-Kindle; only the AI's theme needs Wi‑Fi.
+The **game board** is a box of games on Home's bookshelf: a crossword, a word search, a word scramble, a maze, Bingo, Mosaic, Mancala and Word Tiles, with achievements and a history. Everything is made on the device; only the AI's theme needs Wi‑Fi. It's off until you turn it on.
 
-It's off until you turn it on.
+<img src="https://raw.githubusercontent.com/9retirement6irk/GZreader/main/docs/screenshots/models/pw3/games.png" alt="The game board on a Paperwhite" width="300">
 
 ## Turning it on
 
-- In the setup guide: the page **On Home's shelf** asks whether you want the
-  daily paper, the game board, or both.
-- Later: **Settings → Home and tabs → Game board** (right under Daily paper;
-  it says On or Off) **→ Game board on Home's bookshelf**. **Open the game
-  board** is there too, for Home's other views (Tiles, List), which have no
-  shelf.
+- In the setup guide, the **On Home's shelf** page.
+- Or **Settings → Home and tabs → Game board → Game board on Home's bookshelf**.
 
-The box stands on its side at the start of the first shelf, after the daily
-paper when that's on: a dark game box with chequered ends and **GAME BOARD**
-along it. Pick it as you pick a book (tap it; with keys, move to it with the
-5-way) and it turns to show its lid: a crossword's corner, how many games
-you have going, how many puzzles you've finished, and your achievements.
-Tap it again (or press) to open it.
+A game box appears on the shelf. Tap it to see its lid, and again to open it.
 
 ## On the board
 
-The board is drawn as a game table, everything on it big enough to tap:
+The board is a game table with a card for each game. Under each card it says the theme and whether you've started or finished.
 
-- **The games**: seven playing cards in two rows, each with a picture of its
-  game: **Crossword**, **Word search**, **Scramble**, **Maze**, **Bingo**
-  **Mosaic** and **Mancala**. Under a card's name is how it stands: the theme it's on,
-  **started** once you've begun, **done** (and a ✓ stamp) when it's
-  finished. There is no sudoku.
-- **Opening a game:**
-  - **A word game you haven't played, or have finished**, asks **which
-    theme** to play (see [Themes](#themes)), then opens.
-  - **A game you have going** asks: **Continue**, or **Start a new game**.
-    A new word game asks for its theme; the one you had going is dropped.
-  - Each game keeps its own theme and its own place: the crossword can be on
-    Animals while the word search is on today's paper. They stay until you
-    start a new game; a new day doesn't change them.
-  - The **maze** has no theme: a new game is a new maze. **Bingo** and
-    **Mosaic** and **Mancala** ask the same question when a game is going, and deal a new
-    game when the last one is over.
-- **Bingo**: the 75-ball game, played alone against the caller: **Call the
-  next ball** (keyboard Kindles: N) shows a ball such as B 7 or O 61, and you
-  daub the square yourself by tapping it (5-way and Press on Kindles with
-  keys). A square can't be daubed before its number is called, and the
-  middle one is free. Five in a line, across, down or corner to corner, is
-  **BINGO**: the hall says how many calls it took and keeps your best (about
-  41 is average). A game half played is still there after a restart.
-  Everything happens on the Kindle; nothing is sent.
-- **Mosaic**: a tile-laying game for you and the computer. See
-  [Mosaic](#mosaic) below.
-- **Mancala**: the two-row sowing game, for you and the computer. See
-  [Mancala](#mancala) below.
-- **The trophy cabinet**: a cup for every achievement, the ones you've won
-  in black. Tap it for the list.
-- **The score card**: how many puzzles you've finished, your streak, and the
-  last ones finished. Tap it for the whole history.
+- **Open any game** and it shows one menu:
+  - **Continue**, when you have a game going;
+  - **Your online games**, in Bingo, Mancala and Word Tiles on a device joined to a [Device hub](Device-Hub): every game you have going there (it says how many wait on you);
+  - **Theme…**, in the crossword, word search and scramble, to play a new game on another theme;
+  - **New game with friends…** and **Open game (anyone on your hub can join)**, in the same games on a hub;
+  - **New game vs computer** (in Bingo **New game on my own**; in the crossword, word search, scramble and maze just **New game**). A word game's New game uses its theme again, with new words; one never played asks for a theme;
+  - **Cancel**.
+- Each game keeps its own theme and place.
+- **The trophy cabinet** shows the trophies you've won on a shelf and the next one to win; **the score card** your days running, this week and your latest finishes. Tap either to open it.
 
-Touch: tap anything; the round ✕ token closes the board. Keys: the 5-way moves
-a frame from card to card, **Press** opens what's framed, **Back** closes; on
-a keyboard, **Menu** is the quick panel. On a Kindle with a Home key or
-button (Kindle 3, Kindle 4, Kindle Touch), **Home** leaves the board for Home,
-also from a game opened from it (the game and the board both close); Back
-closes only the game.
+Tap things, or use the 5-way and Press. **Back** closes a game; on Kindles with a Home key, **Home** goes straight back to Home.
 
 ## Themes
 
 | Theme | Its words |
 |---|---|
-| **Again:** *the last theme* | The theme this game was last played on, with a new puzzle (other words, where the theme has more than a puzzle needs). Shown once the game has been played. |
-| **Today's paper** | The words of the day's headlines and stories; a crossword's clue is the sentence the word was read in, with the word left out. Needs a paper on the Kindle ([Daily paper → Puzzles](Daily-Paper#puzzles)). |
-| **From** *your book* | The book you closed last. Names that come up again and again (its people and places) first, then its own longer words. Each clue is a sentence of the book with the word left out. |
-| **From another book…** | One of the last six books you've read. |
-| **From your books** | Some words of each of the last six books. |
-| **This season** | The season's words: winter, spring, summer, autumn, Halloween (October), harvest and Thanksgiving (November), the winter holidays (December). |
-| **A category…** | Animals, food and cooking, space, the ocean, weather, the garden, music, sports and games, travel, books and reading. Every category and season has 28 words; a puzzle uses some of them, and a new game shuffles which. |
-| **Another season…** | Any season's words, whatever the month. |
-| **A bit of everything** | A few words from every category. |
-| **The dictionary…** | Words from the dictionary, with their definitions as the crossword's clues: **Everyday words** or **Harder words** (4,000 of each to draw from). A new game draws other words. |
-| **Ask the AI for a theme your books share** | Your AI service looks at the titles and authors of the books you've read lately, names a theme they share, and sends fourteen words with clues. Needs an AI key ([Setup page and connections → AI](Setup-Page-and-Connections#ai)). |
-
-A book's words are read when you close it, from the pages you've read (the
-last 120 at most) and never further on, so a puzzle gives nothing of the
-story away. They're read again after another fifteen pages. EPUBs and
-other books with text (not PDFs).
-
-When a theme has too few words for a puzzle, the puzzles' own word list fills
-the gaps.
+| **Again** | the last theme, with new words |
+| **Today's paper** | words from the day's [daily paper](Daily-Paper#puzzles), with their headlines as clues |
+| **From your book** | the book you closed last, from the pages you've read only |
+| **From your books** | a few words from each of your last six books |
+| **This season** | winter, spring, summer, autumn, Halloween, Thanksgiving, the holidays |
+| **A category** | animals, food, space, the ocean, weather, the garden, music, sports, travel, books |
+| **A bit of everything** | a few words from every category |
+| **The dictionary** | everyday or harder words, with their definitions as clues |
+| **A flashcard deck** | one of your [flashcard](Flashcards) decks: the answers are the words, the questions the clues. Decks from your books and `#flashcards` notes from Memos. Only answers that are one word, or a short phrase of up to 10 letters (its parts' lengths shown, as "(4,2)"), are used; a deck needs at least 4. The game uses only the deck's words. |
+| **Generate a theme with AI** | type the theme you'd like (say *ocean animals* or *1920s Paris*) and the AI makes words and clues for it; leave the box empty for a theme your recent books share (needs an [AI key](Setup-Page-and-Connections#ai)) |
 
 ## Playing
 
-| | Touch (finger or pen) | Keys |
-|---|---|---|
-| **Word search** | Draw along a word with a finger or the pen, from its first letter to its last (either way round), as you'd circle it on paper. Or tap its first letter, then its last. | The 5-way moves; **Press** on the first letter, then on the last. |
-| **Crossword** | Tap a square, then a letter under the grid. Tap the square you're on again to turn from across to down. ⌫ rubs out, **✓?** checks, **Start again** clears. Tap the clue to see all the clues. | The 5-way moves from square to square (sideways reads across, up and down reads down). On a keyboard the letter keys write, **Del** rubs out and **Press** turns from across to down. Without a keyboard (Kindle 4), **Press** writes the next letter (A to Z, then empty). |
-| **Maze** | Tap or swipe the way to go. **Start again** goes back to the start. | The 5-way goes that way; **N** starts again on a keyboard. |
+- **Word search**: draw along a word with your finger or the pen, or tap its first and last letters.
+- **Crossword**: tap a square, then a letter. Tap the square again to switch between across and down. **✓?** checks your answers.
+- **Scramble**: tap two letters to swap them until the word is right. **Hint** fixes one letter.
+- **Maze**: tap or swipe the way to go, from the top left to the bottom right.
+- **Bingo**: **Call the next ball**, then tap the square to mark it. Five in a line is BINGO.
 
-- **Word search**: eight words, across, down, diagonal, and some backwards.
-  Found words are crossed off the list and circled in the letters (on a
-  colour Kindle their squares are also tinted, each word its own colour).
-  The stroke doesn't have to be exact: it may wobble or run a little past
-  the last letter. Nothing is drawn while your finger moves; the ring
-  appears when you lift it.
-- **Crossword**: about nine words. The word you're in is on grey and its
-  clue is under the grid, with the number of letters. Nothing is marked
-  wrong until you ask (**✓?**) or every square is written; wrong letters
-  then get a cut corner. On a Kindle with keys all the clues are listed
-  under the grid, Across beside Down.
-- **Maze**: in at the top left, out at the bottom right. One move goes on
-  until a wall, a turning or a crossing. Dots show where you've been. Its
-  size follows the screen, so it differs between Kindles.
-
-## The word scramble
-
-Six of the theme's words, one at a time, their letters jumbled, with the
-word's clue under them. Tap a letter, then another to swap the two; when the
-letters spell the word it's ticked and the next one comes. Tap a word in the
-list to go to it. **Hint** puts the first wrong letter right.
-
-With keys: **Left** and **Right** choose a letter, **Press** picks it and
-**Press** again on another swaps them, **Up** and **Down** go to the word
-before or after. On a keyboard, **H** is a hint and **N** starts again.
-
-## On a colour Kindle
-
-The games are drawn in colour on a screen that shows it (the Colorsoft
-Kindles), and in greys everywhere else. Colour never carries a meaning by
-itself: whatever it marks is also a shape, a pattern or a word.
-
-- **Mosaic**: the five tiles' colours (above).
-- **Bingo**: red counters, the winning line on yellow, and the caller's ball
-  in its column's colour (B blue, I red, N grey, G green, O orange).
-- **Crossword**: the word you're in on pale yellow; a wrong letter's corner
-  in red.
-- **Word search**: each found word tinted its own colour.
-- **Scramble**: a word put right on green.
-- **Maze**: you in red, where you've been in blue, the way out in green.
-- **Mancala**: stones in five colours on a wooden board.
-- **The board**: cups you've won in gold, a finished game's stamp in green.
-
-Colour follows KOReader's own setting: with **Color rendering** switched off
-the games are grey there too.
-
-## Achievements and history
-
-Every puzzle you finish goes into the history:
-when, which puzzle, which theme, how long from your first
-move, and whether you took help (**Check**, or a hint). The last 200 are kept.
-
-Achievements unlock as you go and are shown for a moment when they do: your
-first puzzle, ten, fifty and a hundred; one of each kind of puzzle; a game of bingo, and one won within 30 calls; a game of Mosaic won, and one won with 70 points or more; a game of Mancala won, and one won with 30 stones or more;
-a crossword, a word search and a scramble of the same day's paper; a crossword without **Check**; a puzzle within three
-minutes; puzzles from your books (one, then five different books); four
-seasons; five categories; an AI theme; three, seven and thirty days running;
-a puzzle after midnight, and one before seven in the morning.
-
-## Privacy
-
-The puzzles, your books' words, the history and the achievements stay on the
-Kindle. Only **Ask the AI for a theme** sends anything: the titles and
-authors of the books you've read lately, to the AI service you set up. The
-log notes when a theme is asked for and how many words came back, never the
-books or the words.
-
-## What to send if something's wrong
-
-The GZreader log (**Settings → Privacy and diagnostics → Send diagnostic
-log**, see [Privacy and diagnostics](Privacy-and-Diagnostics)). Its lines starting **game board:** say when it opened, when a book's
-words were read (how many, from which pages, how long it took), when a theme
-was chosen and when a puzzle was finished.
+With keys, the 5-way moves and Press chooses. On a keyboard Kindle, **N** starts again and **H** gives a hint.
 
 ## Mosaic
 
-A game for you and the computer, played with a hundred tiles of five kinds
-(twenty of each). The kinds are told apart by their pattern, so they read on
-every screen: **black**, **ring**, **grey**, **cross** and **striped**. On a
-colour Kindle each kind also has a colour of its own and is named by it:
-**green**, **purple** (the ring), **rose**, **brown** (the cross) and
-**gold** (the stripes).
+A tile-laying game against the computer, with five kinds of tile told apart by pattern (and colour on a colour screen).
 
-The table, from the top: the five **trays** (four tiles each at the start of
-a round), the **middle** of the table, the computer's board (small), and
-yours: your five **rows** on the left (row 1 holds one tile, row 5 five),
-your **wall** beside them, your **floor** under them.
+1. **On your turn**, take every tile of one kind from a tray (the rest go to the middle), or every tile of one kind from the middle.
+2. **Put them on one of your five rows.** A row holds one kind at a time. Tiles that don't fit fall to your floor and cost points.
+3. **When a round ends**, each full row puts one tile on your wall. Tiles score more next to others.
+4. **The game ends** when someone fills a row of their wall. Bonuses for full rows, columns and kinds; the higher score wins.
 
-**Your turn.** Take every tile of one kind from one tray; the tray's other
-tiles slide to the middle. Or take every tile of one kind from the middle.
-The first to take from the middle in a round also takes the **1** marker: it
-goes on their floor, and they begin the next round. Then put the tiles on
-one of your rows. A row holds one kind at a time, and can't take a kind its
-wall already has in that row. Tiles that don't fit fall to your floor; you
-may also send them all there.
-
-- Touch: tap a tile (every tile of its kind there is chosen; a dot marks the
-  rows that can take them), then tap a row, or your floor. Tap the tile again
-  to put it back.
-- Keys: Left and Right go over the tiles you can take, Up and Down from the
-  trays to the middle to the buttons, Press takes. Then Up and Down go over
-  the rows that can take them, Press lays them, Back puts them back.
-
-The computer plays as soon as you have. The lines under your board say what
-it took, and what each round scored.
-
-**A round ends** when the trays and the middle are empty. Each full row lays
-one tile on the wall, at that kind's place in the row (the small pictures on
-the wall show which kind goes where), and is emptied; rows not yet full stay.
-A tile scores 1 on its own; beside others it scores the length of the line it
-makes across, and of the line it makes down. The floor costs 1, 1, 2, 2, 2, 3
-and 3 for its seven places, and a score never goes under 0.
-
-**The game ends** after the round in which someone fills a whole row across
-their wall, usually the fifth. Then every full row across is worth 2 more,
-every full column 7, and every kind laid five times 10. The higher score
-wins. A win goes in the board's history with its score; the table keeps how
-many you've won and your best score.
-
-**Rules** shows all of this on the Kindle. **New game** starts another:
-whoever lost the last one begins. A game half played is still there after a
-restart. Everything happens on the Kindle; nothing is sent.
+**Rules** on the game's page explains it all.
 
 ## Mancala
 
-The two-row sowing game (the rules known as Kalah), for you and the
-computer. Your six pits are the bottom row and your store is at the right
-end; the computer's pits are the top row and its store is at the left. Every
-pit starts with four stones; the number beside each pit says how many it
-holds.
+The two-row sowing game (Kalah), against the computer. Your pits are the bottom row and your store is on the right.
 
-- **Your turn**: tap one of your pits (with keys: Left and Right to choose,
-  Press to sow). All its stones are picked up and sown one by one into the
-  pits after it: right along your row, into your store, then left along the
-  computer's row and round again. Your stones skip the computer's store.
-- **Go again**: if your last stone lands in your store, you have another
-  turn.
-- **Capture**: if your last stone lands in one of your own pits that was
-  empty, and the pit facing it has stones, those stones and your last one
-  go to your store.
-- **The end**: when all six pits on one side are empty, the stones left on
-  the other side go to that side's store. More stones in your store wins.
+1. **Tap one of your pits**: its stones are sown one by one into the pits after it, including your store.
+2. **Last stone in your store**: you go again.
+3. **Last stone in an empty pit of yours**: you capture it and the stones facing it.
+4. The game ends when one side's pits are empty. Most stones in the store wins.
 
-The computer plays as soon as you have, looking a few moves ahead; the lines
-under the board say what it sowed and captured. **Rules** shows the rules on
-the Kindle. **New game** starts another; whoever lost the last begins. A
-win goes in the board's history ("Mancala · 28 to 20"), and there are two
-achievements: **Sower** (win a game) and **Full store** (win with 30 stones
-or more).
+## Playing with people on your hub
+
+On a device joined to a [Device hub](Device-Hub), the menu of **Bingo**, **Mancala** and **Word Tiles** also has:
+
+- **Your online games**: every game of that kind you have on the hub, as **Invites to you**, **Your turn**, **Their turn** and **Finished lately**. Tap one to open its table. You can have several going at once, with the same person or different people.
+- **New game with friends…**: tick who to ask (Word Tiles: up to 3; Mancala: 1; Bingo: up to 7), then **Invite**. In Word Tiles, **A turn within** sets how long each turn may take: a day, 3 days (the first choice), a week, or no limit. The game is made with them asked; it starts once they say yes. Until then it's under Their turn, where you can also **Cancel the invite**.
+- Each game is a card: its board in miniature (Word Tiles), who's playing, whose turn it is, the scores and how long ago. Finished games say whether you won.
+- **A turn that takes too long**: in a Word Tiles game with a turn limit, once someone's turn has taken longer, any other player can choose **More → Skip their turn**. It counts as a pass for them.
+- **Open game (anyone on your hub can join)**: start a game, or pick someone's from the list to join it. Your own games going on are listed first.
+
+**Friends** is the card under the score card on the game board (on a device joined to a hub). It says how many games are waiting on you and how many invites you have. Tap it to see:
+
+- **Invites**: the ones to you (tap: **Play** joins the game; **Not now** says no) and the ones you sent (tap to take them back);
+- **Friends**: everyone on your hub (guests are marked with a dashed circle), with the games waiting on you with them, the games waiting on them, how many games you've played together and your wins against them ("You 3 – 2"). Tap someone, or **Invite**, to invite them to Word Tiles, Mancala or Bingo.
+
+The trophy cabinet has a **With friends** shelf: **First invite** (send or accept one), **Five on the go** (five online games at once), **Rivals** (ten games with one friend) and **Full table** (win a four-player Word Tiles game).
+
+The rest:
+
+- **Bingo**: everyone has their own card. When everyone's there, anyone presses **Start calling**; from then on the hub calls a ball by itself every 8 seconds, the same for everyone, so nobody knows what's coming and nobody can call faster than the rest. Mark your card as usual: the first to complete a line wins, and every device checks it. (The hub calls only while someone has the game open. A room made by an older GZreader is still called by hand, with **Call the next ball**.)
+- **Mancala**: a game for two. Whoever starts it goes first. Each of you sees your own pits along the bottom. When it's the other person's turn, their moves show up on your board as they make them.
+- **Word Tiles**: start a game for 2, 3 or 4. It begins once everyone has joined, in the order they joined. Each person's tiles stay on their own device.
+- **Leave** closes the board and keeps the game: **Your online games** opens it again. In Mancala and Word Tiles you can also **give up**.
+- A win goes in your history and achievements like any other.
+- **New game** in a game you're playing on your own shows the same menu (without Continue): your online games, with friends, an open game, or **New game vs computer**.
+- **Two of your own devices?** On one, press **Hand this Kindle to a friend…** in the game's menu and type your friend's name. Your friend then plays on your hub as a guest under that name, so you can play each other from your two devices. Their wins don't go in your history. **Play as <you> again** in the same menu gives the device back. A guest's name is remembered for 30 days; up to 8 guests each.
+
+The board needs Wi‑Fi while it's open. Both devices need a GZreader with the same game rules; if one is older, it says which to update.
+
+## Word Tiles
+
+A crossword game with letter tiles, against the computer or people on your hub. Each player has a rack of seven tiles; the bag holds 100, two of them blank tiles that can be any letter.
+
+<img src="https://raw.githubusercontent.com/9retirement6irk/GZreader/main/docs/screenshots/pw-word-tiles.png" alt="Word Tiles on a Paperwhite: the board, the scores and your rack" width="300">
+
+1. **On your turn**, tap a tile on your rack, then a square on the board. Lay tiles in one row or one column, joined to the tiles already there (the first word goes over the star in the middle). **Play** shows what it would score.
+2. **Every line of two or more tiles you make must be a word.** Words are checked against a list of about 170,000 English words.
+3. **Score** each word's letter points. A **2L** or **3L** square counts its letter twice or three times, a **2W** or **3W** square the whole word. All seven tiles in one turn: 40 more.
+4. **Or** swap some tiles (while the bag has seven), or pass.
+5. **The game ends** when the bag is empty and someone lays their last tile (they get the others' tiles' points), or when nobody scores for two rounds. The highest score wins.
+
+To take a tile back, tap it on the board. Tap two rack tiles one after the other to change their places; **Shuffle** mixes them. A blank tile asks which letter it is. With keys: the 5-way moves over the board, the rack and the buttons, and Press picks up and lays tiles.
+
+The computer plays everyday words. Against people on your hub, 2 to 4 can play; the hub keeps the bag, so nobody sees anyone else's tiles.
+
+## On a colour Kindle
+
+The games are in colour: Mosaic's tiles, Bingo's counters, the crossword's highlighted word, the scramble and the maze. Colour is never the only way to tell things apart.
+
+## Achievements and history
+
+Every finished game goes in the history. Achievements unlock as you go: your first puzzle, streaks of days, a puzzle from your books, every season, a fast game, a Bingo, a Mosaic or Mancala win, and more.
+
+**The trophy cabinet** has a shelf for each kind (Puzzles, Word games, Board games, From your reading, When you play). Each trophy shows what it asks, and either the day you won it or how far you are ("4 of 10", with a bar). Choose **All**, **Won**, **Nearly there** or **Still to do**, and turn the pages with ‹ › or a swipe.
+
+**The score card** shows the week, the month or all time: how many you finished, days running, your best run and your fastest; the month's days played as squares; each game's count and best time; and your latest finishes.
+
+Switch between the two with the tabs at the bottom. On a Kindle with keys: Left and Right turn the pages, Up and Down choose, Press switches, Back closes.
+
+With a [Device hub](Device-Hub), your games, history and achievements are the same on all your devices.
+
+## Privacy
+
+Everything stays on the device. Only **Generate a theme with AI** sends something to your AI service: what you typed in its box, or, when you leave it empty, the titles and authors of your recent books.
