@@ -6,7 +6,7 @@ Open the **Notes** tab and choose **Connect with QR code** (then enter your Memo
 
 ## The Notes tab
 
-Your notes show as sticky notes, pinned ones first.
+Your notes show as sticky notes, pinned ones first. On a colour screen they're a pad's colours (yellow, blue, pink, lilac, green), and the **Note**, **Draw** and **Journal** buttons are yellow, blue and pink.
 
 - **Tap a note** to open it. Tick checklist items with a tap.
 - **Note**, **Draw** and **Journal** at the top make a new one.
@@ -21,10 +21,10 @@ On keyboard Kindles each note has a letter; Menu has the options on a Kindle 4.
 
 On touch Kindles the editor formats as you type, like Memos' web editor. A bar above the text has headings, bold, italic, lists, checklists and tags. Tap who can see the note (Private, Signed-in users, Public) in the title.
 
-- **Photos**: add pictures from Immich or Memos with **+ Photos**.
+- **Photos**: add pictures from Immich or Memos with **+ Photos**. The photos open in a window over the note: tap the ones you want, then **Add**. The album's name at the top drops down your albums.
 - **Blocks**: type **/** on an empty line for a list of blocks under it (headings, lists, a to-do list, a quote, a callout, a table and more). Tap one, or keep typing: **/hea** narrows it to the headings, and Enter takes the first. Anything else just goes on typing.
 - **The keyboard** has a bar on top: **/**, **#** (for tags), the arrows and **☺** (emoji). The comma and full stop are right of the space bar.
-- **Quick note**: the quick panel's **Quick note** tile (one of Your tiles) writes one from anywhere, even in a book.
+- **Quick note**: the quick panel's **Quick note** tile (one of Your tiles) writes one from anywhere, even in a book. On a pen Kindle it opens straight on a small sticky note to write on with the pen: pen, highlighter, eraser, undo and redo, and **Paper** for the sticky's own papers (plain, lined, grid, dotted, checklist). **Done** saves it; **Aa** switches to typing.
 - **Beside the book** (big screens, like the Scribe): while reading, the quick panel's **Notes** opens the Notes tab next to the book, which keeps half the screen. Open, edit, write or draw notes there as on Home; the book's pages still turn. Close the Notes tab and the book has the whole screen again.
 - **Drafts** are kept as you write. **Back** saves; **✕** asks first.
 
@@ -34,10 +34,19 @@ On touch and pen Kindles, tap **Draw** (or **✎** in a note) for a page to draw
 
 - **Tools** at the side: pen, fountain pen, marker, pencil, shader, highlighter, shapes, eraser and lasso. Tap a tool again for its widths and colours (colour on colour screens).
 - **Draw and hold**: draw a rough line, circle or box and keep the pen still at the end, and it becomes a clean one.
-- **Paper**: ruled, dot grid, graph, Cornell, music and more, including the Scribe's own papers.
+- **Paper**: the Paper window has four tabs of pages that come with GZreader, each in groups (tap a group's name to see only it), your own papers when you have some, a tab for each pack you downloaded, and **+ Packs**:
+  - **Paper**: **Recent** (the six papers you used last, from any tab), Lines (with Cornell and two columns), Grids and dots (with isometric grid and dots, and maths squares), Layouts (storyboard, brainstorm, mind map…, and music until you download the Music pack, which has it), Lists (the checklists, then the to-do and list pages), and planning pages in Goals and Reviews. The Scribe's own papers are here.
+  - **Planners**: Day, Week and Month pages, plain and playful (moon phases, washi tape, gardens; a sparkle on their tiles), and Books: planners of many linked pages, made as a note of their own (year, daily, focus, monthly goals, budget, bullet journal).
+  - **Health**: Habits, Body, Fitness, Food and Wellbeing.
+  - **Money**: Budget, Saving and Debt.
+  - **+ Packs**: more pages that don't come with GZreader. **Get packs** lists the packs to download over Wi‑Fi (Music and Games, with hangman), each with **Download**; one on the Kindle has **Remove**, and **Update** when there's a newer one. A downloaded pack gets a tab of its own (it opens when the download is done), with its sub-packs as groups when it has any. With more tabs than fit, a **›** tab shows the next few. A page drawn on a pack's paper keeps it after the pack is removed. On a Kindle joined to a [device hub](Device-Hub#papers-paper-packs-and-your-own-backgrounds) the packs are the hub's, which can include packs of your own backgrounds. The hub also has GZreader's own Paper, Planners, Health and Money as packs: download one, and the Kindle's tab of that name shows the pages as the hub arranged them (renamed, sorted, some left out). Nothing is fetched for those: the Kindle draws them as before. The hub can arrange the planner books too; they're still offered only for a new drawing.
+  
+  Every page except the Books is a paper for any page of a drawing, in colour on colour screens. A dated one (a month's moons, a mood tracker) is for this month or year.
 - **Pages**, undo and redo, and pinch to zoom.
 - **Lasso** to move, resize or **Tidy** handwriting, or turn it **To text**.
+- **Stickers**: the Stickers tool opens a window of stickers to put on the page, a tab for each sticker pack. Packs don't come with GZreader: the window's **+ Packs** tab lists the ones to download over Wi‑Fi (Whimsy, Neon dream and Planner, in colour on colour screens) with Download, and Remove or Update for the ones on the device; the first time, the window opens there. A downloaded pack stays on the device and works without Wi‑Fi. On a device joined to a [device hub](Device-Hub#stickers-the-packs-kindles-download), + Packs lists the hub's packs instead: its manager makes packs and uploads stickers there, you download the ones you want the same way, and a downloaded pack follows the hub's changes by itself. There's a Kid Pix tab only when your Memos has Kid Pix stickers (the Memos fork does; upstream Memos doesn't, so the tab isn't shown there). Tap a sticker, then tap the page to put it down, or drag a box to put it down at that size, as with shapes. Tap the tool again for another sticker. On the Kid Pix tab, the category's name drops down the list of categories.
 - On the Scribe, the pen's pressure counts, its button erases, and your hand can rest on the screen.
+- **⋮** in the top bar: **Erase page** (Undo brings it back) and, with more than one page, **Delete page…**.
 
 Drawings go to Memos as Memos' own drawings, and drawings made in Memos open on the device.
 
@@ -45,15 +54,24 @@ Drawings go to Memos as Memos' own drawings, and drawings made in Memos open on 
 
 In a book, the quick panel's **Mark up** lets you draw on the page you're reading. It's saved to Memos, titled with the book and chapter. A PDF attached to a note can be marked up the same way.
 
+A planner (a note that is only its name, tags and one PDF) opens straight on its pages to write on, as a drawing does. **⋮ → Show as a note** opens the note itself.
+
 ## Journal
 
 **Journal** makes an entry like the journaling mode of the [Memos fork](https://github.com/9retirement6irk/memos): how you feel (a face and seven steps from very unpleasant to very pleasant), the words for the feeling, what's behind it, and what you did. An entry shows it all as a state of mind panel after the text.
 
 Each new entry offers one of the fork's 20 prompts, such as "What was the best part of your day?" or "What would you tell your future self?". **Another prompt** shows the next one.
 
+On touch Kindles the entry opens in a **window** over what you were looking at, like the Paper and sticker windows: how you felt, what you did, your goals, where you are and the weather, then the prompt with **Another**. Under it:
+
+- **Write about it** opens a page of its own for your words: the prompt at the top and wide-ruled lines with a margin, with the keyboard up. **Done** puts the keyboard away; **←** goes back to the window with your words kept (the button becomes **Go on writing**). ✎ in the corner draws instead.
+- **Draw about it** opens the drawing screen on the whole screen, on wide-ruled paper with a margin (the Paper button changes it). **←** goes back to the window, where a small picture of the drawing shows (tap it to go on); **Aa** goes to the writing page.
+
+**Save** (in the window, on the writing page or in the drawing) saves the entry with its words and drawing. **Cancel**, Back or a tap outside the window leaves it, asking first when you've chosen something. Kindles with keys show the whole entry on the screen, as before.
+
 ## A pen pal: the AI writes back
 
-With an [AI key](Setup-Page-and-Connections#ai), a drawing's top bar has **✦**. Write a question or a few sums and tap it: the AI writes a short answer back in handwriting, under your writing. The eraser takes an answer off.
+With an [AI key](Setup-Page-and-Connections#ai), a drawing's top bar has **✦**. Write a question or a few sums and tap it: the AI writes a short answer back in handwriting, under your writing. The eraser takes an answer off. On a ruled paper the answer sits on the paper's lines. On any paper but a blank one (a planner page, a PDF you're writing on), a picture of the whole page goes along with your writing, with the paper's name, so the AI can see what the page's headings and boxes are for. That picture includes everything on the page.
 
 ## Saving
 

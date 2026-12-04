@@ -12,7 +12,8 @@ The paper opens laid out as a newspaper: the lead story across the top and the o
 
 - **Turn pages**: swipe, use the page keys, or tap the arrow at the foot.
 - **Open a story**: tap it. Scroll with your finger or the page keys. **QR code** shows the story's link for your phone.
-- **Aa** changes the text's size, typeface and spacing, both in stories and on the paper's pages.
+- **Aa** changes the type: its size, typeface and line spacing. The paper's pages and its stories share one setting, so Aa on either opens the same menu and a change shows in both (the pages grow with the size only so far, so the columns still work). The same is in Settings → Daily paper → **Type**.
+- **✕** (top right, in a box like a story's) closes the paper.
 - **Refresh** (top left) fetches it again.
 - **Home** (on Kindles with a Home key) goes straight back to Home.
 
@@ -39,7 +40,7 @@ The paper's words are a theme on the [game board](Game-Board): start a crossword
 
 ## When it's fetched
 
-Once a day, the first time you see Home after 5 in the morning. With Wi‑Fi on **Auto**, GZreader turns it on for this and off again. On **Off**, press refresh yourself. If the feeds can't be reached, yesterday's paper stays.
+Once a day, the first time you see Home after 5 in the morning. With Wi‑Fi on **Auto**, GZreader turns it on for this and off again. On **Off**, press refresh yourself. If the feeds can't be reached, yesterday's paper stays. Fetching it can take a few minutes on an older Kindle; your notes, books and everything else go on loading meanwhile.
 
 ## Without Wi‑Fi
 
