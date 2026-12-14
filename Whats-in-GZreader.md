@@ -1,4 +1,4 @@
-GZreader is KOReader `v2026.07.1` with ZenOS `4.3.2` and GZreader's own plugin, trimmed down to reading.
+GZreader is KOReader `v2026.07.1` with ZenOS `4.4.1` and GZreader's own plugin, trimmed down to reading.
 
 ## What's in it
 
@@ -19,7 +19,7 @@ These aren't in the packages, to keep them small. A device downloads only the on
 
 | What | Where you get it | Where it comes from |
 | --- | --- | --- |
-| **The English dictionary** (Open English WordNet, 9 MB) | Look up a word and press **Download**, or Settings → Reader → Highlight / Lookup → **Dictionary**. Without Wi‑Fi: the [sync page](Sync-with-a-Computer#the-dictionary) | GZreader's website (GitHub Pages): `…/GZreader/dictionary/`, else the `updates` branch of GZreader's repository |
+| **The English dictionary** (Open English WordNet, 9 MB) | Look up a word and press **Download**, or Settings → Reader → Highlight / Lookup → **Dictionary**. Without Wi‑Fi: the [sync page](Sync-with-a-Computer#the-dictionary) | GZreader's website (GitHub Pages): `…/GZreader/dictionary/`, beside the packs |
 | **Sticker packs** | the Stickers window's **+ Packs** tab | GZreader's website (GitHub Pages): `9retirement6irk.github.io/GZreader/stickers/` |
 | **Paper packs** (Music, Games) | the Paper window's **+ Packs** tab | the same site: `…/GZreader/papers/` |
 | **Wallpaper packs** | Settings → Sleep and wallpaper → Home background → Choose a wallpaper → **+ Packs** | the same site: `…/GZreader/wallpapers/` |
@@ -46,6 +46,6 @@ Each release has one package per kind of device. [Installing](Installing) tells 
 
 ## Emoji
 
-Emoji show in notes, events and titles: as black line drawings on every device, and in colour on colour Kindles and Kobos. All emojis designed by [OpenMoji](https://openmoji.org/) – the open-source emoji and icon project. License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+Emoji show in notes, events and titles: as black line drawings on every device, and in colour on colour Kindles and Kobos. The colour font (1.5 MB) isn't part of GZreader's updates: a colour device downloads it from GZreader's website in the background the first time it's online, and shows emoji in black until then. All emojis designed by [OpenMoji](https://openmoji.org/) – the open-source emoji and icon project. License: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 On touch Kindles the keyboard has a ☺ key for typing emoji.

@@ -154,6 +154,8 @@ A person's page keeps their sign-ins (unlock the padlock first): Books (Grimmory
   - The passkey's device has to support this (PRF): recent iPhones, Android phones, Windows Hello, password managers such as 1Password or Bitwarden, and newer YubiKeys do. If yours doesn't, the hub says so and nothing is added.
   - Single sign-on can't unlock the vault. The hub sees the sign-in, so whatever it unlocked, the hub could unlock too.
 - **Plex**: press **Sign in with Plex** and sign in in the window that opens.
+- **Music Assistant** (under House, beside Home Assistant: each has its own sign-in, keep one or both): its address and a long-lived token. It isn't for the House tab or for music to play: it lets a Kindle that plays over Bluetooth, through ToothSpin, send its sound to one of Music Assistant's speakers ([Bluetooth](Bluetooth#playing-on-your-houses-speakers-music-assistant-and-toothspin)).
+- **PinePods** (under Podcasts): its address and an API key (in PinePods: Settings → API keys), for the [Podcasts](Podcasts) tab. Devices that take it are signed in to PinePods, and the Podcasts sign-in on them is then the hub's to change.
 - **A new device** gets its key only when you hand it over: unlock the padlock, press **Give it the key…** next to the Kindle, and check that the key name shown matches the one on the Kindle (Settings → Accounts and services → Device hub → This device's key). Only then press **It says …**. If it doesn't match, someone else may have used that Kindle's code: press **No: don't** and remove that Kindle. Until it has its key, a device has nothing to open; **Check in now** on it tells you.
 - **A Kindle lost, or in someone else's hands?** Remove it under the person's **Kindles**, then on their **Account** press **Make a new key…**. Everything of theirs is locked again under a new key in your browser, and each of their Kindles needs the key again (handed over as above). The lost Kindle can't open anything kept from then on. It still has what it had already taken, so change that person's passwords on the services too.
 - **Already signed in on a device?** Settings → Accounts and services → Device hub → **Send sign-ins to the hub** sends them to the hub, locked. (Grimmory passwords can't be sent: type that one on the hub.)
@@ -213,11 +215,22 @@ Managers have a **Notes** tab at the top, with two sub-tabs: **Stickers** and **
   - **▾** folds a section away (with what's inside it); **▸** opens it again. The page remembers this in your browser.
   - Its cross takes the sub-pack away. Its stickers and sub-packs stay where it was.
 
-  On the Kindle, a pack's Stickers tab shows a heading for each sub-pack; one inside another is named with the ones it's in, “Animals › Farm”. A pack can have up to 20, counting every depth.
+  On the Kindle, a pack's Stickers tab shows a heading for each sub-pack; one inside another is named with the ones it's in, “Animals › Farm”. A pack can have up to 100, counting every depth.
 - The cross on a sticker removes it.
 - **Kid Pix** has a tab that can't be changed. Those stickers aren't on the hub: a Kindle gets them from its Memos server, and only when that Memos has them (the Memos fork).
 
-A hub keeps up to 40 packs of up to 200 stickers each. On a Kindle the packs show in colour on colour screens; SVGs are drawn by KOReader's SVG reader, which knows shapes, paths and gradients but not text or filters, so a fancy SVG may look different there (a PNG always looks the same).
+A hub keeps up to 40 packs of up to 1,000 stickers each (512 MB of stickers in all). On a Kindle the packs show in colour on colour screens; SVGs are drawn by KOReader's SVG reader, which knows shapes, paths and gradients but not text or filters, so a fancy SVG may look different there (a PNG always looks the same).
+
+### Packs as a file: export and import
+
+Under the sheet on the Stickers, Paper, Wallpapers and Ornaments pages there's a row **Export as a file** and a button **Import a file…**.
+
+- **This pack** downloads the pack shown as one ZIP file: its pictures as you uploaded them, their names and order, and its sub-packs.
+- **All sticker packs** (or paper, wallpaper, ornament packs) downloads every pack on that page.
+- **Everything** downloads every pack of the hub, of all four kinds: your whole set-up of packs in one file. Keep it as a copy, or import it on another hub to set that one up the same.
+- **Import a file…** reads such a file back in, into whichever kinds it holds. For a pack that's on the hub already it asks there: **Replace it** puts the file's pack in its place (the Kindles that downloaded it follow at their next check-in), **Keep both** adds the file's as a second pack.
+
+What a file holds is only packs: nothing about people, Kindles or sign-ins. GZreader's own paper pages are named in it, not carried (a Kindle draws them itself). When a file is read in, every picture is checked as an upload is, with the same limits; one that fails is left out and the page says how many. A file can be 1 GB at most. Behind a reverse proxy, a big import also needs the proxy to allow an upload that size.
 
 
 ## Papers: paper packs and your own backgrounds

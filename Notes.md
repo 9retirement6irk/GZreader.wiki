@@ -17,6 +17,15 @@ Your notes show as sticky notes, pinned ones first. On a colour screen they're a
 
 On keyboard Kindles each note has a letter; Menu has the options on a Kindle 4.
 
+## Memos' AI: search by meaning, Ask your notes, tags
+
+These show only when your Memos has its AI turned on (Memos → Settings → AI; search by meaning needs Memos 26.12 or later). A Memos without it, an older Memos, or syncing through a computer, shows the Notes tab as before.
+
+- **Search by meaning**: **Search** has a second choice, **By meaning**. It finds notes about what you typed even when they don't use those words ("holiday" finds the trip notes). The closest notes show first, and the board's filter says **About "…"**. If a word search finds nothing, GZreader offers the same words by meaning.
+- **Ask your notes**: with an [AI key](Setup-Page-and-Connections#ai) as well, the search box has **Ask your notes**. Type a question. Memos' AI search picks the notes closest to it (up to 8), then your AI answers from those notes alone. The answer lists the notes it came from by date. **Show these notes** puts them on the board.
+- **Suggested tags**: saving a note with no tags yet, Memos' AI suggests up to three, your own tags first. They're ticked: untick any you don't want, then **Save with…**, or **Save without**. Only while the Kindle is online; with no answer in 15 seconds the note is saved as it is. Leaving with **Back** saves without asking. Settings → Notes → **Suggest tags when saving** turns it off.
+- Memos limits how often its AI can be asked each hour. Past that, GZreader says so; try again later.
+
 ## Writing a note
 
 On touch Kindles the editor formats as you type, like Memos' web editor. A bar above the text has headings, bold, italic, lists, checklists and tags. Tap who can see the note (Private, Signed-in users, Public) in the title.
@@ -58,7 +67,9 @@ A planner (a note that is only its name, tags and one PDF) opens straight on its
 
 ## Journal
 
-**Journal** makes an entry like the journaling mode of the [Memos fork](https://github.com/9retirement6irk/memos): how you feel (a face and seven steps from very unpleasant to very pleasant), the words for the feeling, what's behind it, and what you did. An entry shows it all as a state of mind panel after the text.
+**Journal** makes an entry like the journaling mode of the [Memos fork](https://github.com/9retirement6irk/memos): how you feel (a face and seven steps from very unpleasant to very pleasant), the words for the feeling, what's behind it, what you did, the goals you met and the weather. An entry shows it all as a state of mind panel after the text.
+
+As the fork does, everything you choose is saved as tags on the entry's last line, so you can filter by any of it: `#goals/worked-out` for each goal you met and `#weather/clear/37f` for the weather, using the prefixes in the fork's journal settings. The causes are your own list from those settings, including any you added yourself. Entries from before December 2026 keep their goals checklist and weather line as text.
 
 Each new entry offers one of the fork's 20 prompts, such as "What was the best part of your day?" or "What would you tell your future self?". **Another prompt** shows the next one.
 
@@ -76,6 +87,20 @@ With an [AI key](Setup-Page-and-Connections#ai), a drawing's top bar has **✦**
 ## Saving
 
 Notes and drawings are saved as you go, a few seconds after each pause. **Saving…** shows while one is sent to Memos. Drawing keeps the device awake.
+
+## Voice notes
+
+On a Kindle with a microphone (the 2025 Kindle Scribes, the Scribe Colorsoft among them), a note's top bar has a **microphone**, in the text editor and on the drawing screen (also under ⋮ → Record a voice note). Tap it and speak: a small window shows the time and how loud it hears you. **Stop and keep** ends it; **Cancel** throws it away. A recording stops by itself after ten minutes, and when the Kindle goes to sleep.
+
+- The recording goes with the note as an attachment (`voice-note-<date>-<time>.wav`), like the ones Memos' own **Record audio** makes, so Memos plays it back in the note.
+- Your Memos then **turns it into text**, with the transcription service set up in its Settings → AI, and the text is added at the end of the note (before a last line of tags). While you are drawing, the text is added when you go back to the note's text, or when the note is saved. **Skip** keeps the recording alone.
+- Settings → Notes → **Voice notes**: turn transcription off (recordings are only attached), choose not to keep the recording once it is text, and look for the microphone again.
+
+Things to know:
+
+- Turning a recording into text needs the [Memos fork](https://github.com/9retirement6irk/memos) with a transcription provider set up, and Wi-Fi at that moment. With upstream Memos, or offline, the recording is still attached to the note.
+- The recording is sent to your Memos, and your Memos sends it to the transcription service its administrator chose. Nothing is sent anywhere else, and nothing that was said is written to GZreader's log.
+- GZreader looks once for a way to record on your Kindle and remembers it. Where it finds none, the microphone isn't shown. If your Kindle has a microphone and the button is missing, or recordings are silent, send a debug report (Settings → Privacy and diagnostics): it lists what the Kindle has to record with.
 
 ## Handwriting to text
 

@@ -4,11 +4,11 @@ Home, the bookshelves, reading stats and the sleep screen.
 
 Your books stand on shelves, spines out, on Home and in the Downloads tab. Tap a book (or move to it with the 5-way) and it turns to show its cover; tap again to open it, or hold it for its menu.
 
-![Downloads as bookshelves](https://raw.githubusercontent.com/9retirement6irk/GZreader/main/docs/screenshots/downloads-shelf.png)
+![Downloads as bookshelves](https://raw.githubusercontent.com/9retirement6irk/GZreader/main/docs/screenshots/colour/downloads-shelf.png)
 
-- **Audiobooks** stand on the shelf as a cassette walkman, and **music** as a CD player. Inside, each audiobook is a cassette and each album a CD.
+- **Audiobooks** stand on the shelf as a cassette walkman, and **music** as a CD player. Choose one and its player opens: the audiobook player on its Shelf of your audiobooks, the music player on what's playing or its Collection.
 - **Magazines** lie on their side among the books, a little taller.
-- **Sort** and **View** are in the quick panel. Besides the bookshelf you can choose lists or tiles. On the Notes tab they open the notes' own **Sort notes by** and **Layout**.
+- **Sort** and **View** are in the quick panel. View offers **Bookshelf**, **Unified**, **List with details**, **Simple list** and **Tiles**. Unified puts Downloads and the Catalog together as one **Library** tab (described under the widget board below), with Home as it is; choose one of the others and they are two tabs again. On the Notes tab they open the notes' own **Sort notes by** and **Layout**.
 
 ### Bookshelf theme
 
@@ -34,27 +34,71 @@ Home's notebook page shows three numbers from your book server, counted across a
 
 **Tap the widget** for the reading stats page: charts of your week, your year and your books.
 
+**Reading Wrapped: your year ›** at the bottom of the page (tap it, or press Down on a Kindle with keys) opens Reading Wrapped: slides of your year in reading, counted from your book server, so they include what you read on your phone, the web reader and your other Kindles. The slides cover:
+- the time you spent reading and the books you read, with your top book;
+- your favourite author, top genre and top series;
+- your biggest day, best month and longest streak;
+- when in the day you read most, and the books you finished.
+
+Pages turned and your most highlighted book are counted on this Kindle only, and those slides say so. It's also in Settings → Extras → Reading Wrapped.
+
+- **BookOrbit:** the days you read and the books you finished come with your Kindle's sign-in. Your books, authors, genres and reading hours need the API key you signed in with (→ [BookOrbit](BookOrbit#the-api-key-what-to-tick)); without one, those slides use this Kindle's.
+- **Grimmory:** needs your user to be allowed to see statistics, like the page. Grimmory counts which days you read, not how long, so the best month is the one you read on most days, and the biggest day is this Kindle's.
+- **Offline:** Wrapped asks the server when it opens, if Wi-Fi is on and it last asked over an hour ago. Otherwise it uses what it got last time, or only this Kindle's numbers if it never got any.
+
 With BookOrbit and an API key, the page has a **Friends** tab too: your friends' reading. → [BookOrbit](BookOrbit#friends-reading)
 
 Grimmory needs your user to be allowed to see statistics (Grimmory → user settings → permissions).
 
-## Home as a desk
+## Home as a widget board
 
-Home can be a desk with your day laid out on it, in place of the shelves. It's one of Home's views: on the Home tab open the quick panel → **View** and choose **Desk** (beside Bookshelf, the lists and Tiles). Choose Bookshelf or another view there to have the shelves back. View offers Desk only on the Home tab; on Downloads and the other tabs it changes how books are shown and leaves Home as it is.
+Home can show your day as cards, in place of the shelves, laid out like the Home of BookOrbit's own KOReader plugin. It's one of Home's views: on the Home tab open the quick panel → **View** → **Widget board** (it's listed after Bookshelf, and only on the Home tab). Choosing Bookshelf, a list or Tiles there gives Home its shelves back.
 
-- **The book you're reading** lies open: its cover, how far you are, and Continue.
-- **Today's paper**, with its lead headline and how that story starts.
-- **A pen tray**: Write (a new note on a page of its own), Draw (pen and touch devices) and Journal.
-- **A flip clock and an AA battery cell** at the tray's right. The desk has no status bar across the top; the flip clock shows the hour and the minutes on two cards (AM or PM in its corner on a 12-hour clock), and the cell, as tall as the clock, shows its charge through a window in its wrapper with the percent printed under it (the window turns red at 15% and under, and a lead is plugged into it while it charges). Tap either to open the menu with the quick panel (the book and the paper now reach the top of the screen, so a tap there opens them).
-- **Your two latest notes** as sticky notes, **the pad of all your notes** beside them, and **a desk calendar** with today and your next events.
-- **The game board**, **the recipe box** (its first few recipes written on the card) and **the house**: its thermostat's dial with the temperature and the target (orange while it heats, blue while it cools), then what's unlocked or open, how many lights are on and what's playing. While the desk is on the screen and Wi‑Fi is on, it asks Home Assistant again every two minutes and changes as the house does; with Wi‑Fi off it shows the last it knew, and says how long ago when that's over 15 minutes.
-- **A short shelf of the books you've read lately**, each a spine with its title (tap one to open it), with **Downloads** at its end, which opens the Downloads tab, and beside it **the Catalog**, a card catalogue's drawers.
+Under a greeting and the day, each card says one thing and opens what it is:
 
-While Home is a desk it's the whole screen and the way to everything: **the tab bar at the bottom is hidden**, on Home and on every other page. The pad beside the sticky notes opens **all your notes**; audiobooks are in Downloads and the Catalog, and settings are in the quick panel (tap the desk's clock or battery). Every other page (Downloads, the Catalog, Notes, Calendar, House, Recipes, History…) has an **✕ at the top right**, where the daily paper and the game board have theirs: tap it to come back to the desk. Choose another view on Home and the tab bar is back.
+| Card | What it shows | A tap opens |
+|---|---|---|
+| **Continue reading** (the black card) | the book you're reading: its cover, name, how far through, and **Resume** | the book |
+| **Streak** | your reading streak in days, with a dot for each of the last seven | the reading stats |
+| **This week** | the week's reading time, with a bar for each day so far | the reading stats |
+| **Goal** | the year's goal: books finished out of the goal | the reading stats |
+| **House** | the house's temperature, and Heating, Cooling, or what's unlocked or open | the House page |
+| **Also reading** | the books you read lately, each with how far through | that book; elsewhere on the card, Downloads |
+| **Music** | what's playing and who by, or Nothing playing | the music player; **⏮ ⏯ ⏭** on the card work from Home |
+| **Calendar** | the day, and the next things coming up (up to three) | the calendar |
+| **Daily paper** (the grey card) | the paper's headline and how many stories | the paper |
+| **Notes** | your latest notes, a line each, and how many there are | that note; the **T** key starts a new note to type, the **pencil** key a new drawing (where the Kindle can draw); elsewhere, Notes |
+| **Discover** | books from your BookOrbit library side by side, another first each day | that book's page |
+| **Recipes** | how many recipes are in your box | Recipes |
+| **Podcasts** | the episode playing or to go on with, and how much is left | the Podcasts tab; **⏯** on the card plays it from Home (with back 15 s and on 30 s while it plays) |
+| **Games** | how many games are in play | the game board |
+| **Year in reading** | a square for each day of your reading year in weeks side by side, darker the more you read that day; the hours, the days read, your longest run and the time on a day you read | the reading stats |
+| **Quick keys** | the quick panel's switches as round keys: Wi‑Fi, Bluetooth, night mode, auto light, rotate, sleep (the first four your Kindle has); black when on | that switch; elsewhere on the card, the quick panel |
 
-**Hold the desk** to choose what's on it: **On the desk** lists everything this Kindle's desk can show, with ✓ on what's there. Tap one to take it off or put it back, then **Done**; the rest of the desk spreads out to fill the room. Downloads and the Catalog always stay, since they're the way to your books with the tab bar hidden.
+The book has up to four small tiles beside it; the wide cards go two to a row; any more small tiles sit in a row at the foot. A card for something you haven't set up isn't there, and the rest take its room. The streak and the week need a book server (BookOrbit or Grimmory); the goal and Discover are BookOrbit's. The house is asked again every two minutes while the board is shown and Wi‑Fi is already on; nothing else is fetched for the board.
 
-Tap a thing to open it; on keys, move to it with the 5-way and press, or use its letter. A thing you haven't set up (no Memos, no calendar, no Home Assistant…) isn't on the desk, and the rest close up. In colour on a colour screen. Everything is drawn from what's already on the device, so it needs no Wi‑Fi.
+Every card has a small picture by its name. On a colour Kindle each card has its own colour: its picture, the streak's dots in orange, the week's bars and Also reading's tracks in blue, the goal's track in green, the calendar's leaf in red, the year's squares in greens, and a quick key that's on in blue; grey Kindles draw the same in black and greys. The book's card has a round play key and a track for how far you are; the Calendar shows the day as a leaf of a tear-off calendar; Discover shows the books' covers once the Library has fetched them (their names on plain books until then).
+
+**Pages in place of tabs.** While Home is the widget board, the tab bar is pages: in the middle a dot for each page (the one you're on filled) and that page's name, with an arrow each side. Tap anywhere left of the dots for the page before, anywhere right of the name for the page after, or a dot for its page; on keys, Z X C V B go to the first five pages as before.
+
+**Library: Downloads and the Catalog as one page.** While Home is the widget board there is no Downloads page; the Catalog's page is named **Library** and opens on your server's books as a **list that scrolls** (covers, four across, are one key away). Over the books is a row of drop-downs and keys:
+
+- **the order** (it says the one in use, such as "Last read"): title, date added, last read, series, your rating, Goodreads rating, publication date, page count, or **Reverse order**;
+- **what's shown**: **All books**, **On this Kindle** (the downloaded books, and any book in the books folder that didn't come from the server) or **Not on this Kindle**; and under those, **which format**: **All formats** (audiobooks among the books, where the server lists them together), **EPUB**, **Narrated EPUB** (EPUBs with their own narration; with BookOrbit, which is asked about each EPUB once as a page loads, so the first look is slower) or **Audiobooks (M4B)**. A format you've chosen shows beside what's shown ("All books · EPUB");
+- **Browse**: Search, and the Catalog's lists (Libraries, Authors, Series, Genres…);
+- a **search** key, and **List / Covers**.
+
+In Covers, under each cover is its name, then how far you are ("4%") or **Read** and when you last read it (a book not begun shows its author), with a track under the cover while you're reading it. A small device at the right of that line means the book is on this Kindle; an arrow down means it's waiting to download. On this Kindle can be ordered by title, date added (the newest file first) or last read; the other orders show it by title.
+
+**The Library scrolls**, as a list and as covers: swipe up or down and it moves by as many rows (of books, or of covers) as your finger went; swipe left or right for a whole screen. There are no page numbers at the foot: their room goes to the books. A book's line in the list names every format it comes in ("EPUB · M4B", "Narrated EPUB"). As you reach the end, the next books are fetched by themselves. An **A–Z strip** runs down the right edge of every list: tap a letter, or run a finger along the strip and lift, and the list goes to the first book filed there (**#** is for names that start with a digit or another sign). That's in **Title** and **Series** order (in Series order the letters go by series name, among the books loaded so far) and beside lists of authors, series or magazines. In any other order (date added, last read, rating, pages…) the edge is a **scroll bar** instead: its thumb shows which part of the list is on screen, and a tap, or a finger run along it and lifted, takes the list there. The letter of the book at the top is marked. With a big library on the server the strip finds the letter in a few requests and shows the list from there. Over **Covers** the strip is there too, and a letter brings that book's row of covers to the top. The strip isn't shown in the other orders.
+
+Tap a book that's on the Kindle to open it; tap another for its page with **Download**. **Hold** a book that's on the Kindle for its menu, as in Downloads (Open, Delete from this Kindle, Details, Add to shelf, Read status); hold one that isn't to download it, or every book on the page that isn't here yet. A book with its own narration is one book here (not a second time as its audiobook): opening it asks Read, Read with narration or Listen. The Library is the tab's own page: there is no back arrow at its top. What **Browse** or a search opens (libraries, authors, series, genres, your magazines…) is the Library itself showing those entries: as covers or a list as you chose, under the same row of keys (the order where it's a list of books, Browse, search, Covers / List) and with the A–Z strip. Pick another from Browse and it takes that list's place; **Browse → Library**, or the back arrow, returns to your books. The quick panel opens as everywhere: a tap or a swipe down at the top of the screen, or the Menu key. Without a book server, Library shows what's on the Kindle.
+
+**Hold the board** to choose what's on it: **On the board** lists every card this Kindle's board can show, with ✓ on what's there. Tap one to take it off or put it back, then **Done**. With everything on, cards are small on a 6-inch screen; take off what you don't use.
+
+Tap a card to open it; on keys, move to it with the 5-way and press, or use its letter.
+
+The widget board took the place of the **Desk** view. If your Home was a desk, it's the widget board now.
 
 ## The daily paper on Home
 

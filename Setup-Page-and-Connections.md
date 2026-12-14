@@ -17,6 +17,7 @@ The page has a tab for each thing:
 - **Calendar**: calendar links and a CalDAV account. → [Calendar](Calendar)
 - **House**: your Home Assistant address and a token. → [House](House)
 - **Recipes**: your Mealie address and a token, or single sign-on. → [Recipes](Recipes)
+- **Podcasts**: your PinePods address and an API key (on Kindles that can play sound). → [Podcasts](Podcasts)
 - **Music**: Sign in with Plex. → [Music](Music)
 - **Immich**: your photos for the sleep screen (below).
 - **AI**: your AI key (below).
@@ -67,7 +68,6 @@ What it's used for:
 - **Explain**: select text in a book and tap **?**. Ask more, make it simpler, summarize or translate, and save the answer as a note.
 - **Dictionary with AI**: the meaning of a word in its sentence.
 - **Translate with AI**.
-- **Story guide** (quick panel, in a book): people, places, terms and what's happened so far, from the parts you've read only.
 - [Flashcards](Flashcards), [handwriting to text](Notes#handwriting-to-text), the daily paper's [AI edition](Daily-Paper#the-ai-edition) and the [pen pal](Notes#drawing).
 
 Answers come from an AI and can be wrong. Kindles without Wi‑Fi don't have AI.

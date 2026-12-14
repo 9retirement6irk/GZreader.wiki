@@ -6,12 +6,14 @@ Press **Menu**, or on a touch screen tap the top or swipe down from the top. The
 
 - **Controls**: Home, Wi‑Fi, Bluetooth, night mode, rotate, auto light, sleep, updates, settings, and exit.
 - **Home**: the highlighted book, Continue, Send books, search, history, view and sort.
-- **This book** (while reading): sync, Reader tools (font, layout, search, bookmarks), bookmark, read aloud, story guide, flashcards and mark up.
+- **This book** (while reading): sync, Reader tools (font, layout, search, bookmarks), bookmark, read aloud, story guide (BookOrbit's, for its books that have one → [BookOrbit](BookOrbit#story-guide)), flashcards and mark up.
 - **Your tiles**: **Notes** and **Quick note** to start with. **House**, **Calendar** and **Recipes** are added by themselves the first time Home Assistant, a calendar or Mealie is connected. Every one of Your tiles works at Home and while reading. While reading, a tab's page (House, Calendar, Recipes, Catalog…) opens full screen over the book, and closing it takes you back to your page. Notes opens beside the book on a big screen (the Scribe), with the book on half the screen.
 
 Music and Audiobook tiles appear while something plays, and Downloads while something downloads. Touch Kindles also get light, warmth and volume sliders.
 
-![The quick panel at Home](https://raw.githubusercontent.com/9retirement6irk/GZreader/main/docs/screenshots/home-menu.png)
+![The quick panel at Home](https://raw.githubusercontent.com/9retirement6irk/GZreader/main/docs/screenshots/colour/home-menu.png)
+
+With the **Cards** menu style (Settings → Display and light → Menu style), the quick panel in a book has a card above its tiles: the book's name, a bar of how far through it you are with the page, and the chapter with the pages left in it. Tap the card for the table of contents.
 
 ### Choosing the tiles
 

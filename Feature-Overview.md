@@ -9,7 +9,7 @@ Everything GZreader does, in short. Each server connection is optional, and not 
 - **Bookshelves** on Home: books stand spines out, magazines on their side, audiobooks as cassettes. → [Home and bookshelves](Home-and-Bookshelves)
 - **Reading stats**, yours and (with BookOrbit) your friends'. → [Home and bookshelves](Home-and-Bookshelves#reading-stats-on-home)
 - **Picture books** fill the screen. → [Picture books](Picture-Books)
-- **AI while reading** (with your own AI key): explain a passage, a dictionary that reads the sentence, a story guide, and flashcards. → [Flashcards](Flashcards)
+- **AI while reading** (with your own AI key): explain a passage, a dictionary that reads the sentence, and flashcards. → [Flashcards](Flashcards)
 - **Mark up** a page with the pen or your finger.
 - **Read-along books**: EPUBs with narration, read with the sentence highlighted.
 
@@ -26,6 +26,7 @@ Everything GZreader does, in short. Each server connection is optional, and not 
 - **Calendar**: agenda, day, week and month, and on the sleep screen. → [Calendar](Calendar)
 - **House**: your Home Assistant rooms, lights and locks. → [House](House)
 - **Recipes** from Mealie, to read while you cook. → [Recipes](Recipes)
+- **Podcasts** from PinePods: your shows and queue, played on the Kindle with your place kept. → [Podcasts](Podcasts)
 - **Daily paper**: the news from feeds you choose, as a newspaper each morning. → [Daily paper](Daily-Paper)
 - **Game board**: crossword, word search, scramble, maze, Bingo, Mosaic and Mancala. → [Game board](Game-Board)
 - **Sleep screen**: your photos (from Immich or your phone), the book's cover, or your calendar.
