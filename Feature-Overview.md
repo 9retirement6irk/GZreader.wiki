@@ -23,12 +23,13 @@ Everything GZreader does, in short. Each server connection is optional, and not 
 ## Beyond books
 
 - **Notes** from Memos: sticky notes, a journal, checklists, and drawing with a finger or a pen. → [Notes](Notes)
+- **Printing**: a book's pages and your notes on a printer on your Wi-Fi. → [Printing](Printing)
 - **Calendar**: agenda, day, week and month, and on the sleep screen. → [Calendar](Calendar)
 - **House**: your Home Assistant rooms, lights and locks. → [House](House)
 - **Recipes** from Mealie, to read while you cook. → [Recipes](Recipes)
 - **Podcasts** from PinePods: your shows and queue, played on the Kindle with your place kept. → [Podcasts](Podcasts)
 - **Daily paper**: the news from feeds you choose, as a newspaper each morning. → [Daily paper](Daily-Paper)
-- **Game board**: crossword, word search, scramble, maze, Bingo, Mosaic and Mancala. → [Game board](Game-Board)
+- **Game board**: crossword, word search, scramble, maze, sudoku, Bingo, Mosaic, Mancala, Word Tiles, Mahjong, Hangman, Battleship, Five Letters, Groups of Four, Spelling Hive, Letter Square, Pattern Tiles and Triangles. → [Game board](Game-Board)
 - **Sleep screen**: your photos (from Immich or your phone), the book's cover, or your calendar.
 
 ## Setting up

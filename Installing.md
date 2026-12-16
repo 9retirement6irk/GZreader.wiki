@@ -26,6 +26,8 @@ A setup guide asks how you'd like to set up:
 
 The guide's **Tabs** page shows every tab as a tile with its icon (Home, Downloads, Catalog, Notes, Calendar, House, Recipes, Music and more): tap the ones you want along the bottom, seven at most.
 
+The guide's **On Home** page has three ticks: the **daily paper** and the **game board** (both ticked the first time; untick what you don't want) and **Home as a widget board**, your day as cards in place of the bookshelves (not ticked unless you tick it). Each can be changed later.
+
 You can open the phone page any time from the quick panel → **Send books**. More: [Setup page and connections](Setup-Page-and-Connections).
 
 A Kindle 2 or DX has no Wi‑Fi, so it's set up from a computer: [Sync with a computer](Sync-with-a-Computer).
@@ -36,11 +38,15 @@ Everything is in one **GZreader** folder on the device's drive:
 
 | Folder | What's in it |
 | --- | --- |
-| `GZreader/books` | your books |
+| `GZreader/books` | your books (each with its `.sdr` folder: your place, highlights, settings for that book), and the walkman's and CD player's `Audiobooks` and `Music` shelves |
 | `GZreader/audiobooks` | your audiobooks |
 | `GZreader/music` | your music |
+| `GZreader/podcasts` | podcast episodes kept on the device |
 | `GZreader/notes` | notes kept on the device |
 | `GZreader/app` | GZreader itself, its settings and logs |
+| `GZreader/.gzsync` | the sync page's files (hidden) |
+
+**GZreader started from outside the drive** (an installer that keeps the program in `/var/local/gzreader`, used on newer Kindles such as the Scribe Colorsoft): there is no `GZreader/app`, and everything else is in the folders above. Until 2026-12 such a Kindle kept the books straight in `GZreader/` with hidden `.audiobooks`, `.music` and `.podcasts` folders; the first start of a newer GZreader moves them into `books`, `audiobooks`, `music` and `podcasts` once (your places, highlights and reading history kept), and moves the notes from the program's folder into `GZreader/notes`. A book already in both places is left in both and named in `crash.log` ("GZreader folder: left as it is").
 
 Passwords and sign-ins are kept where a computer plugged into the device can't read them. If you also have KOReader, it stays as it is.
 

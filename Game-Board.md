@@ -1,25 +1,38 @@
-The **game board** is a box of games on Home's bookshelf: a crossword, a word search, a word scramble, a maze, Bingo, Mosaic, Mancala, Word Tiles and Mahjong, with achievements and a history. Everything is made on the device; only the AI's theme needs Wi‑Fi. Word Tiles' word list and the dictionary themes' words (0.6 MB) aren't part of GZreader's updates: the first time you open Word Tiles or choose **The dictionary…**, they're downloaded from GZreader's website (a message says so) and kept for playing offline. It's off until you turn it on.
+The **game board** is a box of games on Home's bookshelf: a crossword, a word search, a word scramble, a maze, a sudoku, Bingo, Mosaic, Mancala, Word Tiles, Mahjong, Hangman, Battleship, Five Letters, Groups of Four, Spelling Hive, Letter Square, Pattern Tiles and Triangles, with achievements and a history. Everything is made on the device; only the AI's theme needs Wi‑Fi. Word Tiles' word list and the dictionary themes' words (0.6 MB) aren't part of GZreader's updates: the first time you open Word Tiles, Spelling Hive or Letter Square, or choose **The dictionary…**, they're downloaded from GZreader's website (a message says so) and kept for playing offline. It's off until you turn it on.
 
 <img src="https://raw.githubusercontent.com/9retirement6irk/GZreader/main/docs/screenshots/models/pw3/games.png" alt="The game board on a Paperwhite" width="300">
 
 ## Turning it on
 
-- In the setup guide, the **On Home's shelf** page.
+- In the setup guide, the **On Home** page (ticked the first time the guide asks; untick it there to leave it off).
 - Or **Settings → Home and tabs → Game board → Game board on Home's bookshelf**.
 
 A game box appears on the shelf. Tap it to see its lid, and again to open it.
 
 ## On the board
 
-The board is a game table with a card for each game. Under each card it says the theme and whether you've started or finished.
+The board is a game table with a card for each game. Under each card it says the theme and whether you've started or finished. A game you have going has a ▶ mark on its card's corner; a finished game has no mark.
+
+From the top:
+
+- **Keep playing:** the games you have going (up to two; the line above says how many there are in all), each one tap from its game. It isn't shown when nothing is going.
+- **Invites** appears just below Keep playing when someone invites you, even if you have no game going. Tap the row or select it with the 5-way and press to see who asked and choose **Play** or **Not now**.
+- With Wi-Fi connected, opening the board checks your hub. Tiles show **Invite**, **Your turn** or **Invite + turn**. Puzzle challenges appear on the puzzle’s own tile. Open Friends to refresh the board while it’s open.
+- **Three tabs:** **Words** (crossword, word search, scramble, Word Tiles, Hangman, Five Letters, Groups of Four, Spelling Hive, Letter Square), **Puzzles** (maze, sudoku, Mosaic, Mahjong, Pattern Tiles, Triangles) and **Tables** (Bingo, Mancala, Battleship). Tap a tab, **swipe** left or right, or use the **page keys**; with the 5-way, moving off the end of a row goes to the next tab. The board comes back to the tab you left.
+- **The footer:** **Trophies** (how many you've won, the latest, and the next one with its progress), **This week** (days running, a square for each day, how many you've finished), and on a device joined to a [Device hub](Device-Hub) **Friends** (games waiting on you, invites, and the **Leaderboard** key). Tap a tile for its full page.
+
+On a colour screen each tab has its own colour, the play marks are blue, the trophy and its progress gold, and a day you played green.
 
 - **Open any game** and it shows one menu:
   - **Continue**, when you have a game going;
-  - **Your online games**, in Bingo, Mosaic, Mancala and Word Tiles on a device joined to a [Device hub](Device-Hub): every game you have going there (it says how many wait on you);
+  - **Your online games**, in Bingo, Mosaic, Mancala, Word Tiles, Hangman and Battleship on a device joined to a [Device hub](Device-Hub): every game you have going there (it says how many wait on you);
   - **Theme…**, in the crossword, word search and scramble, to play a new game on another theme;
+  - **Difficulty…**, in the puzzles and word games, to choose how hard the next game is (see [Difficulty](#difficulty));
   - **New game with friends…** and **Open game (anyone on your hub can join)**, in the same games on a hub;
-  - **New game vs computer** (in Bingo **New game on my own**; in the crossword, word search, scramble and maze just **New game**). A word game's New game uses its theme again, with new words; one never played asks for a theme;
+  - **New game vs computer** (in Bingo **New game on my own**; in the crossword, word search, scramble, maze and sudoku just **New game**). A word game's New game uses its theme again, with new words; one never played asks for a theme;
   - **Cancel**.
+
+  On a touch screen the menu is a sheet: the game's name and how it stands, one large key (**Continue**, or the new game on your own when nothing is going), the other ways to start a game as tiles with a line on what each does, your hub's rows (your online games with how many are waiting on you, challenges, the leaderboard) as a list, and Theme… and the like as small keys. **✕** or a tap beside it puts it away. On a colour Kindle the large key is in your accent colour and the badge is red. Kindles with keys get the same choices as a list. **Theme…** and **Difficulty…** open on the same kind of sheet: the question at the top, the answers as a list with a line on what each means, a tick on the one that holds, a › on an answer that opens another list (a category, a season), and the ✕ to put it away. A theme that can't be chosen yet is grey and says why under its name.
 - Each game keeps its own theme and place.
 - **Achievements**, under the games, is one panel: the trophies you've won on a shelf (the newest first) and the next one to win; this week (days running, how many you've finished, a square a day); and your latest finishes. Tap the trophies for the trophy cabinet, or this week or the latest for the score card.
 
@@ -42,12 +55,32 @@ In the **word search**, find a word by drawing along it, by drawing a loop round
 | **A flashcard deck** | one of your [flashcard](Flashcards) decks: the answers are the words, the questions the clues. Decks from your books and `#flashcards` notes from Memos. Only answers that are one word, or a short phrase of up to 10 letters (its parts' lengths shown, as "(4,2)"), are used; a deck needs at least 4. The game uses only the deck's words. |
 | **Generate a theme with AI** | type the theme you'd like (say *ocean animals* or *1920s Paris*) and the AI makes words and clues for it; leave the box empty for a theme your recent books share (needs an [AI key](Setup-Page-and-Connections#ai)). If the AI answers with something that isn't a theme, GZreader asks it once more; if it still sends none, you see what it said instead |
 
+## Difficulty
+
+A game's menu has **Difficulty…** for the crossword, word search, scramble, maze, sudoku, Hangman, Five Letters and Groups of Four: **Easy**, **Normal** or **Hard**, chosen for each game on its own. Normal is the game as it always was.
+
+| Game | Easy | Normal | Hard |
+|---|---|---|---|
+| Word search | 6 words in 8 × 8 letters, across and down only | 8 words in 10 × 10, diagonals too, some backwards | 12 words in 12 × 12, every way, backwards too |
+| Crossword | about 6 words, each word's first letter printed | about 9 words | about 13 words |
+| Scramble | words of 4 to 6 letters, the first letter already in its place | words of 4 to 9 letters | the longest words, 6 to 9 letters |
+| Maze | a small maze | a middling one | a big one |
+| Sudoku | about 44 numbers printed | about 34 | about 26 (never fewer than it takes for one answer) |
+| Hangman | 8 wrong letters | 6 | 4 |
+| Five Letters | 8 guesses | 6 | 4 |
+| Groups of Four | 6 mistakes | 4 | 2 |
+
+- The level is taken when a game is dealt. A game you have going stays as it is; your next new game is at the level you chose. A theme chosen and not begun, or a word dealt and not guessed at, takes the new level at once.
+- The daily paper's puzzles, challenges (the same puzzle for each of you) and games played with people on your hub are always Normal.
+- Bingo, Mosaic, Mancala, Word Tiles, Mahjong and Battleship have no levels.
+
 ## Playing
 
 - **Word search**: draw along a word with your finger or the pen, or tap its first and last letters.
 - **Crossword**: tap a square, then a letter. Tap the square again to switch between across and down. **✓?** checks your answers.
 - **Scramble**: tap two letters to swap them until the word is right. **Hint** fixes one letter.
 - **Maze**: from the top left to the bottom right. **Draw the way with the pen** (or drag a finger): start at the dot and trace along the passages, round as many corners as you like; when you lift, you walk the line as far as it stays between the walls. You can also tap or swipe the way to go. The way you've come is drawn as a line.
+- **Sudoku**: fill the nine by nine grid so every row, column and box of nine has 1 to 9 once. Tap a square, then a number under the grid (with keys: move to a square and type the number, or pick it with the 5-way). The eraser rubs a number out; the tick checks what you've written and marks the wrong ones (using it counts as help). **Start again** clears your numbers. Every **New game** is a new sudoku with one answer; there's no theme to choose.
 - **Bingo**: **Call the next ball**, then tap the square to mark it. Five in a line is BINGO.
 
 With keys, the 5-way moves and Press chooses. On a keyboard Kindle, **N** starts again and **H** gives a hint.
@@ -72,12 +105,95 @@ The two-row sowing game (Kalah), against the computer. Your pits are the bottom 
 3. **Last stone in an empty pit of yours**: you capture it and the stones facing it.
 4. The game ends when one side's pits are empty. Most stones in the store wins.
 
+## Hangman
+
+A word is hidden, a dash for each letter. Guess it a letter at a time.
+
+1. **Tap a letter** (on a Kindle with a keyboard, press its key; with a 5-way, move to it and press). A letter in the word is shown everywhere it stands.
+2. **A letter that isn't in the word** adds a part to the figure on the gallows: head, body, two arms, two legs.
+3. **Six wrong letters** and the game is lost; every letter shown and you win.
+
+On your own, the word comes from the game board's own themes (the seasons and categories), and the theme's name is your hint.
+
+## Five Letters
+
+A five-letter word is hidden. Guess it in six tries; each guess must be a word.
+
+1. **Type five letters** on the keyboard at the bottom (on a Kindle with a keyboard, its own keys), then **ENTER**. **DEL** takes a letter back.
+2. **Each letter is marked.** A black square (green on a colour screen): in the word and in its place. A grey square with a ring in its corner (gold): in the word, somewhere else. Struck through: not in the word.
+3. The keyboard shows what's known of each letter. The top bar counts your wins in a row.
+
+The hidden words are GZreader's own list of everyday words. A guess is checked against that list and, when Word Tiles' word list is already on the device, against that too; without it any five letters are taken.
+
+## Groups of Four
+
+Sixteen words belong to four groups of four. Find the groups.
+
+1. **Tap four words** you think go together, then **Submit**.
+2. **Right:** the group is set aside under its name. **Wrong:** that's a mistake, and you're told when three of your four were right ("one away").
+3. **Four mistakes** and the game is lost, with the groups shown. **Shuffle** moves the words about; **Clear** lets your chosen words go.
+
+The groups come from the game board's own themes (the seasons, animals, food, space, music and the rest), so it works offline.
+
+## Spelling Hive
+
+Seven letters in a honeycomb, one in the middle. Make as many words from them as you can.
+
+1. **A word** has four letters or more, uses only the hive's letters (each as often as you like) and always the **middle** one. Tap the letters (or type them on a Kindle with a keyboard), then **Enter**. **Delete** takes a letter back; **Shuffle** turns the outer letters round.
+2. **Points:** four letters score 1; a longer word a point a letter; a word with **all seven letters** 7 more. Every hive has at least one.
+3. **How far you are** is the bar at the top: your share of all the hive's points, with a name for each step. Reaching **Brilliant** (seven tenths of the points) finishes the game for the board; you can go on until every word is found, a **full hive**.
+4. **Words** lists what you've found and how many are left, by first letter.
+
+The hive is made on the device from an everyday word; a word counts when it's in Word Tiles' word list. There's no S in a hive.
+
+## Letter Square
+
+Twelve letters stand round a square, three on each side. Join them into words until every letter has been used.
+
+1. **A word** has three letters or more. Tap its letters in order (or type them), then **Enter**. Two letters that follow each other **can't be on the same side**.
+2. **Each word after the first starts with the last letter of the word before**; that letter is already there for you. A letter can be used again.
+3. A letter's chip turns grey once it's used (pale gold on a colour screen); the top line counts them. **All twelve used: solved.** The fewer words the better: every square can be done in two.
+4. **Delete** takes a letter back; at the start of a word it brings the word before back to change. **Solution** shows two words that do it and ends the game.
+
+The square is made on the device from two everyday words; a word counts when it's in Word Tiles' word list.
+
+## Pattern Tiles
+
+A tray of thirty tiles. Each tile has up to three things on it: a **ground** (the pattern over the whole tile), a **frame** (the outline in the middle) and a **heart** (the small solid shape).
+
+1. **Tap a tile**, then another with the same ground, frame or heart. Everything the two share comes off both, and you go on from the second tile (it has a heavy border).
+2. **Each match makes your run one longer.** A tile that shares nothing ends the run, and you go on from it.
+3. When the tile you're on is **bare**, tap any tile: the run goes on.
+4. **Clear every tile** to finish. Your score is your longest run; a tray cleared without the run ending is "unbroken". **Hint** marks a tile that matches yours.
+
+Every kind has its own shape (stripes, dots, checks; a ring, a square, a diamond, a plus, a cross; a disc, a square, a diamond, a bar, a triangle), so it plays on a grey screen; a colour screen gives each kind a colour as well. Every tray can be cleared.
+
+## Triangles
+
+Dots on a page. Join them with lines to make triangles, and the triangles colour in a picture.
+
+1. **The number on a dot** is how many lines still start there. Tap a dot, then the dot to join it to.
+2. When a line of the picture joins the two, it's **drawn**, and you go on from the second dot. When all three sides of a triangle are drawn, the triangle is **filled**: in its colour on a colour screen, in its own grey otherwise.
+3. Two dots that no line joins: a **miss**, counted on the top line. Lines never cross and never pass through another dot.
+4. **Hint** draws one line for you. Every line drawn: the picture is finished and named.
+
+There are nine pictures (a sailboat, a house, a heart, mountains, a fish, a pine tree, a gem, a rocket and a fox); **New game** goes through them in turn.
+
+## Battleship
+
+Each side hides a fleet of five ships on a sea of ten squares by ten: a Carrier (5 squares), a Battleship (4), a Cruiser (3), a Submarine (3) and a Destroyer (2). Against the computer on your own.
+
+1. **Your fleet** is placed for you (the small sea at the bottom). **Move my fleet** tries another arrangement, until the first shot.
+2. **Tap a square of the top sea** to fire at it (with a 5-way: move to it and press). A ring is a miss, a cross a hit.
+3. **A ship with every square hit is sunk**, and you're told which ship it was.
+4. The computer fires back, one shot each turn. Sink the whole fleet first to win.
+
 ## Playing with people on your hub
 
-On a device joined to a [Device hub](Device-Hub), the menu of **Bingo**, **Mosaic**, **Mancala** and **Word Tiles** also has:
+On a device joined to a [Device hub](Device-Hub), the menu of **Bingo**, **Mosaic**, **Mancala**, **Word Tiles**, **Hangman** and **Battleship** also has:
 
 - **Your online games**: every game of that kind you have on the hub, as **Invites to you**, **Your turn**, **Their turn** and **Finished lately**. Tap one to open its table. You can have several going at once, with the same person or different people.
-- **New game with friends…**: tick who to ask (Word Tiles: up to 3; Mancala: 1; Bingo: up to 7), then **Invite**. In Word Tiles, **A turn within** sets how long each turn may take: a day, 3 days (the first choice), a week, or no limit. The game is made with them asked; it starts once they say yes. Until then it's under Their turn, where you can also **Cancel the invite**.
+- **New game with friends…**: tick who to ask (Word Tiles: up to 3; Mancala: 1; Bingo: up to 7; Hangman: up to 3; Battleship: 1), then **Invite**. In Word Tiles, **A turn within** sets how long each turn may take: a day, 3 days (the first choice), a week, or no limit. The game is made with them asked; it starts once they say yes. Until then it's under Their turn, where you can also **Cancel the invite**.
 - Each game is a card: its board in miniature (Word Tiles), who's playing, whose turn it is, the scores and how long ago. Finished games say whether you won.
 - **A turn that takes too long**: in a Word Tiles game with a turn limit, once someone's turn has taken longer, any other player can choose **More → Skip their turn**. It counts as a pass for them.
 - **Open game (anyone on your hub can join)**: start a game, or pick someone's from the list to join it. Your own games going on are listed first.
@@ -95,7 +211,10 @@ The rest:
 - **Mancala**: a game for two. Whoever starts it goes first. Each of you sees your own pits along the bottom. When it's the other person's turn, their moves show up on your board as they make them.
 - **Mosaic**: a game for two. Whoever starts it goes first. Both devices deal the same trays from the hub, so neither decides the tiles. Your board is along the bottom and theirs, with their name, above it. Take tiles and choose a row as usual; their moves and each round's scores show up on your table.
 - **Word Tiles**: start a game for 2, 3 or 4. It begins once everyone has joined, in the order they joined. Each person's tiles stay on their own device.
-- **Leave** closes the board and keeps the game: **Your online games** opens it again. In Mosaic, Mancala and Word Tiles you can also **give up**.
+- **Hangman**: two to four play. Whoever starts the game chooses the word: type one (or a few words; the letters A to Z, 3 to 24 characters), or **Pick one for me**. The others guess it in turns, a letter each, and share one gallows. Whoever guesses the letter that finishes the word wins; after six wrong letters, whoever chose the word wins. The chooser watches the word fill in.
+- **Battleship**: a game for two. Each of you places a fleet (**Move my fleet**, then **Place fleet**), and whoever started the game fires first. Each shot is answered at once, even if the other person's Kindle is asleep.
+- **Hangman's word and Battleship's fleets are kept by the hub**, not by the other players' Kindles: a guess or a shot asks the hub, which says what's there. They're shown to everyone when the game is over. These two games need the hub updated to this version: an older hub says so when you start one.
+- **Leave** closes the board and keeps the game: **Your online games** opens it again. In Mosaic, Mancala, Word Tiles and Battleship you can also **give up**; in Hangman, whoever chose the word can end the game, and a lone guesser can give up.
 - A win goes in your history and achievements like any other.
 - **New game** in a game you're playing on your own shows the same menu (without Continue): your online games, with friends, an open game, or **New game vs computer**.
 - **Two of your own devices?** On one, press **Hand this Kindle to a friend…** in the game's menu and type your friend's name. Your friend then plays on your hub as a guest under that name, so you can play each other from your two devices. Their wins don't go in your history. **Play as <you> again** in the same menu gives the device back. A guest's name is remembered for 30 days; up to 8 guests each.
@@ -110,6 +229,10 @@ On a device joined to a hub, the menu of the **Crossword**, **Word search**, **S
 - **Who wins**: once everyone has finished or said no, or after a week, the hub ranks you: finished first, then the fastest. Each help adds 30 seconds. The results say everyone's time; a finished challenge stays in **Your challenges** (in the same menu) for two weeks.
 - **An invite** to a challenge shows with your other invites (Friends on the board): **Play** opens the puzzle, **Not now** says no.
 - A finished challenge counts in your history and achievements like any other puzzle.
+
+## As a tab
+
+The game board can have its own tab in the tab bar: **Settings → Home and tabs → Game board → Games tab**, or **Settings → Home and tabs → Tab bar → Tabs → Games**, or the setup guide's tabs page. In its tab the board sits between the status bar and the tab bar like the other tabs, with no **✕**: tap another tab to leave it; a game still opens over the whole screen and comes back to the tab. From Home's bookshelf or the quick panel the board still opens over the whole screen. The tab works whether or not the game box is on Home's bookshelf.
 
 ## Leaderboard
 
@@ -135,7 +258,13 @@ A crossword game with letter tiles, against the computer or people on your hub. 
 
 To take a tile back, tap it on the board. Tap two rack tiles one after the other to change their places; **Shuffle** mixes them. A blank tile asks which letter it is. With keys: the 5-way moves over the board, the rack and the buttons, and Press picks up and lays tiles.
 
+**On a Kindle with a keyboard, type your word.** Each letter lays that tile from your rack on the square you're on and moves to the next, across, or down if you last moved up or down with the 5-way (the line under the board says which). Spell the whole word, typing over the tiles the board already has, or type only your own letters: they go past the board's tiles. With no tile of a letter, a blank tile stands for it (the game says so). **Del** takes the last one back. A letter typed on a tile you've just laid takes its place. While swapping, a letter ticks that tile.
+
 The computer plays everyday words. Against people on your hub, 2 to 4 can play; the hub keeps the bag, so nobody sees anyone else's tiles.
+
+**Whose turn it is** is at the right of the bar at the top: **YOUR TURN** on a white plate (yellow on a colour screen), or the other player's name in an outline. Their score is on a black plate too. In a game on your hub, the screen flashes once when the turn comes round to you.
+
+**What does that word mean?** Tap any tile of a word on the board (with keys: move to it and Press) to look the word up in the [dictionary](Settings#dictionary). Where two words cross, it asks which one. If the dictionary isn't on the device yet, it offers the download.
 
 ## Mahjong
 
@@ -157,9 +286,9 @@ The games are in colour: Mosaic's tiles, Bingo's counters, the crossword's highl
 
 ## Achievements and history
 
-Every finished game goes in the history. Achievements unlock as you go: your first puzzle, streaks of days, a puzzle from your books, every season, a fast game, a Bingo, a Mosaic or Mancala win, and more.
+Every finished game goes in the history. Achievements unlock as you go: your first puzzle, streaks of days, a puzzle from your books, every season, a fast game, a Bingo, a Mosaic or Mancala win, a Hangman or Battleship win, the word at Five Letters, all four Groups of Four, Brilliant at Spelling Hive, a Letter Square solved, a Pattern Tiles tray cleared, a Triangles picture finished, and more.
 
-The game board's **Achievements** panel shows the trophies you've won, this week and your latest finishes; tap it for the full view.
+The game board's footer shows the trophies you've won and this week; tap **Trophies** or **This week** for the full view, with every trophy and your latest finishes.
 
 **The trophy cabinet** has a shelf for each kind (Puzzles, Word games, Board games, From your reading, When you play). Each trophy shows what it asks, and either the day you won it or how far you are ("4 of 10", with a bar). Choose **All**, **Won**, **Nearly there** or **Still to do**, and turn the pages with ‹ › or a swipe.
 

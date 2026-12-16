@@ -2,14 +2,14 @@ How to get around GZreader. The quick panel is the same on every device. After t
 
 ## The quick panel
 
-Press **Menu**, or on a touch screen tap the top or swipe down from the top. The panel has these groups of tiles:
+Press **Menu**, or on a touch screen tap the top or swipe down from the top. It opens from everywhere: Home, the tabs, a book, and every full-screen page (a game, a player, a recipe, a preview: swipe down from the top edge, or press Menu). On the drawing screen, pull down from its top with a finger. The panel has these groups of tiles:
 
 - **Controls**: Home, Wi‑Fi, Bluetooth, night mode, rotate, auto light, sleep, updates, settings, and exit.
 - **Home**: the highlighted book, Continue, Send books, search, history, view and sort.
 - **This book** (while reading): sync, Reader tools (font, layout, search, bookmarks), bookmark, read aloud, story guide (BookOrbit's, for its books that have one → [BookOrbit](BookOrbit#story-guide)), flashcards and mark up.
 - **Your tiles**: **Notes** and **Quick note** to start with. **House**, **Calendar** and **Recipes** are added by themselves the first time Home Assistant, a calendar or Mealie is connected. Every one of Your tiles works at Home and while reading. While reading, a tab's page (House, Calendar, Recipes, Catalog…) opens full screen over the book, and closing it takes you back to your page. Notes opens beside the book on a big screen (the Scribe), with the book on half the screen.
 
-Music and Audiobook tiles appear while something plays, and Downloads while something downloads. Touch Kindles also get light, warmth and volume sliders.
+Music and Audiobook tiles appear while something plays; on a Kindle with keys, Downloads appears while something downloads (a touch screen shows downloads in a bar across the top instead). Touch Kindles also get light, warmth and volume sliders.
 
 ![The quick panel at Home](https://raw.githubusercontent.com/9retirement6irk/GZreader/main/docs/screenshots/colour/home-menu.png)
 
@@ -29,7 +29,7 @@ On touch Kindles you can also choose whether a tap at the top, a swipe down, or 
 
 The **Rotate** tile turns the screen a quarter turn, and Home and your books stay that way. On Kindles that turn by themselves (Oasis, Scribe), the tile switches between **Auto** and **Manual**.
 
-**Auto light** (Kindles with a light sensor) follows the room's light. Move the slider and it remembers how you like it. More options: Settings → General → Schedules → Brightness.
+**Auto light** (Kindles with a light sensor) follows the room's light. With the frontlight off, automatic sensor readings pause until you turn the light back on. Move the slider and it remembers how you like it. More options: Settings → General → Schedules → Brightness.
 
 ## Keyboard Kindles
 

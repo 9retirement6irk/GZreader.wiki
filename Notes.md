@@ -10,9 +10,9 @@ Your notes show as sticky notes, pinned ones first. On a colour screen they're a
 
 - **Tap a note** to open it. Tick checklist items with a tap.
 - **Note**, **Draw** and **Journal** at the top make a new one.
-- **Sort**, **Filter** (by tag, date, pinned, drawings), **Layout** and **Search** are beside them. Your tags show as a row under them.
-- **Layouts**: sticky notes, a list, or side by side, compact or whole. The quick panel's **View** and **Sort** open Layout and Sort notes by too.
-- **Scrolling**: drag or flick up and down. Like a daily paper story, the notes move in a few big steps rather than many small ones, a flick moves a screenful, and the screen flashes once where they stop to clear any ghosting. An opened note scrolls the same way.
+- **Sort**, **Filter** (by tag, date, pinned, drawings), **Refresh** (sends what's waiting and fetches your notes now) and **Search** are beside them. Your tags show as a row under them. On a colour screen Note is yellow, Draw purple and Journal green.
+- **One layout**: sticky notes in columns, as many columns as fit the screen. On a touch Kindle the notes fill the page as the Memos web page does: each note is as tall as it needs (a short note is small, a long one is a full card and is cut off there; open it to read it all) and sits straight under the one above it, the next note going in whichever column is shortest. Kindles with keys show pages of notes in rows. The quick panel's **Sort** opens Sort notes by, and its **View** has **Full screen: no tab bar** (also in Settings → Notes).
+- **Scrolling** (touch Kindles; Kindles with keys turn pages): swipe or drag up and down and the notes move as far as your finger went, shown once where it lifts, stopping with a whole note at the top (notes at the foot of the page may be cut off: there's more below). A scroll bar down the right edge shows where you are, with the dates the notes run through beside it (months, and a year where it changes; by date created or date edited, whichever the notes are sorted by): tap it, or run a finger along it, to go there. A swipe sideways moves most of a screenful. An opened note still follows your finger as you drag.
 - **Offline**: your notes are kept on the device. Changes go to Memos when Wi‑Fi comes on.
 
 On keyboard Kindles each note has a letter; Menu has the options on a Kindle 4.
@@ -35,7 +35,7 @@ On touch Kindles the editor formats as you type, like Memos' web editor. A bar a
 - **The keyboard** has a bar on top: **/**, **#** (for tags), the arrows and **☺** (emoji). The comma and full stop are right of the space bar.
 - **Quick note**: the quick panel's **Quick note** tile (one of Your tiles) writes one from anywhere, even in a book. On a pen Kindle it opens straight on a small sticky note to write on with the pen: pen, highlighter, eraser, undo and redo, and **Paper** for the sticky's own papers (plain, lined, grid, dotted, checklist). **Done** saves it; **Aa** switches to typing.
 - **Beside the book** (big screens, like the Scribe): while reading, the quick panel's **Notes** opens the Notes tab next to the book, which keeps half the screen. Open, edit, write or draw notes there as on Home; the book's pages still turn. Close the Notes tab and the book has the whole screen again.
-- **Drafts** are kept as you write. **Back** saves; **✕** asks first.
+- **Drafts** keep your words, visibility and space. If writing a draft fails, the editor tries again while the note stays open. **Back** saves; **✕** asks first.
 
 ## Drawing
 
@@ -90,9 +90,11 @@ Notes and drawings are saved as you go, a few seconds after each pause. **Saving
 
 ## Voice notes
 
-On a Kindle with a microphone (the 2025 Kindle Scribes, the Scribe Colorsoft among them), a note's top bar has a **microphone**, in the text editor and on the drawing screen (also under ⋮ → Record a voice note). Tap it and speak: a small window shows the time and how loud it hears you. **Stop and keep** ends it; **Cancel** throws it away. A recording stops by itself after ten minutes, and when the Kindle goes to sleep.
+On a Kindle with a microphone (the 2025 Kindle Scribes, the Scribe Colorsoft among them), a note's top bar has a **microphone**, in the text editor and on the drawing screen (also under ⋮ → Record a voice note). Tap it and speak: a **bubble** at the top right shows the time and how loud it hears you, and the note stays yours meanwhile: go on typing or drawing. Tap the bubble (or the microphone again) for **Stop and keep**, **Cancel the recording** or **Keep recording**. A recording stops by itself after ten minutes, and when the Kindle goes to sleep; saving the note stops it and keeps it, closing the note without saving drops it. While Memos turns it into text the bubble says **Transcribing…** and you can go on working; tap it to **Skip**. A quiet recording is made louder when it's kept (the Scribe's microphone records low).
 
-- The recording goes with the note as an attachment (`voice-note-<date>-<time>.wav`), like the ones Memos' own **Record audio** makes, so Memos plays it back in the note.
+**Listening back.** Tap a recording to hear it: the **♪** chip on the note you're writing → **Play**, or the recording in a saved note's attachments. Its player shows a bar with where the sound is: tap or drag along it to move, **« 10** and **10 »** go ten seconds back or on, **Pause** holds it, **Close** ends it. On Kindles with keys, Left and Right move ten seconds, the middle of the five-way pauses and plays, and Back closes. WAV, MP3 and M4A files play (a phone's voice memo attached in Memos is an M4A); other kinds, such as a browser's WebM recording, play in a browser. On a Kindle with Bluetooth sound, connect headphones or a speaker first; a Kindle with its own speaker or headphone socket plays through that, and needs **Settings → Audio → Test audiobook playback** run once before MP3 and M4A. Music or an audiobook has to be stopped first.
+
+- The recording goes with the note as an attachment (`voice-note-<date>-<time>.mp3`), like the ones Memos' own **Record audio** makes, so Memos plays it back in the note. It's an MP3, about a quarter of a megabyte a minute, made on the Kindle by an encoder that comes with GZreader; if that can't be made, the recording is kept as a WAV (nearly two megabytes a minute).
 - Your Memos then **turns it into text**, with the transcription service set up in its Settings → AI, and the text is added at the end of the note (before a last line of tags). While you are drawing, the text is added when you go back to the note's text, or when the note is saved. **Skip** keeps the recording alone.
 - Settings → Notes → **Voice notes**: turn transcription off (recordings are only attached), choose not to keep the recording once it is text, and look for the microphone again.
 
@@ -101,6 +103,7 @@ Things to know:
 - Turning a recording into text needs the [Memos fork](https://github.com/9retirement6irk/memos) with a transcription provider set up, and Wi-Fi at that moment. With upstream Memos, or offline, the recording is still attached to the note.
 - The recording is sent to your Memos, and your Memos sends it to the transcription service its administrator chose. Nothing is sent anywhere else, and nothing that was said is written to GZreader's log.
 - GZreader looks once for a way to record on your Kindle and remembers it. Where it finds none, the microphone isn't shown. If your Kindle has a microphone and the button is missing, or recordings are silent, send a debug report (Settings → Privacy and diagnostics): it lists what the Kindle has to record with.
+- A Kindle can have several sound inputs, and some carry nothing. GZreader takes the first that gives real sound (the search can take up to half a minute, once). If a recording still comes out as nothing at all, it says so, drops that input and looks for another the next time you record.
 
 ## Handwriting to text
 

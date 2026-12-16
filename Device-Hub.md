@@ -3,7 +3,7 @@ The **device hub** is a small server you run yourself, for a household with seve
 - see every device: its name, when it was last seen, its model, version and battery;
 - keep each person's **sign-ins** (books, notes, photos, music, recipes, house, calendars, AI) in one place, so every device signs in by itself;
 - keep the **daily paper** and the **game board** the same on all of a person's devices;
-- play **Bingo**, **Mosaic**, **Mancala** and **Word Tiles** with the other people in the household;
+- play **Bingo**, **Mosaic**, **Mancala**, **Word Tiles**, **Hangman** and **Battleship** with the other people in the household;
 - turn on automatic updates for each device.
 
 It's optional: GZreader works the same without one. Kindles without Wi‑Fi (the Kindle 2 and DX) can't join.
@@ -66,15 +66,29 @@ Add a client at your provider (Authentik, Pocket ID, Authelia, Keycloak…) with
 
 Already have an account with a password? Sign in with the password, then on the **Devices** page press **Link …** to use single sign-on for the same account.
 
+A first sign-in with single sign-on takes your name from the provider. When a manager renames you on the hub (Users → the person's page → Account → Rename), the hub keeps that name: later sign-ins don't put the provider's name back. Your email still follows the provider.
+
 If sign-in fails, the page gives the provider's reason. Usually the client secret is wrong, or the redirect address isn't exactly `<HUB_BASE_URL>/oidc/callback`.
 
 ## The hub's page
 
-Three tabs at the top, **Users**, **Games** and **Activity**, then the **padlock** (managers) and Sign out. The page is dressed like a reading nook, as the GZreader website is: your services are notes pinned on a cork board, everyone else is a library card, a person's page is a card file with a notepad, and the padlock is a brass one. It follows your computer's dark mode.
+Four tabs at the top, **Users**, **Devices**, **Games** and **Activity**, then the **padlock** (managers) and Sign out. The page is dressed like a reading nook, as the GZreader website is: your services are notes pinned on a cork board, everyone else is a library card, a person's page is a card file with a notepad, and the padlock is a brass one. It follows your computer's dark mode.
 
 - **Users** has a card for each person. Yours shows your Kindles (green dot: has its key; orange: waiting; grey: hasn't sent one) and a tile for each service: ✓ kept at the hub, + not set.
 - Tap a card or a tile for that person's page: **Kindles**, the services, **Daily paper** and **Account** down the side.
 - The **padlock** locks and unlocks the sign-ins. Tap it for the passphrase (or **Lock**), every Kindle and whether it has its key, and **Look for new Kindles**. It stays unlocked while you move around; saving a form locks it again.
+
+## Devices: every Kindle at a glance
+
+The **Devices** tab lists every Kindle that's joined the hub, one card each. A manager sees everyone's (with whose it is); a member sees their own.
+
+- **When it was last seen.** A green dot and **On now** if it checked in within the last 10 minutes; otherwise "Seen 5 hours ago", **Not seen for 9 days** (three days or more), or **Never checked in** for one that joined and hasn't come back. A Kindle checks in when its Wi-Fi comes up and while it's in use, so one that's asleep or has Wi-Fi off isn't "on".
+- **Battery and storage** as bars (red when low), its **model**, **GZreader version** and **firmware**.
+- **Behind** marks a Kindle whose GZreader is older than the newest one among the hub's Kindles. Test builds count as the version they're built on.
+- Whether updates are automatic, its last backup, whether it has its key, and anything it's been asked to do that hasn't happened yet.
+- The same marks as its card (low battery, nearly full, not seen for), and **error in its log** or **warning in its log** with how long ago; hover for the line.
+
+At the top: how many Kindles, how many are on now, seen today, want a look, and behind. **Want a look** and **Not seen today** filter the list; the ones that want a look always come first. Tap a Kindle for its card on its person's page, where you rename it, ask it to update, restart or back up, or remove it. The page doesn't refresh on its own: tap **Refresh**.
 
 ## How each Kindle is
 
@@ -174,13 +188,18 @@ Each device brings its changes when it checks in and takes the others'. If you p
 
 ## Games with each other
 
-People on the same hub can play [Bingo, Mosaic, Mancala and Word Tiles](Game-Board#playing-with-people-on-your-hub) together, each on their own device. The game's rules are on the devices; the hub keeps who's playing, the moves in order, and the luck: it shuffles and draws Bingo's balls and Word Tiles' tiles and deals Mosaic's trays, so no device knows them in advance, and nobody's device is told anyone else's tiles. Finished games drop off the list after a while.
+People on the same hub can play [Bingo, Mosaic, Mancala, Word Tiles, Hangman and Battleship](Game-Board#playing-with-people-on-your-hub) together, each on their own device. The game's rules are on the devices; the hub keeps who's playing, the moves in order, and the luck: it shuffles and draws Bingo's balls and Word Tiles' tiles and deals Mosaic's trays, so no device knows them in advance, and nobody's device is told anyone else's tiles. For Hangman and Battleship the hub also keeps what each player hides (the word, each fleet) and answers each guess or shot itself, so no other device ever has it; it's shown to the players when the game is over. Finished games drop off the list after a while.
 
 ### The Games tab
 
 - **Your games, by what they want:** **Your turn** first, then **Open rooms** anyone can join, games **Going on**, and those **Finished lately**. Each card shows its players, the scores the Kindles last sent (★ the winner), whose turn it is and when it last moved. A manager sees every game in the household.
 - **Activity:** what happened in your games, in words, in a card that scrolls on its own: "Ball 46 called.", "Maya played 3 tiles.", "Sam joined.", "Will passed."
-- **A game's page** (tap its card): its players and what happened in it. For the game's maker or a manager, **Room and settings**:
+- **A game's page** (tap its card), for a game going on or finished:
+  - **How it stands** (or **How it ended**): the game's board, drawn from its moves. Word Tiles: the board with every tile and the words played, newest first. Battleship: both seas with the hits and misses, and the ships once the game is over. Hangman: the word as far as it's guessed and the wrong letters, and the whole word once it's over. Bingo: the balls called. Mancala: the pits and stores. A challenge: everyone's time. Mosaic has no board here, only its scores.
+  - **Details**: when it started, how long it's run, how many turns each player has taken, and how it ended.
+  - **What happened**: the newest moves in words.
+- **Players**: everyone on the hub, with how many games they've played and won with people here. Open someone for **their stats**: games finished (as their Kindles count them, alone too), games with people and how many won, days running, trophies; a table by game; their record against each person; every game finished with this week's, this month's and the best time; and their latest games. Someone who turned off "Show me on the hub's leaderboard" on their Kindle is listed and shown only to themselves and managers.
+- For the game's maker or a manager, a game's page also has **Room and settings**:
   - **Close the room to new players**, or **Open the room to anyone**. People asked can still come.
   - **Seconds between balls** (Bingo, 3 to 120), changed while it's playing: the hub calls at the new pace at once, and the Kindles say so.
   - **Turn limit** in days (games with turns).
@@ -215,7 +234,7 @@ Managers have a **Notes** tab at the top, with two sub-tabs: **Stickers** and **
   - **▾** folds a section away (with what's inside it); **▸** opens it again. The page remembers this in your browser.
   - Its cross takes the sub-pack away. Its stickers and sub-packs stay where it was.
 
-  On the Kindle, a pack's Stickers tab shows a heading for each sub-pack; one inside another is named with the ones it's in, “Animals › Farm”. A pack can have up to 100, counting every depth.
+  On the Kindle, a pack's Stickers tab shows one sub-pack at a time: its name is a button that opens the list of them (each with how many stickers it has), as Kid Pix's categories do. One inside another is named with the ones it's in, “Animals › Farm”; stickers in no sub-pack are under **Other**. The sub-pack you last opened is the one shown next time. A pack can have up to 100, counting every depth.
 - The cross on a sticker removes it.
 - **Kid Pix** has a tab that can't be changed. Those stickers aren't on the hub: a Kindle gets them from its Memos server, and only when that Memos has them (the Memos fork).
 
